@@ -1,4 +1,6 @@
-Below is the bill of materials for the basic flow bench build. This is what you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
+Below is the bill of materials for the basic Version 1 flow bench build. This is what you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
+
+**Please note that whilst the project is still in alpha stage, these materials may change as a result of our testing. Component selection should be fixed by the time we move into beta**
 
 # MAF Sensor
 
