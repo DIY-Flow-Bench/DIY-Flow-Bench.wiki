@@ -8,7 +8,11 @@ The goal is to provide an affordable and easy to build flow bench that generates
 
 The project is currently very much in its alpha stage with basic feature development for both hardware and software still in progress.
 
-If you want to build the project you can follow the connection schema for the current version in the repository and download the corresponding Arduino sketch. The Master branch contains the current stable version.
+If you want to hook up a MAF sensor to an Arduino with a basic display, you can follow the connection schema for the current stable version in the repository and download the corresponding Arduino sketch. The Master branch contains the current stable version. This is just a very basic sketch but will get you up and running.
+
+The V1 branch contains the current Version 1 development. This is the latest 'bleeding edge' version of the project and may or may not be stable or functional at any given time. The Version 1 code is working towards a basic stable codebase and generic hardware design that gives accurate, stable results and can be built by anyone from readily available materials.
+
+If you want to help us with development, please get in touch with one of the project admins and we can discuss areas where we need help. You do not need to be a coder to contribute to the project as there are a variety of different aspects related to both building and using a flow bench. We also need help with things like project documentation and validation too.
 
 This Wiki will be added to as the project grows.
 
