@@ -33,7 +33,7 @@ The project comprises of the following key outcomes:
 
 
 ## Version 2 
-__Estimated ETA - Q2 2020_
+_Estimated ETA - Q2 2020_
 
 - Expansion of basic feature-set
 - Data logging / data export (SD card support)
@@ -44,7 +44,7 @@ __Estimated ETA - Q2 2020_
 
 
 ## Version 3 and beyond
-__Estimated ETA - Q3 2020+_
+_Estimated ETA - Q3 2020+_
 
 - Automated reference pressure control
 - Automated valve operation using stepper motor
