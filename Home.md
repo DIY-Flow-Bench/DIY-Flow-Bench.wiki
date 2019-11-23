@@ -20,33 +20,3 @@ This Wiki will be added to as the project grows.
 
 Current status of the project can be viewed on the Version 1 project page https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
 
-# Roadmap
-
-A basic outline of what we would like to achieve...
-
-## Version 1
-_ETA Q1 2020
-
-- Integration of the flow measurement sensor and generation of basic CFM readout 
-- Integration of differential pressure sensors for measurement of reference source / Pitot tubes
-- Basic hardware layout and design
-- Validation of accuracy and repeatability of design
-- Finalisation of basic feature-set (calibration / reference pressure conversion / etc)
-- Development of PCB & housing (Arduino shield)
-
-## Version 2 
-_ETA - Q2 2020_
-
-- Expansion of basic feature-set
-- Data logging / data export (SD card support)
-- Support for additional displays
-- Support for additional sensors
-
-## Version 3 and beyond
-_ETA - Q3 2020+_
-
-- Automated reference pressure control
-- Automated valve operation using stepper motor
-- Automated flow mapping 
-- Additional communication protocols (Wifi / network connectivity)
-- Remote operation 
