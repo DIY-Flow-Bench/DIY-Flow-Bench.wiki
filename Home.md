@@ -24,9 +24,26 @@ Current status of the project can be viewed on the Version 1 project page https:
 
 A basic outline of what we would like to achieve...
 
+## Version 1 - Q1 2020
+
 - Integration of the flow measurement sensor and generation of basic CFM readout 
 - Integration of differential pressure sensors for measurement of reference source / Pitot tubes
-- Finalisation of feature-set (calibration / reference pressure conversion / etc)
-- Development of PCB & housing
+- Basic hardware layout and design
+- Validation of accuracy and repeatability of design
+- Finalisation of basic feature-set (calibration / reference pressure conversion / etc)
+- Development of PCB & housing (Arduino shield)
 
+## Version 2 - Q2 2020
 
+- Expansion of basic feature-set
+- Data logging / data export (SD card support)
+- Support for additional displays
+- Support for additional sensors
+
+## Version 3 and beyond - Q3 2020+
+
+- Automated reference pressure control
+- Automated valve operation using stepper motor
+- Automated flow mapping 
+- Additional communication protocols (Wifi / network connectivity)
+- Remote operation 
