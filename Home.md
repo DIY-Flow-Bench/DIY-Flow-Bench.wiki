@@ -1,4 +1,4 @@
-# Welcome to the DIY-Flow-Bench wiki!
+# Welcome to the DIY-Flow-Bench Page!
 
 The DIY Flow Bench is a basic system to measure and display volumetric air flow. It is based around a standard automotive Mass Air Flow sensor and Arduino programmable processor.
 
