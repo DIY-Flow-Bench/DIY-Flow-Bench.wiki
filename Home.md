@@ -29,10 +29,3 @@ If you want to help us with development, please get in touch with one of the pro
 We will also soon be looking for beta testers to help us with validation testing, so if you are interested, please get in touch.
 
 
-# News
-
-- 08/11/2019 UPDATE!! After interest in the project small team has been formed to work towards a stable Version 1 release. We currently only number three, but things are already moving a lot faster than previously. :)
-
-- 22/11/2019 UPDATE!! We now have another contributor. Welcome aboard Andrew.
-
-
