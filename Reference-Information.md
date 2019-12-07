@@ -3,14 +3,14 @@ Below is a collection of reference material that you may find useful when design
 
 # Sensor information
 
-## MAF Sensor Data
+### MAF Sensor Data
 
 - https://www.downloads.siemens.com/download-center/Download.aspx?pos=download&fct=getasset&id1=A6V10208877
 - http://www.mksautobusiness.fi/data/0280218089.pdf
 - http://www.useasydocs.com/details/maf.htm
 - http://www.efidynotuning.com/maf101.htm
 
-## MAF Lookup Tables
+### MAF Lookup Tables
 
 - http://www.efidynotuning.com/maf.htm
 - http://www.microsquirt.info/maffactor_1L3F_Lightning.inc
