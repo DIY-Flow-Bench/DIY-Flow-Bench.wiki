@@ -6,7 +6,9 @@ The goal is to provide an affordable and easy to build flow bench that generates
 
 ## Project Status
 
-The project is currently very much in its alpha stage with basic feature development for both hardware and software still in progress.
+- The project is currently in Beta with feature development frozen for the Version 1 release.
+- All new feature requests will be added to the V2 roadmap
+- If you want to be part of the beta-test program, please download and build the beta release and report any bugs via the issues system - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 
 ## Pre-Alpha Code
 
