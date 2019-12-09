@@ -22,12 +22,9 @@ Currently we are developing the code into what we hope will end up as a stable V
 
 You can follow the progress of the V1 release on the Version 1 project page https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
 
-We are currently still in Alpha development but will soon be moving to beta. 
-
 ## Contribute
 
 If you want to help us with development, please get in touch with one of the project admins and we can discuss areas where we need help. You do not need to be a coder to contribute to the project as there are a variety of different aspects related to both building and using a flow bench that need to be worked on. We also need help with things like project documentation and validation too.
 
-We will also soon be looking for beta testers to help us with validation testing, so if you are interested, please get in touch.
 
 
