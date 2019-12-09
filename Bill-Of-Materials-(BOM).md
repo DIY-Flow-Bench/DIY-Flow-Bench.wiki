@@ -24,4 +24,4 @@ The MPXV7007DP is a -7 to +7kPa sensor. This equates to 28" standard water gauge
 
 https://www.nxp.com/docs/en/data-sheet/MPXV7007.pdf
 
-You can use other sensors but need to consider that using a sensor with a much larger range will reduce the resolution over the typical range you will use. You will also need to use a sensor that has a +/- range as the bench will change from pressure to vacuum when reversing direction for exhaust port testing
+You can use other sensors but need to consider that using a sensor with a much larger range will reduce the resolution over the typical range you will use. You will also need to use a sensor that has a +/- range as the bench will change from pressure to vacuum when reversing direction for exhaust port testing or using a Pitot tube
