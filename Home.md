@@ -18,7 +18,7 @@ You can download the pre-alpha code from the releases section:
 
 https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.0.1-alpha
 
-## Version 1
+## Version 1 (Currently in Beta)
 
 Currently we are developing the code into what we hope will end up as a stable Version 1 release. The V1 branch contains the current Version 1 development. This is the latest 'bleeding edge' version of the project and may or may not be stable or functional at any given time. The Version 1 code is working towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.
 
