@@ -31,7 +31,7 @@ https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.1.0-beta.1
 
 ## Version 2
 
-The V2 codebase has not been set up yet as it will use the V1 release as its basis. we do however have some items mapped to the V2 release. You can view these in the project tracker:
+The V2 codebase has not been set up yet as it will use the V1 release as its basis. We have started mapping some items to the V2 release. You can view the progress so far in the project tracker:
 
 https://github.com/DeeEmm/DIY-Flow-Bench/projects/3
 
