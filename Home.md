@@ -41,7 +41,12 @@ https://github.com/DeeEmm/DIY-Flow-Bench/projects/3
 
 If you want to help us with development or testing, please feel free to download the beta release or fork the current V1 repository. 
 
-All bugs should be reported via the bug tracker - https://github.com/DeeEmm/DIY-Flow-Bench/issues?q=is%3Aopen+is%3Aissue+project%3ADeeEmm%2FDIY-Flow-Bench%2F1
+- All bugs should be reported via the bug tracker - https://github.com/DeeEmm/DIY-Flow-Bench/issues
+- Please tag your posts with the Version 1 Project and Version 1 Release tags to help us to find them
+
+Good luck with your build and if you have any questions, feel free to post them up in the issues section labelled as a 'question' or over on the project Facebook page. 
+
+https://www.facebook.com/groups/diyflowbench/
 
 
 
