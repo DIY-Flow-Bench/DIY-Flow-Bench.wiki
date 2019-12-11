@@ -1,7 +1,7 @@
 Below is a collection of reference material that you may find useful when designing and building your bench.
 
 
-# Sensor information
+## Sensor information
 
 ### MAF Sensor Data
 
@@ -23,14 +23,14 @@ Below is a collection of reference material that you may find useful when design
 - https://au.mouser.com/datasheet/2/302/MPXV7007-1127050.pdf
 
 
-# Flow bench theory
+## Flow bench theory
 
 - https://en.wikipedia.org/wiki/Air_flow_bench
 - http://dtec.net.au/Flowbench%20Design%20Guide.htm
 - http://www.diyporting.com/flowbench.html
 
 
-# Other flow bench projects
+## Other flow bench projects
 
 - https://blogs.brown.edu/engn1860rd/constructing-and-testing-a-low-cost-flow-bench-final/
 - http://dabblingjoe.blogspot.com/2018/08/arduino-flow-bench-2.html
