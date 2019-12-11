@@ -24,9 +24,9 @@ Currently we are developing the code into what we hope will end up as a stable V
 
 You can follow the progress of the V1 release on the Version 1 project page https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
 
-You can download the current Beta version from the releases section:
+You can download the latest Beta version from the releases section:
 
-https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.1.0-beta.1
+https://github.com/DeeEmm/DIY-Flow-Bench/releases
 
 
 ## Version 2
