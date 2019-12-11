@@ -1,5 +1,7 @@
 # News
 
+-10/12/19 UPDATE!! Minor code update to add better error message handling and reduce display menu message length so that the menus display better on smaller screens
+
 - 08/12/19 UPDATE!! We are now in beta. The software is now fully functional and all feature developments are now frozen for the V1 release. If you want to be part of the beta-test program, please download and build the beta release and report any bugs via the issues system - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 
 - 22/11/2019 UPDATE!! We now have another contributor. Welcome aboard Andrew.
