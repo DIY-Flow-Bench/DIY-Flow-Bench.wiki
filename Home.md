@@ -16,7 +16,6 @@ Ultimately we plan to develop an Arduino shield that can be built or purchased t
 - Shield design is penned for the V2 release.
 - More details can be found on the project roadmap page
 
-If you want to be part of the beta-test program, please download and build the beta release and report any bugs via the issues system - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 
 ## Pre-Alpha Code
 
