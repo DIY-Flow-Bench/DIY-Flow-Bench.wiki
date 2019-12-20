@@ -1,14 +1,21 @@
 # Welcome to the DIY-Flow-Bench Page!
 
+## Overview
+
 The DIY Flow Bench is a basic system to measure and display volumetric air flow. It is based around a standard automotive Mass Air Flow sensor and Arduino programmable processor.
 
 The goal is to provide an affordable and easy to build flow bench that generates results comparable with a commercial unit.
 
-## Project Status
+Ultimately we plan to develop an Arduino shield that can be built or purchased that will work out-of-the-box with the DIY-Flow-Bench code. This will provide a very quick pathway for non-tech-savvy users to get up and running with a plug-and-play solution. It will also provide a cheap and easy way for those more tech savvy users to build their own controller with PCB files and BOMS made available for those who like to build things at a component level.
 
-- The project is currently in Beta with feature development frozen for the Version 1 release.
+### Project Status
+
+- The V1 release is very much a code-only release that aims to tests and validate the basic project and bench design.
+- The project is currently in Beta with feature development frozen for the Version 1 release. 
 - All new feature requests will be added to the V2 roadmap
 - If you want to be part of the beta-test program, please download and build the beta release and report any bugs via the issues system - https://github.com/DeeEmm/DIY-Flow-Bench/issues
+- Shield design is penned for the V2 release.
+- More details can be found on the project roadmap page
 
 ## Pre-Alpha Code
 
