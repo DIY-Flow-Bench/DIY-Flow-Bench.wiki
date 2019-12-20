@@ -10,7 +10,7 @@ Ultimately we plan to develop an Arduino shield that can be built or purchased t
 
 ### Project Status
 
-- The V1 release is very much a code-only release that aims to tests and validate the basic project and bench design.
+- The V1 release is very much a code-only release that aims to test and validate the basic project and bench design.
 - The project is currently in Beta with feature development frozen for the Version 1 release. 
 - All new feature requests will be added to the V2 roadmap
 - Shield design is penned for the V2 release.
