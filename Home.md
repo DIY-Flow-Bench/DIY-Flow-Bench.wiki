@@ -13,9 +13,10 @@ Ultimately we plan to develop an Arduino shield that can be built or purchased t
 - The V1 release is very much a code-only release that aims to tests and validate the basic project and bench design.
 - The project is currently in Beta with feature development frozen for the Version 1 release. 
 - All new feature requests will be added to the V2 roadmap
-- If you want to be part of the beta-test program, please download and build the beta release and report any bugs via the issues system - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 - Shield design is penned for the V2 release.
 - More details can be found on the project roadmap page
+
+If you want to be part of the beta-test program, please download and build the beta release and report any bugs via the issues system - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 
 ## Pre-Alpha Code
 
