@@ -22,19 +22,19 @@ The project comprises of the following key outcomes:
 - Display calibration data
 - Startup test (Leak test)
 - Integration of differential pressure sensors for measurement of reference source / Pitot tubes
-- Basic hardware layout and design
 - Validation of accuracy and repeatability of design
 - 3rd party calibration of test orifices
 - Calibration of bench to test orifice
 - Verification of correct flow rates for other test orifice sizes
 - Results obtained from more than one system
 - Finalisation of basic feature-set (calibration / reference pressure conversion / etc)
-- Development of PCB & housing (Arduino shield)
 
 
 ## Version 2 
 _Estimated ETA - Q2 2020_
 
+- Development of PCB & housing (Arduino shield)
+- Basic hardware layout and design
 - Expansion of basic feature-set
 - Data logging / data export (SD card support)
 - Support for additional displays
