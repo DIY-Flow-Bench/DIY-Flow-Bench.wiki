@@ -10,11 +10,11 @@ Ultimately we plan to develop an Arduino shield that can be built or purchased t
 
 ### Project Status
 
-- The V1 release is very much a code-only release that aims to test and validate the basic project and bench design.
-- The project is currently in Beta with feature development frozen for the Version 1 release. 
+- V1 is currently in Beta with feature development frozen for this release. 
 - All new feature requests will be added to the V2 roadmap
+- The V1 release is a code-only release that aims to test and validate the basic project and bench design.
 - Shield design is penned for the V2 release.
-- More details can be found on the project roadmap page
+- More details on each version can be found below
 
 
 ## Pre-Alpha Code
@@ -27,11 +27,15 @@ https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.0.1-alpha
 
 ## Version 1 (Currently in Beta)
 
-Currently we are developing the code into what we hope will end up as a stable Version 1 release. The V1 branch contains the current Version 1 development. This is the latest 'bleeding edge' version of the project and may or may not be stable or functional at any given time. The Version 1 code is working towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.
+Currently we are developing the code into what we hope will end up as a stable Version 1 release. The V1 branch contains the current Version 1 development. This is the latest version of the project and may or may not be stable or functional at any given time. For the current stable V1 release please download the latest release below. 
 
-You can follow the progress of the V1 release on the Version 1 project page https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
+The Version 1 code is working towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.
 
-You can download the latest Beta version from the releases section:
+You can follow the progress of the V1 release on the Version 1 project page 
+
+https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
+
+You can download the latest stable Beta version from the releases section:
 
 https://github.com/DeeEmm/DIY-Flow-Bench/releases
 
