@@ -55,7 +55,11 @@ If you want to help us with development or testing, please feel free to download
 - All bugs should be reported via the bug tracker - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 - Please tag your posts with the Version 1 Project and Version 1 Release tags to help us to find them
 
-Good luck with your build and if you have any questions, feel free to post them up in the issues section labelled as a 'question' or over on the project Facebook page. 
+Good luck with your build and if you have any questions, feel free to reach out to us via our Discord help page:
+
+https://discord.gg/85uk6dy
+
+Please also feel free to contribute to the discussions on our Facebook page:
 
 https://www.facebook.com/groups/diyflowbench/
 
