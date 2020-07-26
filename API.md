@@ -1,6 +1,6 @@
 ## API Overview
 
-From V1 Beta Release #9 the controller can be interrogated via simple serial communications. All features available in the menu are accessible via the API using a simple state interrogation > response protocol
+From V1 Beta Release #9 the controller can be interrogated via simple serial API. All features available in the menu are accessible via the API using a simple state interrogation > response protocol.
 
 API functions are accessed using the following commands
 
