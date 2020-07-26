@@ -1,3 +1,5 @@
+- 26/07/20 UPDATE!! Due to increased interest in the project a website has been created to provide somewhere where people can get support and discuss development.  A forum has been created to move the project stuff away from the Facebook page, which has grown to be a more generic page for all flow bench projects.
+
 - 20/12/19 UPDATE!! V1.Beta.3 released. Baro and temp sensor support added for adafruit BMP280 sensor along with some minor bugfixes. Default display used is DFRobot 1602 LCD Keypad Shield.
 
 - 10/12/19 UPDATE!! Minor code update to add better error message handling and reduce display menu message length so that the menus display better on smaller screens
