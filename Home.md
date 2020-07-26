@@ -1,4 +1,4 @@
-# Welcome to the DIY-Flow-Bench Page!
+# Welcome to the DIY-Flow-Bench WIKI!
 
 ## Overview
 
@@ -54,10 +54,15 @@ If you want to help us with development or testing, please feel free to download
 
 - All bugs should be reported via the bug tracker - https://github.com/DeeEmm/DIY-Flow-Bench/issues
 - Please tag your posts with the Version 1 Project and Version 1 Release tags to help us to find them
+- Discussions relating to development can be found in the development forums over at https://diyflowbench.com/forum/development
 
 Good luck with your build and if you have any questions, feel free to reach out to us via our Discord help page:
 
 https://discord.gg/85uk6dy
+
+Or via the forums over at:
+
+https://diyflowbench.com/forum
 
 Please also feel free to contribute to the discussions on our Facebook page:
 
