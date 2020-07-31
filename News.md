@@ -1,3 +1,5 @@
+- 31/07/20 UPDATE!! Basic Serial API now included in code. This allows for testing bench without need for display or input devices. Full API commands listing in WIKI - https://github.com/DeeEmm/DIY-Flow-Bench/wiki/API
+
 - 26/07/20 UPDATE!! Due to increased interest in the project a website has been created to provide somewhere where people can get support and discuss development.  A forum has been created to move the project stuff away from the Facebook page, which has grown to be a more generic page for all flow bench projects. The website URL is: https://diyflowbench.com
 
 - 20/12/19 UPDATE!! V1.Beta.3 released. Baro and temp sensor support added for adafruit BMP280 sensor along with some minor bugfixes. Default display used is DFRobot 1602 LCD Keypad Shield.
