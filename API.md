@@ -1,8 +1,10 @@
 ## API Overview
 
-From V1 Beta Release #9 the controller can be interrogated via simple serial API. All features available in the menu are accessible via the API using a simple state interrogation > response protocol.
+From V1 Beta Release #9 the controller can be interrogated via simple serial API. All functions available in the menu are accessible via the API using a simple state interrogation > response protocol.
 
-API functions are accessed using the following commands
+There are also some additional functions that are only available to the API.
+
+API functions are accessed using the following commands. NOTE: API commends are case sensitive!
 
 'V' - Return firmware version
 
@@ -21,3 +23,12 @@ API functions are accessed using the following commands
 'R' - Return reference Pressure value in in/h2o
 
 'B' - Return barometric Pressure in KPa
+
+'M' - Return MAF Voltage
+
+'D' - Debug MAF on
+
+'d' - Debug MAF off
+
+'v' - System voltage
+
