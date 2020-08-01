@@ -8,12 +8,6 @@ API functions are accessed using the following commands. NOTE: API commends are 
 
 'V' - Return firmware version
 
-'L' - Perform Leak test calibration [+return ok/nok]
-
-'l' - Perform leak test [+return ok/nok]
-
-'O' - Perform offset calibration [+return ok/nok]
-
 'F' - Return flow value in cfm
 
 'T' - Return temperature value in oC
@@ -31,4 +25,10 @@ API functions are accessed using the following commands. NOTE: API commends are 
 'd' - Debug MAF off
 
 'v' - System voltage
+
+'L' - Perform Leak test calibration [+return ok/nok]
+
+'l' - Perform leak test [+return ok/nok]
+
+'O' - Perform offset calibration [+return ok/nok]
 
