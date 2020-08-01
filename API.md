@@ -2,7 +2,7 @@
 
 From V1 Beta Release #9 the controller can be interrogated via simple serial API. All functions available in the menu are accessible via the API using a simple state interrogation > response protocol.
 
-There are also some additional functions that are only available to the API.
+There are also some additional debug functions that are only available to the API.
 
 API functions are accessed using the following commands. NOTE: API commends are case sensitive!
 
