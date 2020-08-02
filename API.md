@@ -65,3 +65,5 @@ API functions are accessed using the following commands. NOTE: API commends are 
 'O' - Perform offset calibration [+return ok/nok]
 
 
+
+NOTE: not all commands available in V1 Beta Release #9. Additional commands available from Build 20080201
