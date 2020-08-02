@@ -6,19 +6,35 @@ There are also some additional debug functions that are only available to the AP
 
 API functions are accessed using the following commands. NOTE: API commends are case sensitive!
 
+
+
+
+
+
+## General Commmands
+
 'V' - Return firmware version
 
 'F' - Return flow value in cfm
 
-'T' - Return temperature value in oC
+'T' - Return temperature value in deg C
 
 'H' - Return humidity value in RH
 
-'R' - Return reference Pressure value in in/h2o
+'R' - Return reference pressure value in in/h2o
 
 'B' - Return barometric Pressure in KPa
 
-'M' - Return MAF Voltage
+
+
+
+
+
+
+## Debug Commands
+
+
+'M' - Return MAF Data
 
 'D' - Debug MAF on
 
@@ -26,9 +42,26 @@ API functions are accessed using the following commands. NOTE: API commends are 
 
 'v' - System voltage
 
+'m' - Return MAF sensor voltage
+
+'b' - Return Baro sensor voltage
+
+'r' - Return reference pressure sensor voltage
+
+'h' - Return humidity sensor voltage
+
+'t' - Return temperature sensor voltage
+
+
+
+
+
+## Calibration commands
+
 'L' - Perform Leak test calibration [+return ok/nok]
 
 'l' - Perform leak test [+return ok/nok]
 
 'O' - Perform offset calibration [+return ok/nok]
+
 
