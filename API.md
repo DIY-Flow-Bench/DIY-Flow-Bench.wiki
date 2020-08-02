@@ -34,7 +34,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
 ## Debug Commands
 
 
-'M' - Return MAF Data
+'M' - Return MAF Data (NOTE: will only return data if flow > 0)
 
 'D' - Debug MAF on
 
