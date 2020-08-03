@@ -2,11 +2,13 @@ Below is the bill of materials for the basic Version 1 flow bench build. This is
 
 ## MAF Sensor
 
-A note on MAF sensors. You will need a datasheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish datasheets for its sensors online, so they are a good first choice. Siemens however don't, so you will need to map the sensor on another flow bench or select the same sensor that we used in our flowbench build. You need to know the volts to cfm relationship across the sensors range.
+A note on MAF sensors. You will need a datasheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish datasheets for its sensors online, so they are a good first choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. 
 
-MAFs sensors are integrated into the code using lookup tables. Each sensor has its own unique data file which can be found in the /mafData/ folder of the distribution. You will find an example file there that you can use to create your own from as well as a few sensors that we have either found data for or have mapped ourselves.
+MAFs sensors are integrated into the code using lookup tables. Each sensor has its own unique data file which can be found in the /mafData/ folder of the distribution. You will find an example file there that you can use to create your own from as well as a few sensors that we have either found data for or have mapped ourselves. Check the comments at the top of the data file to see whether the data has been validated.
 
 There's a number of online resources that list MAF sensor characteristics, some of these are listed in the reference information section.
+
+A good choice of sensor based on maximum flow is the sensor used with LS2 engines. This has a maximum flow of approximately 277cfm, which should be sufficient for most benches. This is also a sensor that we have OEM Data for. The datafile can be found in the mafData folder.
 
 
 ## Arduino
@@ -30,6 +32,6 @@ You can use other sensors but need to consider that using a sensor with a much l
 
 BME280 
 
-The BME280 is a combined Temp / Humidity / Baro sensor.
+The BM_**E**_280 is a combined Temp / Humidity / Baro sensor.
 
-Note that the BMP280 does not measure humidity
+NOTE: The more readily available BM_**P**_280 does not measure humidity
