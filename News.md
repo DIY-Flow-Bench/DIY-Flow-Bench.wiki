@@ -1,3 +1,5 @@
+- 03/08/20 UPDATE!! Revised codebase now providing stable CFM readings from MAF data files along with temp / baro / RH corrections from BME280 sensor. V1 branch has now been merged with master and all project documentation has been reviewed and updated where necessary. 
+
 - 31/07/20 UPDATE!! Basic Serial API now included in code. This allows for testing bench without need for display or input devices. Full API commands listing in WIKI - https://github.com/DeeEmm/DIY-Flow-Bench/wiki/API
 
 - 26/07/20 UPDATE!! Due to increased interest in the project a website has been created to provide somewhere where people can get support and discuss development.  A forum has been created to move the project stuff away from the Facebook page, which has grown to be a more generic page for all flow bench projects. The website URL is: https://diyflowbench.com
