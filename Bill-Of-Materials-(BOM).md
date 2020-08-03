@@ -37,3 +37,10 @@ BME280
 The BM_**E**_280 is a combined Temp / Humidity / Baro sensor.
 
 NOTE: The more readily available BM_**P**_280 does not measure humidity
+
+
+## Display
+
+It is not necessary to connect a display to be able to use the system You can easily monitor and control the system via the Arduino serial monitor. You can do this by using the commands listed in the API section of the WIKI.
+
+Should you want to connect a display and use the system without needing to use the serial monitor, you can use any of the display & controller combinations supported by the TCMenu project.
