@@ -3,7 +3,7 @@
 A basic outline of what we would like to achieve...
 
 ## Version 1
-_Estimated ETA - Q1 2020_
+_Estimated ETA - Q3 2020_
 
 The V1 release is aimed at creating a basic functional flow bench. This comprises of determining hardware requirements and testing different setups to validate the repeatability and accuracy of a MAF based flow bench.
 
@@ -31,7 +31,7 @@ The project comprises of the following key outcomes:
 
 
 ## Version 2 
-_Estimated ETA - Q2 2020_
+_Estimated ETA - Q4 2020_
 
 - Development of PCB & housing (Arduino shield)
 - Basic hardware layout and design
@@ -44,7 +44,7 @@ _Estimated ETA - Q2 2020_
 
 
 ## Version 3 and beyond
-_Estimated ETA - Q3 2020+_
+_Estimated ETA - Q1 2021+_
 
 - Automated reference pressure control
 - Automated valve operation using stepper motor
