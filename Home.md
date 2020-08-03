@@ -32,10 +32,6 @@ Currently we are developing the code into what we hope will end up as a stable V
 
 The Version 1 project goal is to work towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.
 
-You can follow the progress of the V1 release on the Version 1 project page 
-
-https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
-
 You can download the latest stable V1 version from the releases section:
 
 https://github.com/DeeEmm/DIY-Flow-Bench/releases
