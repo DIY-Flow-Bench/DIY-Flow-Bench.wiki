@@ -1,5 +1,3 @@
-# Roadmap
-
 A basic outline of what we would like to achieve...
 
 ## Version 1
