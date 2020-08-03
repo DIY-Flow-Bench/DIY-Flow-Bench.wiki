@@ -15,6 +15,8 @@ A good choice of sensor based on maximum flow is the sensor used with LS2 engine
 
 The shield is designed to work on an Arduino Mega 2560. These are readily and cheaply available.
 
+You can easily port the code to work on other Arduino platforms by creating a pin-out map in the CONFIGURE PINS section of the configuration.h file.
+
 NOTE: shield design has been pushed out until the V2 release.
 
 
