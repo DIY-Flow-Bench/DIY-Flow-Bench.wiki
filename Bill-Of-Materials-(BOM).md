@@ -8,7 +8,7 @@ MAFs sensors are integrated into the code using lookup tables. Each sensor has i
 
 There's a number of online resources that list MAF sensor characteristics, some of these are listed in the reference information section.
 
-A good choice of sensor based on maximum flow is the sensor used with LS2 engines. This has a maximum flow of approximately 277cfm, which should be sufficient for most benches. This is also a sensor that we have OEM Data for. The datafile can be found in the mafData folder.
+A good choice of sensor based on maximum flow is the sensor used with LS2 engines (AC Delco Part No. 92281162). This has a maximum flow of approximately 277cfm, which should be sufficient for most benches. This is also a sensor that we have OEM Data for. The datafile can be found in the mafData folder.
 
 
 ## Arduino
