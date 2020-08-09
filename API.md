@@ -8,6 +8,8 @@ Using the serial monitor when initially putting your project together makes proj
 
 The API can easily be interrogated by third party applications. From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation.
 
+
+
 ## API Command List
 
 API functions are accessed using the following commands. NOTE: API commends are case sensitive!
@@ -62,11 +64,12 @@ API functions are accessed using the following commands. NOTE: API commends are 
 NOTE: not all commands available in V1 Beta Release #9. Additional commands available from Build 20080201
 
 
-## Message format
+
+## API Response Format
 
 The API response is standardised to allow easy decoding by third party applications. The response can be validated by both the response code and the checksum appended to the end of the response. The checksum can be disabled in the configuration settings.
 
-The data portion of the response is delimited by the colon character (':') to allow the data to be more easily extracted using standard string manipulation functions. This technique also allows for variable data lengths to be used.
+The data portion of the response is delimited by the colon character (':') to allow the data to be more easily extracted using standard string manipulation functions. This technique also allows for variable data lengths and floating point responses to be used.
 
 
 
@@ -75,26 +78,35 @@ The data portion of the response is delimited by the colon character (':') to al
 API Request for software version ('V')
 
 
-API Response  'V:2.1.20080705:48853'
+API Response  'V:1.1.20080705: 36095'
 
 
 ### Response anatomy
 
-API Response  'V' + ':' + '2.1.20080705' + ':' + '48853'
+The response comprises of two elements. The message data and the checksum
+
+
+    V:1.1.20080705:   36095
+
+    |-------------|   |---|  
+     Message Data      CRC
+
+The message data can be further broken down as follows:  'V' + ':' + '1.1.20080705' + ':'
 
 Where:
 
 * Response Code:  'V'
 * Delimiter:      ':' 
-* Data:           '2.1.20080705'
+* Data:           '1.1.20080705'
 * Delimiter:      ':' 
-* CRC Checksum:   '48853'
+
+NOTE: The delimiter character can be set in the configuration file.
 
 
 
 ## Checksum calculation
 
-The checksum is calculated using a simple CRC function based on the built-in CRC functions of the AVR LIBC, which is the main library of the Arduino software. 
+The checksum is calculated using a simple CRC function based on the built-in CRC functions of the AVR LIBC, which is the main library of the Arduino software. It is calculated from the message data.
 
 The checksum function is shown below
 
@@ -109,9 +121,13 @@ The checksum function is shown below
         return CRC;
     }
 
-The checksum is then appended to the end of the response using the following code:
+The checksum is then appended to the end of the message data. 
 
-    // Append delimiter to data
+A typical message data using the example above would comprise of 'V:1.1.20080705:' 
+
+The checksum is calculated and added using the code below:
+
+    // Append delimiter to message data
     messageData += API_DELIM ;
 
     // Convert message data to char array for CRC function
@@ -120,7 +136,28 @@ The checksum is then appended to the end of the response using the following cod
     // Send API Response
     Serial.print(messageData + calcCRC(serialResponse) + "\r\n");
 
-To validate the checksum it first needs to be split from the end of the response. The remainder of the response can then be validated using the same code as above. However as the CRC functions in the AVR LIBC are written in optimised assembler, you may need to use different code for other platforms to calculate the same value. This would be the equivalent function in C to calculate the CRC:
+The checksum is then appended to the message data and sent to the serial port which results in a response similar to the example we used above
+
+    V:1.1.20080705:36095
+
+### Checksum Validation
+
+After receiving an API response, to validate the checksum it first needs to be split from the end of the response and stored for later comparison. 
+
+Using the example we used above:
+
+    V:1.1.20080705:   36095
+
+    |-------------|   |---|  
+     Message Data      CRC
+
+The message data portion of the response can then be used to create a new checksum using the function listed above. 
+
+    newCRC = calcCRC(messageData);
+
+The new checksum can then be compared to the stored checksum to validate that the data received has not changed or become corrupted.
+
+It is worth noting that as the CRC functions in the AVR LIBC are written in optimised assembler, you may need to use different code for other platforms to calculate the same value. This would be the equivalent function in C to calculate the CRC:
 
 
     uint16_t crc16_update(uint16_t crc, uint8_t a)
@@ -137,5 +174,3 @@ To validate the checksum it first needs to be split from the end of the response
     return crc;
     }
 
-
-Once the checksum has been decided you can then perform a simple check to see if it is the same as the received checksum.
