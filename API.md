@@ -2,16 +2,18 @@
 
 From V1 Beta Release #9 the controller can be interrogated via simple serial API. All functions that are available in the LCD menu are also accessible via the API using a simple state interrogation > response protocol.
 
-There are also some additional debug functions that are only available to the API.
+You can access these responses by simply sending the appropriate character via the Serial Monitor in the Arduino IDE. The full command list is included below. There are also some additional debug functions that are only available to the API.
+
+Using the serial monitor when initially putting your project together makes project testing much easier than navigating the screen to test sensors.
+
+The API can easily be interrogated by third party applications. From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation.
+
+## API Command List
 
 API functions are accessed using the following commands. NOTE: API commends are case sensitive!
 
 
-
-
-
-
-## General Commmands
+### General Commmands
 
 'V' - Return firmware version
 
@@ -26,12 +28,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
 'B' - Return barometric Pressure in KPa
 
 
-
-
-
-
-
-## Debug Commands
+### Debug Commands
 
 
 'M' - Return MAF Data (NOTE: will only return data if flow > 0)
@@ -53,10 +50,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
 't' - Return temperature sensor voltage
 
 
-
-
-
-## Calibration commands
+### Calibration commands
 
 'L' - Perform Leak test calibration [+return ok/nok]
 
@@ -65,5 +59,83 @@ API functions are accessed using the following commands. NOTE: API commends are 
 'O' - Perform offset calibration [+return ok/nok]
 
 
-
 NOTE: not all commands available in V1 Beta Release #9. Additional commands available from Build 20080201
+
+
+## Message format
+
+The API response is standardised to allow easy decoding by third party applications. The response can be validated by both the response code and the checksum appended to the end of the response. The checksum can be disabled in the configuration settings.
+
+The data portion of the response is delimited by the colon character (':') to allow the data to be more easily extracted using standard string manipulation functions. This technique also allows for variable data lengths to be used.
+
+
+
+### Example API request 
+
+API Request for software version ('V')
+
+
+API Response  'V:2.1.20080705:48853'
+
+
+### Response anatomy
+
+API Response  'V' + ':' + '2.1.20080705' + ':' + '48853'
+
+Where:
+
+* Response Code:  'V'
+* Delimiter:      ':' 
+* Data:           '2.1.20080705'
+* Delimiter:      ':' 
+* CRC Checksum:   '48853'
+
+
+
+## Checksum calculation
+
+The checksum is calculated using a simple CRC function based on the built-in CRC functions of the AVR LIBC, which is the main library of the Arduino software. 
+
+The checksum function is shown below
+
+    uint16_t calcCRC(char* str) {
+        // Initialise CRC
+        uint16_t CRC = 0; 
+        // Traverse each character in the string
+        for (int i=0;i<strlen(str);i++) {
+            // update the CRC value using the built in _crc16_update function
+            CRC= _crc16_update (CRC, str[i]); 
+        }
+        return CRC;
+    }
+
+The checksum is then appended to the end of the response using the following code:
+
+    // Append delimiter to data
+    messageData += API_DELIM ;
+
+    // Convert message data to char array for CRC function
+    messageData.toCharArray(serialResponse, sizeof(serialResponse));
+
+    // Send API Response
+    Serial.print(messageData + calcCRC(serialResponse) + "\r\n");
+
+To validate the checksum it first needs to be split from the end of the response. The remainder of the response can then be validated using the same code as above. However as the CRC functions in the AVR LIBC are written in optimised assembler, you may need to use different code for other platforms to calculate the same value. This would be the equivalent function in C to calculate the CRC:
+
+
+    uint16_t crc16_update(uint16_t crc, uint8_t a)
+    {
+    int i;
+    crc ^= a;
+    for (i = 0; i < 8; ++i)
+    {
+        if (crc & 1)
+        crc = (crc >> 1) ^ 0xA001;
+        else
+        crc = (crc >> 1);
+    }
+    return crc;
+    }
+
+
+Once the checksum has been decided you can then perform a simple check to see if it is the same as the received checksum.
