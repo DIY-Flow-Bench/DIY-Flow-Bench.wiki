@@ -29,6 +29,8 @@ API functions are accessed using the following commands. NOTE: API commends are 
 
 'B' - Return barometric Pressure in KPa
 
+'E' - Return Enum comprising of - Flow:Ref:Temp:Humidity:Baro
+
 
 ### Debug Commands
 
