@@ -2,7 +2,9 @@
 
 From V1 Beta Release #9 the controller can be interrogated via simple serial API. All functions that are available in the LCD menu are also accessible via the API using a simple state interrogation > response protocol.
 
-You can access these responses by simply sending the appropriate character via the Serial Monitor in the Arduino IDE. The full command list is included below. There are also some additional debug functions that are only available to the API.
+You can access these responses by simply sending the appropriate character via the Serial Monitor in the Arduino IDE. Make sure that you don't send additional line endings (CR/LF).
+
+The full command list is included below. There are also some additional debug functions that are only available to the API.
 
 Using the serial monitor when initially putting your project together makes project testing much easier than navigating the screen to test sensors.
 
