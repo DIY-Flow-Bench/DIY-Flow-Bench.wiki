@@ -2,7 +2,7 @@ Below is the bill of materials for the basic Version 1 flow bench build. This is
 
 ## MAF Sensor
 
-A note on MAF sensors. You will need a datasheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish datasheets for its sensors online, so they are a good first choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. 
+A note on MAF sensors. You will need a datasheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish datasheets for its sensors online, so they are a good choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. 
 
 MAFs sensors are integrated into the code using lookup tables. Each sensor has its own unique data file which can be found in the /mafData/ folder of the distribution. You will find an example file there that you can use to create your own from as well as a few sensors that we have either found data for or have mapped ourselves. Check the comments at the top of the data file to see whether the data has been validated.
 
@@ -15,7 +15,7 @@ A good choice of sensor based on maximum flow is the sensor used with LS2 engine
 
 The shield is designed to work on an Arduino Mega 2560. These are readily and cheaply available.
 
-You can easily port the code to work on other Arduino platforms by creating a pin-out map in the CONFIGURE PINS section of the configuration.h file.
+You can easily port the code to work on other Arduino platforms by creating a pin-out map in the boards.h file.
 
 NOTE: shield design has been pushed out until the V2 release.
 
@@ -28,7 +28,7 @@ The MPXV7007DP is a -7 to +7kPa sensor. This equates to 28" standard water gauge
 
 https://www.nxp.com/docs/en/data-sheet/MPXV7007.pdf
 
-You can use other sensors but need to consider that using a sensor with a much larger range will reduce the resolution over the typical range you will use. You will also need to use a sensor that has a +/- range as the bench will change from pressure to vacuum when reversing direction for exhaust port testing or using a Pitot tube
+You can use other sensors but need to consider that using a sensor with a much larger range will reduce the resolution over the typical range you will use. You will also need to use a sensor that has a +/- range as the bench will change from vacuum to pressure when reversing direction for exhaust port testing or for use with a Pitot tube
 
 ## Temperature / Humidity / Baro
 
