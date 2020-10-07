@@ -24,7 +24,7 @@ https://www.facebook.com/groups/diyflowbench
 
 If you need help with building or operating this project, you can also head over to our #help channel on Discord
 
-https://discord.gg/85uk6dy
+https://discord.gg/eAbktJj
 
 ###
 
