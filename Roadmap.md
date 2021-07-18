@@ -1,4 +1,14 @@
-A basic outline of what we would like to achieve...
+## UPDATE: 
+
+Covid has had a big impact on this project but the project is still alive and I am picking up on active development with a port to the ESP32 platform which will offer an easier to implement and higher quality UI and data logging.
+
+At the time of this update (July 2021) I have created a functional port that can be used via the serial API interface. My next steps are to create a web based UI along with WiFi management to round off the code changes. At this point the code will be peer tested and likely be merged into the main branch.
+
+I have also started work on developing the shield. I will announce when this is available to purchase.
+
+
+***
+
 
 ## Version 1
 _Estimated ETA - Q3 2020_
