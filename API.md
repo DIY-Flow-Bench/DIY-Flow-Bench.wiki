@@ -33,6 +33,11 @@ API functions are accessed using the following commands. NOTE: API commends are 
 
 'E' - Return Enum comprising of - Flow:Ref:Temp:Humidity:Baro
 
+'I' - Return IP Address
+
+'S' - Return WiFi SSID
+
+
 
 ### Debug Commands
 
