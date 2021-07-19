@@ -26,20 +26,32 @@ You can download the pre-alpha code from the releases section:
 https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.0.1-alpha
 
 
-## Version 1 (Currently in Beta)
+## Version 1 (Currently RC1)
 
-Currently we are developing the code into what we hope will end up as a stable Version 1 release. The code can be found under DIY-Flow-Bench/master. This is the current version of the project and may or may not be stable or functional at any given time. For the most recent stable release please download the latest release from the releases section linked to below. 
+~~Currently we are developing the code into what we hope will end up as a stable Version 1 release. The code can be found under DIY-Flow-Bench/master. This is the current version of the project and may or may not be stable or functional at any given time. For the most recent stable release please download the latest release from the releases section linked to below.~~
 
-The Version 1 project goal is to work towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.
+~~The Version 1 project goal is to work towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.~~
 
-You can download the latest stable V1 version from the releases section:
+Version 1 is currently undergoing testing as a release candidate and can be download from the releases section:
 
 https://github.com/DeeEmm/DIY-Flow-Bench/releases
+
+The version 1 code is also being ported to the ESP32 platform. The ESP32 version does not have an official release yet but is a functional equivalent of the Arduino V1 code. The ESP32 port has the advantage that it can be accessed by WiFi and operated from a web browser.
+
+![DIY Flow Bench Web Interface](https://user-images.githubusercontent.com/3038710/126091666-33bf415b-cd2f-4015-b568-343fee437dcc.png)
+
+The current development version can be downloaded from the ESP32 development branch.
+
+[https://github.com/DeeEmm/DIY-Flow-Bench/tree/ESP32](https://github.com/DeeEmm/DIY-Flow-Bench/tree/ESP32)
+
+For updates on the current development status please visit the following discussion
+
+[https://github.com/DeeEmm/DIY-Flow-Bench/discussions/49](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/49)
 
 
 ## Version 2
 
-The V2 codebase has not been set up yet as it will use the V1 release as its basis. We have started mapping some items to the V2 release. You can view the progress so far in the project tracker:
+Work on the V2 codebase has already begun with some changes already integrated into the ESP32 codebase. You can view the progress so far in the project tracker:
 
 Some of the main features planned for V2 are:
 
