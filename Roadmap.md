@@ -24,7 +24,7 @@ https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
 ## ESP32 Port
 _Estimated ETA - Q4 2021_
 
-At the time of this update (July 2021) I have created a functional port of the V1 code to eh ESP32 platform that can be used via the serial API interface. My next steps are to create a web based UI along with WiFi management to round off the code changes. At this point the code will be peer tested and merged into the main branch.
+At the time of this update (July 2021) I have created a functional port of the V1 code to the ESP32 platform that can be used via the serial API interface. I have also started putting together a web based UI along with WiFi management to round off the code changes. At this point the code will be peer tested and merged into the main branch.
 
 Current progress on this project can be viewed at
 
