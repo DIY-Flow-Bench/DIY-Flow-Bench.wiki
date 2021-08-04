@@ -18,9 +18,13 @@ Below is a collection of reference material that you may find useful when design
 - http://www.microsquirt.info/maffactor_lsx.inc
 
 
-### Pressure
+### Pressure Sensors
 
 - https://au.mouser.com/datasheet/2/302/MPXV7007-1127050.pdf
+
+### Baro / Temp / Humidity
+
+- https://au.mouser.com/datasheet/2/783/bst_bme280_ds002-2238172.pdf
 
 
 ## Flow bench theory
@@ -28,6 +32,16 @@ Below is a collection of reference material that you may find useful when design
 - https://en.wikipedia.org/wiki/Air_flow_bench
 - http://dtec.net.au/Flowbench%20Design%20Guide.htm
 - http://www.diyporting.com/flowbench.html
+
+## Flow Bench Design
+
+- [http://dtec.net.au/Flowbench Design Guide.htm](http://dtec.net.au/Flowbench%20Design%20Guide.htm)
+- [https://www.musclecardiy.com/cylinder-heads/build-flow-bench-port-flow-testing-cylinder-heads-part-3/](https://www.musclecardiy.com/cylinder-heads/build-flow-bench-port-flow-testing-cylinder-heads-part-3/)
+- [https://performancetrends.com/ez_flow_system.htm](https://performancetrends.com/ez_flow_system.htm)
+- [https://performancetrends.com/PDFs/EZ Flow w Black Box.pdf](https://performancetrends.com/PDFs/EZ%20Flow%20w%20Black%20Box.pdf)
+- [http://instructables.com/id/Building-a-Flow-Bench/](http://instructables.com/id/Building-a-Flow-Bench/)
+- [https://blogs.brown.edu/engn1860rd/spring-2019-projects/group-1/group-1-constructing-and-testing-a-low-cost-flow-bench/](https://blogs.brown.edu/engn1860rd/spring-2019-projects/group-1/group-1-constructing-and-testing-a-low-cost-flow-bench/)
+- [https://youtu.be/cg77Uz31EX8](https://youtu.be/cg77Uz31EX8)
 
 
 ## Other flow bench projects
