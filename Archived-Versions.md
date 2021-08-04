@@ -1,4 +1,3 @@
-## Archives
 
 This section contains all old and / or archived versions
 
