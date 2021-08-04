@@ -2,9 +2,9 @@ The DIYFB project is based on an ESP32 processor and a custom interface PCB comm
 
 Shields are available fully assembled or can be purchased in kit form which includes the PCB along with the relevant components.
 
-You can also build your own PCB using the gerber files included in the projec, or design one from scratch if you wish.
+You can also make your own PCB using the gerber files included in the project, or design one from scratch if you wish.
 
-The shield contains the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
+The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
 
 The following sensors are included on the shield:
 
@@ -16,3 +16,12 @@ The following sensors are included on the shield:
 - Orifice differential pressure sensor
 - Stepper motor driver
 - Serial data interface
+
+In addition to this the following circuits are provided
+
+- PWM output for fan speed reference 
+- Relay outputs for fan motor control
+
+
+- Serial input for API control
+- Serial input for external gauge
