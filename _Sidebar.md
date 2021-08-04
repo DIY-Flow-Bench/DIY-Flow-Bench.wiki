@@ -20,7 +20,7 @@
 ## Support
 
 - [Community](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Community)
-= [News](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/News)
+- [News](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/News)
 
 ## Roadmap
 
