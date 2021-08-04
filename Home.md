@@ -94,20 +94,19 @@ https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.0.1-alpha
 If you want to help us with development or testing, please feel free to download the beta release or fork the current ESP32 repository. 
 
 - All bugs should be reported via the bug tracker - https://github.com/DeeEmm/DIY-Flow-Bench/issues
-- Please tag your posts with the Version 1 Project and Version 1 Release tags to help us to find them
-- Discussions relating to development can be found in the development forums over at https://diyflowbench.com/forum/development
+- Discussions relating to development can be found in the development [forums](https://discord.gg/85uk6dy)
 
 Good luck with your build and if you have any questions, feel free to reach out to us via the forums:
 
-https://diyflowbench.com/forum
+- [https://github.com/DeeEmm/DIY-Flow-Bench/discussions](https://github.com/DeeEmm/DIY-Flow-Bench/discussions)
 
 Or you can see if anyone is online at the Discord help page over at:
 
-https://discord.gg/85uk6dy
+- [https://discord.gg/85uk6dy](https://discord.gg/85uk6dy)
 
 Please also feel free to contribute to the discussions on our Facebook page:
 
-https://www.facebook.com/groups/diyflowbench/
+- [https://www.facebook.com/groups/diyflowbench/](https://discord.gg/85uk6dy)
 
 
 
