@@ -1,3 +1,5 @@
+- 18/07/21 UPDATE!! Code ported to ESP32 platform. New Web-GUI added.
+
 - 16/08/20 UPDATE!! Codebase stable. RC1 released
 
 - 03/08/20 UPDATE!! Revised codebase now providing stable CFM readings from MAF data files along with temp / baro / RH corrections from BME280 sensor. V1 branch has now been merged with master and all project documentation has been reviewed and updated where necessary. 
