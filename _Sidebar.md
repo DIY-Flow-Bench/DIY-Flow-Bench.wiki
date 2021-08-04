@@ -2,7 +2,8 @@
 
 - [Introduction](https://github.com/DeeEmm/DIY-Flow-Bench/wiki)
 
-## Building a Shield
+## Shield Design
+- [Overview](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/shield-overview)
 - [Component Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/1.-Component-selection)
 - [Hardware Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/2.-Hardware-Design.)
 - [Bill of Materials](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Bill-Of-Materials-(BOM))
