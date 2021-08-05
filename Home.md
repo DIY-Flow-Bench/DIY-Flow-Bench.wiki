@@ -16,29 +16,38 @@ The firmware runs on an ESP32 processor and runs out of the box without the need
 
 The firmware also includes the capability to record and store flow test data in the local file system on the ESP processor. Files can be managed using the in built file manager which supports download and upload capabilities.
 
+
+
 ### DIYFB Shield
 
 The DIYFB Shield is a custom shield specifically designed for the DIYFB application. It supports a number of different sensors along with inputs and outputs to interface with peripheral equipment. The shield works out-of-the-box with the DIY-Flow-Bench firmware. This provides a very quick pathway for non-tech-savvy users to get up and running with a plug-and-play solution. 
 
 Supplied either fully assembled or as a DIY kit, it can also provide a cheap and easy way for those more tech savvy users to build their own controller with PCB design files and BOMs made available for those who like to build things at a component level.
 
+
+
 ### Flow Bench Design
 
-The flow bench design is very much user-oriented. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shopvac as a vac source. However, if you want something a little better you can easily improve on this design by using a larger or multiple vac sources and more complicated bench design employing plenum chambers and reference orifices. There are many such designs available in printed publications and online.
+The flow bench design is very much user-oriented. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shopvac as a vac source. However, if you want something a little better you can easily improve on this design by using a larger or multiple vac sources and more complicated bench design employing plenum chambers and reference orifices. There are many such designs available in printed publications and online. 
 
-Our [Facebook Page](https://www.facebook.com/groups/diyflowbench) is a really good place to discuss bench design and get some ideas from the community. This is a path well trodden.
+A good place to start is our [Technical reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Reference-Information) section where we have captured some web based info including basic bench designs that should help you get started.
+
+Our [Facebook Page](https://www.facebook.com/groups/diyflowbench) is also a really good place to discuss bench design and get some ideas from the community. This is a path well trodden and there are many members that have built their own benches.
 
 The DIYFB project can also easily be retrofitted to existing benches offering existing bench users an upgrade pathway to use the DIYFB project with older style manometer benches or outdated controllers.
 
 
+
 ## Current Project Status
 
-- ~~V1 Release Candidate is available with feature development frozen for this release. ~~
+
+- ~~V1 Release Candidate is available with feature development frozen for this release~~
 - The V1RC code is currently being ported to the ESP32 platform and will be launched instead of the original V1RC Arduino code.
-- All new feature requests will be added to the V2 roadmap
 - The V1 release is a code-only release that aims to test and validate the basic project and physical bench design.
+- ~~All new feature requests will be added to the V2 roadmap.~~ (V2 Features are frozen)
 - Shield design is currently in process and will be completed for the V2 release.
 - More details on each version can be found below
+
 
 
 ## Version 1 (Currently RC1)
@@ -51,9 +60,7 @@ Version 1 is currently undergoing testing as a release candidate and can be down
 
 https://github.com/DeeEmm/DIY-Flow-Bench/releases
 
-The version 1 code is also being ported to the ESP32 platform. The ESP32 version does not have an official release yet but is a functional equivalent of the Arduino V1 code. The ESP32 port has the advantage that it can be accessed by WiFi and operated from a web browser.
-
-
+The version 1 code is currently being ported to the ESP32 platform. The ESP32 version release date is set for the 15th of August 2021. This version is a functional equivalent of the Arduino V1 codebut has the advantage that it can be accessed by WiFi and operated from a web browser. 
 
 The current development version can be downloaded from the ESP32 development branch.
 
@@ -64,29 +71,25 @@ For updates on the current development status please visit the following discuss
 [https://github.com/DeeEmm/DIY-Flow-Bench/discussions/49](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/49)
 
 
+
 ## Version 2
 
-Work on the V2 codebase has already begun with some changes already integrated into the ESP32 codebase. You can view the progress so far in the project tracker:
+Work on the V2 codebase is in progress with some changes already integrated into the ESP32 codebase. The planned launch date for the V2 beta is August 31st 2021 with the release candidate planned for September 30th. There will be a further period of review and testing before the official launch of the V2 release on October 31st.
 
-Some of the main features planned for V2 are:
+Some of the key features planned for V2 are:
 
 - Arduino shield design
 - Operate bench from tablet
 - Orifice and pitot bench support
 
+You can view the progress so far in the project tracker:
 
 https://github.com/DeeEmm/DIY-Flow-Bench/projects/3
 
 
 ## Previous / Archived Versions
 
-### Pre-Alpha Code
-
-If you just want to hook up a MAF sensor to an Arduino with a basic display, you can follow the connection schema for the current basic pre-alpha version. This is just a very basic sketch but will get you up and running and will provide you a base from which to work. You will need to determine your MAF scaling (the cfm to volts relationship) to be able to display the results in CFM but that's something that you can get from your MAFs datasheet or measure and calculate with some simple tests. (Check the forums for help on how to do this)
-
-You can download the pre-alpha code from the releases section:
-
-https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.0.1-alpha
+Please see the [Archived Versions](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Archived-Versions) section
 
 
 ## Contribute
