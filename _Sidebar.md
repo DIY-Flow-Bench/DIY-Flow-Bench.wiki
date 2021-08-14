@@ -5,19 +5,19 @@
 
 ## Shield Design
 - [Overview](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/shield-overview)
-- [Component Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/1.-Component-selection)
-- [Hardware Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/2.-Hardware-Design.)
+- [Component Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Component-selection)
+- [Hardware Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Hardware-Design.)
 - [Bill of Materials](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Bill-Of-Materials-(BOM))
 
 ## Code
-- [Installation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/3.-Installation)
-- [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/4.-Configuration)
-- [Customisation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/7.-Customisation)
+- [Installation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Installation)
+- [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
+- [Customisation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Customisation)
 - [MAF Data Files](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data-Files)
 
 ## Operation
-- [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/5.-Calibration)
-- [Operation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/6.-Operation)
+- [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibration)
+- [Operation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Operation)
 
 
 ## API
