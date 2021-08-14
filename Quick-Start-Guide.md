@@ -1,0 +1,40 @@
+If you are already familiar with the ESP32 platform or already have your programming environment setup to handle the ESP32 platform, you can jump right in with this quick start guide.
+
+## Requirements
+
+DIYFB runs on the ESP32 platform. It should run on any ESP32 based controller with at least 4meg of memory.
+
+## Hardware setup
+
+### Bare bones setup
+
+Out of the box the DIYFB controller is set up to work with the AC Delco 92281162 MAF sensor. No other sensors are required to be able to generate flow readings. Temperature, Humidity and Barometric sensor readings are set to a fixed value that can be configured in the configuration.h file. 
+
+_NOTE: Temperature, Humidity and Barometric sensor values are required to convert from Mass flow to volumetric flow._
+
+### Additional sensors. 
+
+The reference pressure sensor is not needed to read the flow from the MAF sensor, however it is advisable to consider using one if you want to ensure repeatable results or compare your results with other benches. Being able to use a repeatable reference pressure ensures that all of your tests utilise the same parameters which eliminates environmental factors.
+
+The addition of the reference pressure sensor along with temperature, humidity and barometric pressure also allows you to use the conversion features built into the software, this includes converting between reference pressures and converting from mass flow (kg/h) to volumetric flow (cfm) which is a more meaningful metric. If you are using fixed values for these sensors then you will need to ensure that the values are correct at the time of undertaking your readings. Obviously the best solution is to consider integrating these sensors into your build so that these values are always current and accurate.
+
+If you are using the DIYFB controller on an orifice or pitot style bench then the additional sensors along with a differential pressure sensor are required to be able to calculate the flow values.
+
+All sensors are included on the official DIYFB Shield.
+
+
+## Software setup
+
+- Download the current DIYFB release from the Github repository.
+- Compile and upload the code to the board.
+- Power up the board.
+- Join the AP WiFi network called "DIYFB". (The password is "123456789").
+- Visit http://diyfb.local in your browser.
+- You will be presented with a screen that tells you that you need to upload the web-servers index.html.gz file
+- Browse to the index.html.gz file in the ESP32/DIY-Flow-Bench/data/ folder of the repo you downloaded and upload it.
+- Reset the board.
+- Refresh your browser.
+- You can now access the DIYFB app.
+- If you want the DIYFB to join your local WiFi network you can edit the SSID and WiFi password details on the configuration screen.
+
+
