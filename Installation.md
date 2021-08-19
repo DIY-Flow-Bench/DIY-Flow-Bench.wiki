@@ -69,9 +69,9 @@ The ESP32 port is developed under the Arduino Editor. But to get the Arduino Edi
 
 Essentially there's three parts to installing the ESP32 firmware.
 
-- Setting up the Arduino Editor to recognise the board + handle SPIFFS transfer (SPIFFS - Serial Peripheral Interface Flash File System)
+- Setting up the Arduino Editor to recognise the board
 - Compiling and uploading the firmware
-- Transferring the webserver files to the SPIFFS Partition
+- Transferring the webserver files to the board
 
 ### Setting up the Arduino editor
 
@@ -81,13 +81,7 @@ You need to set up the editor...
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
-And set up SPIFFS...
-
-[https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/)
-
 ### Compiling and uploading the firmware
-
-Take a look in the configuration.h file for the Wifi settings. Change the settings for your own Wifi SSID / Password.
 
 In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'
 
@@ -95,32 +89,31 @@ Next you need to set up the partitions, go to Tools > Partition Scheme and selec
 
 Now you can compile and upload the firmware.
 
-### Transferring Files to the SPIFFS Partition
-
-The partitions you created above allocates a dedicated mount point for file storage. This houses files like the webserver files. Unfortunately these files are not uploaded when the firmware is uploaded and so must be transferred manually. Out of the box there is no direct access to the SPIFFS partition, so you need to use a third party uploader.
-
-There's a number of ways to do this, but the method outlined previously uses the Arduino editor and so should be manageable for most people.
-
-[https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/)
-
-If you want to look at other methods you can also use platformio CLI to transfer the files using the terminal (CMD prompt)
-
 ### Running the app
 
-Once the firmware and webserver files have been uploaded to the board it should automatically connect to your local WiFi network using the credentials you saved in the configuration file. To see what the IP address of the board is, open up the serial monitor in the Arduino IDE and reset the board. It will report whether the device has successfully connected to the WiFi network and echo the IP address.
-
-You can also access the IP address and SSID via the API using the following API calls
+The first time you run the app it will create a WiFi access-point called DIYFB. Connect to this Wifi Network using the following password
 
 ```
-I : Report IP Address
-S : Report IP SSID
+123456789
 ```
 
-To access the Flow Bench simply put the IP address into your browser like this...
+Once connected you should be able to type the following address into your browser
 
-http://192.168.1.76 
+[http://diyfb.local](http://diyfb.local)
 
-(your IP address will no doubt be different)
+If your computer does not support Multicast DNS you may have to access the application using its IP address. To find the IP address, open up the serial monitor and reboot the board. It will report system info including the IP address in the serial monitor.
+
+You should then be able to access the application. When accessing the application for the first time you will need to upload the index.html.gz page. This can be found in the data folder.
+
+Once uploaded you can refresh the page to view the application.
+
+A this stage there is no configuration data available (automatic creation is currently being finished off). However you can upload an example config.json file using the file manager. This file can be found in the '/src' folder.
+
+Once done you can edit the wifi SSID / password on the configuration page and save the data. When you reboot the board it will then connect to your local WiFi network using the credentials supplied.
+
+Currently the sensor handling along with the configuration and calibration handling are being finished off, so you can test drive the interface, but the sensors will not return any data. This should be uploaded and ready to commit over the coming days.
+
+
 
 ### Support
 
