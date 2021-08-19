@@ -1,69 +1,6 @@
-## Installing the code
+NOTE: Arduino version now depreciated.
 
-The code is designed to run on an Arduino MEGA 2560 and out of the box will work with the following setup
-
-- Arduino Mega 2560
-- DIY-Flow-Bench shield (future release)
-
-The code will run without a display and can be operated via a simple serial API using the Arduino serial monitor.
-
-You can also use a basic LCD keypad shield or alternately other display units supported by the tcmenu library. 
-
-You can also modify the pin designations to work with other hardware, there is more about this in the configuration and customisations sections of the WIKI
-
-To use the code, download the latest release from the releases page and then unpack into your local Arduino project folder or where ever you like to manage your Arduino project files. The default Arduino project folder can usually found at the following location
-
-`Documents/Arduino/`
-
-
-## Dependencies
-The program has a number of dependencies / libraries that must be available for it to work. 
-
-Unfortunately support for automatically managing libraries within projects does not exist on the Arduino platform and so it is something that has to be done manually.
-
-The required libraries are provided in the 'libraries' folder of the distribution for your convenience
-
-`/libraries/tcMenu`
-
-`/libraries/IoAbstraction`
-
-`/libraries/liquidCrystalIO`
-
-The following optional libraries may also be required based on the components that you use
-
-`/libraries/Sparkfun_BME280`
-
-If you get compile errors, then it is possible that one or more of these libraries are missing from your Arduino IDE, this is most likely if you have never used these libraries before in other projects. 
-
-Check your compile error messages to get an understanding of why the compile failed. To view these messages turn on verbose reporting in the Arduino IDE settings for 'compile' and 'upload'.
-
-If you do have missing dependencies, the fix is simple. All you need to do is copy the missing libraries into a location that the arduino IDE can find them. You have a couple of options for this...
-
-You can install the libraries via the Tools > Manage Libraries function in the Arduino IDE.
-
-If the library is not available within the IDE then you ay need to install it manually. The simplest way is to copy the libraries into the 'src' folder within the project. The 'src' folder is a special kind of folder that the Arduino IDE will search recursively inside for .cpp and .h files, making it a good place to put dependencies that your code needs. This is also a good solution if you have multiple Arduino projects that depend on different versions of the same library as it isolates the libraries from other projects.
-
-You can also copy the library files into your Arduino libraries folder. This can normally be found in /Documents/Arduino/libraries The caveat here is that these libraries will be available to your other Arduino projects. This can be a good or bad thing: Good for convenience but bad if you have multiple libraries that have the same name as this will give you errors at compile time. For this reason it is better to start off trying to compile the code without any libraries added and then only add those that it cannot find.
-
-In addition to the above libraries, the following standard libraries may be required and are available for installation within the Arduino IDE itself: (tools > manage libraries).
-
-`arduino-NVM`
-
-`liquidCrystalIO`
-
-## Windows 10 Adding Libraries from the DIY-Flow-Bench
- 
-1.	Download the latest release from the releases page and then unpack into your local Arduino project folder or where ever you like to manage your Arduino project files. 
-2.	Open up your Arduino folder using file explorer It should be in 
-C: \Documents\Arduino\libraries (The default Arduino project folder can usually found at this following location)
-3.	Open up the unzipped latest release DIY-Flow-Bench using file explorer and open the libraries sub folder to show the 4 library’s in a new window
-4.	Drag and drop each of the library folders from unzipped DIY-Flow-Bench\libraries to the C: \Documents\Arduino\libraries (The default Arduino project folder can usually found at this following location)
-5.	Now open up Arduino IDE and check that the libraries re added
-
-
-# ESP32 Port
-
-At present the ESP32 development branch is not officially supported, but if you want to download and install the code, the following instructions should help you get up and running
+At present whilst the ESP32 version is in development, support is not officially offered, but if you want to download and install the code, the following instructions should help you get up and running
 
 The ESP32 port is developed under the Arduino Editor. But to get the Arduino Editor to recognise the ESP32 board you need to install some additional libraries.
 
@@ -80,6 +17,19 @@ I'm going to cheat here and send you to another website as the methods to set up
 You need to set up the editor...
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
+### Dependencies
+
+The following dependencies are used in the project and should be installed via the library manager.
+
+
+- **WiFi.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (WiFi is part of the arduino-esp32 Library)
+- **AsyncTCP.h** [https://github.com/me-no-dev/AsyncTCP](https://github.com/me-no-dev/AsyncTCP)
+- **ESPAsyncWebServer.h** [https://github.com/me-no-dev/ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+- **SPIFFS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (SPIFFS is part of the arduino-esp32 Library)
+- **ArduinoJson.h**  [https://arduinojson.org/](https://arduinojson.org/) (Note V6 used)
+- **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
+
 
 ### Compiling and uploading the firmware
 
@@ -101,17 +51,19 @@ Once connected you should be able to type the following address into your browse
 
 [http://diyfb.local](http://diyfb.local)
 
-If your computer does not support Multicast DNS you may have to access the application using its IP address. To find the IP address, open up the serial monitor and reboot the board. It will report system info including the IP address in the serial monitor.
+If your computer does not support Multicast DNS (mDNS) you may have to access the application using its IP address. To find the IP address, open up the serial monitor and reboot the board. It will report system info including the IP address in the serial monitor.
 
-You should then be able to access the application. When accessing the application for the first time you will need to upload the index.html.gz page. This can be found in the data folder.
+You should then be able to access the application. When accessing the application for the first time it does not have a Web-UI file, you will need to upload the index.html.gz page manually. This can be found in the data folder. The application provides an upload dialog to do this via the browser.
 
 Once uploaded you can refresh the page to view the application.
 
-A this stage there is no configuration data available (automatic creation is currently being finished off). However you can upload an example config.json file using the file manager. This file can be found in the '/src' folder.
+Baseline configuration and calibration data is automatically created. Configuration data can be viewed and edited from the configuration tab in the Web-UI. 
 
 Once done you can edit the wifi SSID / password on the configuration page and save the data. When you reboot the board it will then connect to your local WiFi network using the credentials supplied.
 
-Currently the sensor handling along with the configuration and calibration handling are being finished off, so you can test drive the interface, but the sensors will not return any data. This should be uploaded and ready to commit over the coming days.
+NOTE: If the data in the configuration tab looks like capitalised text instead of vaida values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
+
+Currently the sensor handling along with the configuration and calibration handling are being finished off, so you can test drive the interface but the sensors will not return any data. This should be uploaded and ready to commit over the coming days.
 
 
 
