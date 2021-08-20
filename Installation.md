@@ -58,11 +58,12 @@ You should then be able to access the application. When accessing the applicatio
 Once uploaded you can refresh the page to view the application.
 
 Baseline configuration and calibration data is automatically created. Configuration data can be viewed and edited from the configuration tab in the Web-UI. 
+
+NOTE: If the data in the configuration tab looks like capitalised text instead of valid values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
+
 ## Connecting to local WiFi
 
-Once done you have the application running you can edit the WiFi SSID and WiFi password on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. Reboot the board it will then attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point.
-
-NOTE: If the data in the configuration tab looks like capitalised text instead of vaida values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
+Once done you have the application running you can edit the 'WiFi SSID' and 'WiFi Password' credentials on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. When you reboot the board it will automatically attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point (AP Mode) that can be accessed by using the credentials stored in the 'WiFi AP SSID' and 'WiFi AP Password' Fields.
 
 Currently the sensor handling along with the configuration and calibration handling are being finished off, so you can test drive the interface but the sensors will not return any data. This should be uploaded and ready to commit over the coming days.
 
