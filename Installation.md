@@ -10,7 +10,7 @@ Essentially there's three parts to installing the ESP32 firmware.
 - Compiling and uploading the firmware
 - Transferring the webserver files to the board
 
-### Setting up the Arduino editor
+## Setting up the Arduino editor
 
 I'm going to cheat here and send you to another website as the methods to set up the Arduino Editor are well covered and whilst I will eventually update the Wiki with more ESP32 specific instructions, at the moment I'm tied up with programming.
 
@@ -18,7 +18,7 @@ You need to set up the editor...
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
-### Dependencies
+## Dependencies
 
 The following dependencies are used in the project and should be installed via the library manager.
 
@@ -31,7 +31,7 @@ The following dependencies are used in the project and should be installed via t
 - **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
 
 
-### Compiling and uploading the firmware
+## Compiling and uploading the firmware
 
 In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'
 
@@ -67,6 +67,6 @@ Currently the sensor handling along with the configuration and calibration handl
 
 
 
-### Support
+## Support
 
 Please bear in mind that whilst this branch is still in development there is no official support offered for the ESP32 version. With that said, if you do need assistance or have found a bug or issue, please feel free to create a discussion in the forum, raise a bug report or post on the Discord channel.
