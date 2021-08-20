@@ -47,6 +47,8 @@ API functions are accessed using the following commands. NOTE: API commends are 
 ### Debug Commands
 
 
+'!' - Debug Mode (Enables Verbose messaging)
+
 'M' - Return MAF Data (NOTE: will only return data if flow > 0)
 
 'D' - Debug MAF on
