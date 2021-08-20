@@ -33,9 +33,9 @@ Installation of NodeJS and Gulp is outside of the scope of our support but is we
   }
 ```
 
-All packages have been installed and tested under node v16.7.0 / gulp 4.0.2 and are the specific versions that the provided gulpfile.js has been tested under. If you use the versions detailed herein, gulp should work as outlined, but can also be made to work under other versions should you prefer. 
+All packages have been installed and tested under node v16.7.0 / gulp 4.0.2 and are the specific versions that the provided gulpfile.js has been tested under. If you use the versions detailed herein, gulp should work as outlined. 
 
-Third party tools may also work. 
+Gulp can also be made to work under other versions should you prefer, just as third party tools can also be used to minify and compress the Web-UI source files. As long as the result is valid html/css/js it should work.
 
 ## Gulp build tasks
 
