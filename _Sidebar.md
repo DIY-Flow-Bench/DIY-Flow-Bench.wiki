@@ -36,7 +36,7 @@
 - [Archives](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Archived-Versions)
 
 
-## Developer Resources
+## Dev Resources
 
 - [API reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/API)
-- [WEB-UI]()
+- [WEB-UI](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/WEB-UI)
