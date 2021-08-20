@@ -39,7 +39,7 @@ Next you need to set up the partitions, go to Tools > Partition Scheme and selec
 
 Now you can compile and upload the firmware.
 
-### Running the app
+## Running the app
 
 The first time you run the app it will create a WiFi access-point called DIYFB. Connect to this Wifi Network using the following password
 
@@ -58,8 +58,9 @@ You should then be able to access the application. When accessing the applicatio
 Once uploaded you can refresh the page to view the application.
 
 Baseline configuration and calibration data is automatically created. Configuration data can be viewed and edited from the configuration tab in the Web-UI. 
+## Connecting to local WiFi
 
-Once done you can edit the wifi SSID / password on the configuration page and save the data. When you reboot the board it will then connect to your local WiFi network using the credentials supplied.
+Once done you have the application running you can edit the WiFi SSID and WiFi password on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. Reboot the board it will then attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point.
 
 NOTE: If the data in the configuration tab looks like capitalised text instead of vaida values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
 
