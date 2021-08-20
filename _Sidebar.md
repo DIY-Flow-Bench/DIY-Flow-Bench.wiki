@@ -40,3 +40,4 @@
 
 - [API reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/API)
 - [WEB-UI](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/WEB-UI)
+- [Language Support](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Langauge-Support)
