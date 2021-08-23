@@ -57,3 +57,19 @@ To calibrate the bench use the following procedure
 
 You can change the orifice reference values on the configurations screen. Simply enter and save the values that are appropriate for your calibration orifice.
 
+
+## Calibrating Sensors
+
+To address differences between the sensor value and the actual value, software 'trimpots' are available on each of the sensor input channels. These trimpots allow you to trim the value by adding an offset to the measured value.
+
+For example...
+
+```
+double mafMillivolts = (mafFlowRaw * (_hardware.getSupplyMillivolts() / 4095.0)) * 1000;
+mafMillivolts += MAF_TRIMPOT;
+return mafMillivolts;
+```
+
+The correct trimpot value can be determined by measuring the sensor output voltage and comparing it to the calculated voltage returned by the API. The trimport should be set to the difference between these two values to bring the calculated value in-line.
+
+Ideally this procedure should form part of the initial calibration when setting up your shield.
