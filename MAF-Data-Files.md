@@ -22,6 +22,17 @@ The mafData tables are interrogated by the _sensors_ class _getMafValue_ method.
 
 To add support for an additional MAF sensor you just need to create a datafile for it. There is an example file that you can copy and use as a template: "mafData/exampleMafData.h" or you can start with an existing sensor file. We recommend naming your file using the manufacturer and part number of your MAF, for example: "SIEMENS_5WK9605.h"
 
+- The 'h' file extension must be used. This identifies the files as a header file
+- Filename should preferably be ALL_CAPS_SNAKE_CASE
+
+Make note of the following variables
+
+- mafSensorType - This is used by the status dialog 
+- MAFoutputType - **VOLTAGE** or **FREQUENCY** style MAF sensors are supported
+- MAFdataUnit - **KG_H** or **MG_S**
+
+### Data Scaling
+
 If you are scaling your output from OEM datasheets you may need to translate the output from kg/hr into cfm. To convert from kg/h into CFM you can use the following formula:
 
 ```1 kg/h = 0.4803099 ft³/m```
