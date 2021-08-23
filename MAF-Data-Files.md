@@ -6,9 +6,13 @@ The lookup tables are in the format
 { key, value }
 ```
 
-This data is stored in arrays in dedicated files within the mafData folder.
+**Key** is expressed in Voltage or Frequency depending on the type of MAF sensor.
 
-You may note that floating point values are not used, eg **{1.25v, 2.45cfm}**, this helps reduce memory usage and also simplifies data handling.
+**Value** is the mass flow value expressed in kg/hour or milligrams/second
+
+This data is stored as an array in a mafData file within the mafData folder.
+
+You may note when looking at the mafData files that floating point values are not used, eg **{1.25v, 2.45cfm}**, this helps reduce memory usage and also simplifies data handling. Other points to note are...
 
 - Keys represent millivolts or hertz.
 - Data table length is not fixed 
@@ -16,18 +20,18 @@ You may note that floating point values are not used, eg **{1.25v, 2.45cfm}**, t
 - Keys do not need to start at zero
 - Keys do not need to finish at a specific value
 
-The mafData tables are interrogated by the _sensors_ class _getMafValue_ method. Essentially whatever value is inputted into the method will result in the relevant lookup table value being returned. 
+The mafData tables are interrogated by software using the measured sensor value. This value may be voltage or frequency. Essentially whatever value is inputted into the software, will result in the relevant lookup table value being returned from teh table. If an exact match is not found, the output value is interpolated from adjacent results.
 
 ### Adding a MAF sensor
 
-To add support for an additional MAF sensor you just need to create a datafile for it. There is an example file that you can copy and use as a template: "mafData/exampleMafData.h" or you can start with an existing sensor file. We recommend naming your file using the manufacturer and part number of your MAF, for example: "SIEMENS_5WK9605.h"
+To add support for an additional MAF sensor you first need to create a datafile for it. There is an example file that you can copy and use as a template: "mafData/exampleMafData.h" or you can start with an existing sensor file. We recommend naming your file using the manufacturer and part number of your MAF, for example: "SIEMENS_5WK9605.h"
 
-- The 'h' file extension must be used. This identifies the files as a header file
+- The 'h' file extension must be retained. This identifies the file as a header file
 - Filename should preferably be ALL_CAPS_SNAKE_CASE
 
-Make note of the following variables
+Next make sure you set the appropriate values for the following variables
 
-- mafSensorType - This is used by the status dialog 
+- mafSensorType - This is used by the status dialog (generally same as the filename)
 - MAFoutputType - **VOLTAGE** or **FREQUENCY** style MAF sensors are supported
 - MAFdataUnit - **KG_H** or **MG_S**
 
@@ -49,7 +53,7 @@ You may also need to convert from volts to millivolts:
 
 Once you have created your data file, all that is left to do is to tell the software to use it. You can do this by adding a file include call, to point at your MAF file. This is done in the configuration.h file. Just search for 'CONFIGURE MAF' to find the relevant section and look for a statement that looks like this...
 
-```#include 'mafData/sensor_Part_Number.h'```
+```#include 'mafData/YOUR_NEW_MAF_FILE.h'```
 
 Comment out any other MAF data file include statements and add one to point at your new file. There should only be one such include statement active at any time.
 
