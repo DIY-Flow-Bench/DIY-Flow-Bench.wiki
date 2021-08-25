@@ -1,14 +1,16 @@
 ## API Overview
 
-From V1 Beta Release #9 the controller can be interrogated via simple serial API. All functions that are available in the LCD menu are also accessible via the API using a simple state interrogation > response protocol.
+The controller can be interrogated via a simple serial API. All functions that are available in the WebUI are also accessible via the API using a simple state interrogation > response protocol.
 
 You can access these responses by simply sending the appropriate character via the Serial Monitor in the Arduino IDE. Make sure that you don't send additional line endings (CR/LF).
 
 The full command list is included below. There are also some additional debug functions that are only available to the API.
 
-Using the serial monitor when initially putting your project together makes project testing much easier than navigating the screen to test sensors.
+Using the serial monitor when initially putting your project together makes project testing much easier than having to use the WebUI
 
-The API can easily be interrogated by third party applications. From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation. 
+The API can easily be interrogated by third party applications. 
+
+From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation. 
 
 NOTE: CRC is temporarily disabled on ESP32
 
