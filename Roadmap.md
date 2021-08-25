@@ -1,28 +1,5 @@
-## UPDATE: 
-
-Covid has had a big impact on this project but the project is still alive and I am currently still working on active development with a port to the ESP32 platform which will offer an easier to implement and higher quality user interface and data logging.
-
-
-
-
-***
-
-
-## Version 1 
-_Completed Aug 2020_
-
-Basic functional flow bench controller with DIY hardware
-
-The code development was completed in August 2020 but peer validation testing was unable to be finalised due to the impact of Covid
-
-The V1 Project archive can be viewed at
-
-https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
-
-
-
-## Version 2.0 (ESP32 Port)
-_Completed August 25 2021_
+## Version 2.0 Release Candidate 1
+_Launched August 25 2021_
 
 ESP32 Port completed and code merged back into main as V.2.0
 
