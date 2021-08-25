@@ -41,45 +41,28 @@ The DIYFB project can also easily be retrofitted to existing benches offering ex
 ## Current Project Status
 
 
-- ~~V1 Release Candidate is available with feature development frozen for this release~~
-- The V1RC code is currently being ported to the ESP32 platform and will be launched instead of the original V1RC Arduino code.
-- The V1 release is a code-only release that aims to test and validate the basic project and physical bench design.
-- ~~All new feature requests will be added to the V2 roadmap.~~ (V2 Features are frozen)
-- Shield design is currently in process and will be completed for the V2 release.
+- V2 Release Candidate is available with feature development frozen for this release
+- Shield design is currently in process and will be completed for the V2.1 release.
 - More details on each version can be found below
 
+## Version 2.0
+
+This is the ESP32 port of the original Arduino code. The current release candidate is available for download from the [releases page](https://github.com/DeeEmm/DIY-Flow-Bench/releases)
+
+Key features of this release are
+
+- Operate bench from tablet / computer / phone
+- Port to ESP32 platform
+- Improved calibration functionality
 
 
-## Version 1 (Currently RC1)
+## Version 2.1
 
-~~Currently we are developing the code into what we hope will end up as a stable Version 1 release. The code can be found under DIY-Flow-Bench/master. This is the current version of the project and may or may not be stable or functional at any given time. For the most recent stable release please download the latest release from the releases section linked to below.~~
+Work on the V2.1 codebase is in progress. The planned launch date for the V2.1 beta is August 31st 2021 with the release candidate planned for September 30th. There will be a further period of review and testing before the official launch of the V2.1 release on October 31st.
 
-~~The Version 1 project goal is to work towards a basic stable codebase and generic hardware design that gives validated, accurate, stable results and can be built by anyone from readily available materials.~~
+Some of the key features planned for V2.1 are:
 
-Version 1 is currently undergoing testing as a release candidate and can be download from the releases section:
-
-https://github.com/DeeEmm/DIY-Flow-Bench/releases
-
-The version 1 code is currently being ported to the ESP32 platform. The ESP32 version release date is set for the 15th of August 2021. This version is a functional equivalent of the Arduino V1 codebut has the advantage that it can be accessed by WiFi and operated from a web browser. 
-
-The current development version can be downloaded from the ESP32 development branch.
-
-[https://github.com/DeeEmm/DIY-Flow-Bench/tree/ESP32](https://github.com/DeeEmm/DIY-Flow-Bench/tree/ESP32)
-
-For updates on the current development status please visit the following discussion
-
-[https://github.com/DeeEmm/DIY-Flow-Bench/discussions/49](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/49)
-
-
-
-## Version 2
-
-Work on the V2 codebase is in progress with some changes already integrated into the ESP32 codebase. The planned launch date for the V2 beta is August 31st 2021 with the release candidate planned for September 30th. There will be a further period of review and testing before the official launch of the V2 release on October 31st.
-
-Some of the key features planned for V2 are:
-
-- Arduino shield design
-- Operate bench from tablet
+- Data-logging
 - Orifice and pitot bench support
 
 You can view the progress so far in the project tracker:
