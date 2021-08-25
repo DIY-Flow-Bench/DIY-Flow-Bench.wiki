@@ -2,6 +2,15 @@
 This section contains all old and / or archived versions
 
 
+## Version 2.0 (ESP32 Port)
+_Completed August 25 2021_
+
+ESP32 Port completed and code merged back into main as V.2.0
+
+the ESP32 Project archive can be viewed at
+
+https://github.com/DeeEmm/DIY-Flow-Bench/projects/4
+
 
 ## Version 1 
 _Completed Aug 2020_
