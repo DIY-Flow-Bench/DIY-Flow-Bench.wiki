@@ -27,7 +27,7 @@
 ## Support
 
 - [Forums](https://github.com/DeeEmm/DIY-Flow-Bench/discussions)
-- [Discuss](https://discord.gg/eAbktJj)
+- [Discord](https://discord.gg/eAbktJj)
 
 ## About
 
