@@ -1,3 +1,5 @@
+- 25/08/21 UPDATE!! The ESP32 port is now complete and the codebase has been merged back into the main repo. Everything has been bundled up into a new release - V.2.0-RC.1. 
+
 - 18/07/21 UPDATE!! Code ported to ESP32 platform. New Web-GUI added.
 
 - 16/08/20 UPDATE!! Codebase stable. RC1 released
