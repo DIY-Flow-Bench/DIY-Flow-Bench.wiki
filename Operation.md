@@ -1,80 +1,34 @@
-Operation of the bench is relatively simple. Bench readings can either be taken from the LCD menu screen or via the serial API.
+Operation of the bench is relatively simple. 
 
-NOTE: This information is superseded on the ESP32 version and will be updated once the ESP version has been merged with the main
+The WebUi shows the current status of the flown bench and provides the interface to control its operation. The webUI is split up into two main sections, the Dashboard and the Configuration page.
 
-## Menu 
+## Dashboard
 
-The LCD menu items are explained below:
+The dashboard shows the current sensor value readings
 
-### Main Menu
-* Flow - Flow in (cfm)
-* PRef - Reference Pressure (in/wg)
-* Pitot - Pitot pressure differential (% of PRef)
-* AFlow - Adjusted flow (cfm)
-* ARef - Adjusted flow target reference pressure (in/wg)
-* Baro - Barometric pressure (kPa)
-* Temp - Temperature (degrees centigrade)
-* RelH - Relative Humidity (%)
-* Ver - Software Version
-* Bld - Software Build number
+- Flow in cfm
+- Reference pressure in inches of water (in/aq)
+- Pitot pressure differential (in/aq)
+- Ambient temperature
+- Barometric pressure
+- Relative humidity
 
-### Calibration Menu
-* Leak Test Chk - Perform a leak test
-* Leak Test Cal - Perform leak test calibration routine
-* Cal Flow - Perform MAF calibration routine
+The dashboard also contains controls to operate the bench
 
-### Sensor Test Menu
-* MAF - Display MAF sensor Voltage
-* Pitot - Display Pitot sensor Voltage
-* PRef - Display Reference Pressure sensor Voltage
+- Refresh - Update the sensor values
+- On - Stream sensor values until off button is pressed. 
+- Off - stop sensor value update.
 
-## Calibration
+In addition the On/Off buttons also control the GPIO outputs for the vacuum source.
 
-Before using the bench to take measurements it will need to be calibrated. There are two calibrations that need to be carried out.
+## Configuration
 
-1. Leak test calibration
-2. Calibration offset.
+The configuration page contains the configuration settings for the flown bench. Settings can be modified by typing directly into the relevant field. The updated values can then be saved using the save button.
 
-Both calibration methods are explained in the section called 'Calibration'
+### File Manager
 
-Before using the bench each time it is good practice to perform a leak test to check whether there are any air leaks in the system. Air leaks will affect the accuracy of the bench.
+The file manager dialog allows the user to view and edit the contents of the local file server, including downloading, deleting and uploading files
 
-## Performing a leak test
+### Status
 
-Performing a leak test is similar to undertaking the leak test calibration:
-
-- Select 'Leak Test Check' from the 'Settings' menu
-- Seal off the end of the test well so that it is air-tight
-- Start the bench
-- Hit the select button
-- The display will compare the current test pressure against that stored in the memory
-- If the test pressure is within leakTestTolerance of the stored value, the test will be considered a pass
-- The test results are displayed on the screen (Pass / Fail)
-
-
-## Adjusted Flow
-
-The display shows the flow value at the current reference pressure. If you want to view the flow at alternate reference pressures you can so do using the 'Adjusted Flow' menu item (AFlow). 
-
-To display the flow rate for any given reference pressure value, you must first set the reference pressure in the 'ARef' menu item. You can do this as follows:
-
-- Highlight 'ARef'
-- Click the select button
-- Use the up/down controls to change the value to the desired setting (in/wg)
-- Click the select button again
-
-The Adjusted flow reading will now show the equivalent flow at the selected reference pressure
-
-## Pitot
-
-The 'Pitot' menu item shows the difference between the reference pressure and the pressure seen at the probe end.
-
-This will display both a positive and negative deviation provided that you are using a differential pressure sensor that can handle both pressure and vacuum.
-
-## Software version
-
-You can view the currently installed software and build version under the 'Code Version' and 'Build Version' entries in the 'Settings' menu
-
-If you are running the latest software from the development branch, this will help you to determine if you are up to date. All commits to development branches are labelled with a unique build number that coincides with the this number.
-
-
+The status dialog shows the current system status to the user. This is especially useful if you want to view what settings are set in the configuration file.
