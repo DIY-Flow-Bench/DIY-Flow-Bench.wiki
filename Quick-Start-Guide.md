@@ -25,7 +25,7 @@ All sensors are included on the official DIYFB Shield.
 
 ## Software setup
 
-- Download the current DIYFB release from the Github repository.
+- Download the current DIYFB release from the [Releases page](https://github.com/DeeEmm/DIY-Flow-Bench/releases).
 - Compile and upload the code to the board.
 - Power up the board.
 - Join the AP WiFi network called "DIYFB". (The password is "123456789").
