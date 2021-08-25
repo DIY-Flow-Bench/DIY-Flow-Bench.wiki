@@ -1,8 +1,4 @@
-NOTE: Arduino version now depreciated.
-
-At present whilst the ESP32 version is in development, support is not officially offered, but if you want to download and install the code, the following instructions should help you get up and running
-
-The ESP32 port is developed under the Arduino Editor. But to get the Arduino Editor to recognise the ESP32 board you need to install some additional libraries.
+The ESP32 code is developed within the Arduino Editor. But to get the Arduino Editor to recognise the ESP32 board you need to install some additional libraries.
 
 Essentially there's three parts to installing the ESP32 firmware.
 
@@ -64,11 +60,3 @@ NOTE: If the data in the configuration tab looks like capitalised text instead o
 ## Connecting to local WiFi
 
 Once done you have the application running you can edit the 'WiFi SSID' and 'WiFi Password' credentials on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. When you reboot the board it will automatically attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point (AP Mode) that can be accessed by using the credentials stored in the 'WiFi AP SSID' and 'WiFi AP Password' Fields.
-
-Currently the sensor handling along with the configuration and calibration handling are being finished off, so you can test drive the interface but the sensors will not return any data. This should be uploaded and ready to commit over the coming days.
-
-
-
-## Support
-
-Please bear in mind that whilst this branch is still in development there is no official support offered for the ESP32 version. With that said, if you do need assistance or have found a bug or issue, please feel free to create a discussion in the forum, raise a bug report or post on the Discord channel.
