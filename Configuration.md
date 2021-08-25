@@ -1,235 +1,228 @@
 ## Configuring your flow bench
 
-~~To configure your flow bench you will need to change the configuration settings in the configuration file~~
+To configure your flow bench you will need to change some configuration settings in the configuration file. This sets up the system hardware and determines what kind of flow bench you have along with what kind of sensors you are using.
 
-~~All user editable settings can be found within configuration.h~~
+The configuration.h file iis shown below. It includes detailed comments for each option.
 
-vA brief explanation of each section is included here but detailed comments can also be found within the configuration file itself.~~
-
-All settings can be accessed via the web user interface. Please see the ESP32 section below for details.
-
-The Arduino V1 settings listed below will be removed when the ESP branch is merged into main
+The remaining settings are set via the web user interface.
 
 ***
 
 
-
-### Language Settings
-_Language file_
-* char LANGUAGE_FILE = "EN_Language.h";
-
-***
-
-
-### General Settings
-
- _Minimum pressure that we consider the bench is 'operational' / 'running' / vac source is on_
-* #define MIN_BENCH_PRESSURE 0    
-
-_Flow rate in cfm below which bench is considered off_
-* #define MIN_FLOW_RATE 3                  
-
-_Number of scans over which to average output (helps stabilise results)_
-* #define CYCLIC_AVERAGE_BUFFER 5          
-
-_Minimum voltage that we consider the bench is 'operational' / 'running' / vac source is on_
-* #define MIN_MAF_MILLIVOLTS 100
-
-_Lowest test pressure bench will generate accurate results._
-* #define minTestPressurePercentage 80 
-
-***
-
-
-### Select Board Type
-
- _Uncomment / Comment board as required. (Default Board is Mega2560.)_
-_Additional boards can be added in boards.h_
-* #define ARDUINO_MEGA_2560
-* //#define ARDUINO_UNO
-
-***
+```
+/***********************************************************
+* SYSTEM SETTINGS
+***/
+#define BOOT_MESSAGE "May the flow be with you..."
+#define showAlarms true
+#define MIN_REFRESH_RATE 200
+#define LANGUAGE_FILE "language/EN_Language.h"
 
 
 
-### Configure Communications
+/***********************************************************
+* What style of bench is this?
+***/
+#define MAF_STYLE_BENCH
+//#define ORIFICE_STYLE_BENCH
+//#define PITOT_STYLE_BENCH
+//#define VENTURI_STYLE_BENCH
+
+
+
+/***********************************************************
+* DEFAULT USER SETTINGS
+***/
  
-_Enable / Disable API_
-* #define API_ENABLED                    
-
-_Add checksum to serial API response_
-* //#define DISABLE_API_CHECKSUM 
-
-_Delimiter used in API response_
-* #define API_DELIM ':'
-
-_Serial0 enabled - Tx / Rx (Pins 1/0 on MEGA + serial monitor)_
-* #define SERIAL0_ENABLED                
-
-_Serial0 communication speed_
-* #define SERIAL0_BAUD_RATE 9600          // default 9600 
-
-_Serial1 enabled - Tx / Rx (Pins 18/19 on MEGA + serial monitor)_
-* #define SERIAL1_ENABLED                 
-
-_Serial1 communication speed_
-* #define SERIAL1_BAUD_RATE 9600          // default 9600 
-
-_BME I2C address_
-* #define BME280_I2C_ADDR 0x77            // (default 0x77) / Alternate 0x76         
-
-***
+#define MIN_TEST_PRESSURE_PERCENTAGE 80                     // Lowest test pressure bench will generate accurate results. Please see note in wiki
+#define CONF_API_ENABLED                                    // enable API
+#define CONF_DISABLE_API_CHECKSUM                           // Add checksum to serial API response TODO: UPDATE CHECKSUM TO NATIVE ESP32 CRC32
 
 
 
-### Configure Alarms
- 
-_Display alarms on screen (overwrites display until acknowledged)_
-* #define showAlarms true 
+/***********************************************************
+* CONFIGURE FILESYSTEM
+***/
 
-***
-
-
-
-### Configure Manometers
-
-_Flow Manometer_
-* //#define FLOW_MANOMETER
-* #define FLOW_MANOMETER_I2C_ADDR
-
-_Pitot Manometer_
-* //#define PITOT_MANOMETER
-* #define PITOT_MANOMETER_I2C_ADDR
-
-_Pitot Bar Meter
-* //#define PITOT_BARMETER
-* #define PITOT_BARMETER_I2C_ADDR
-* #define PITOT_BARMETER_INVERT
-
-***
+#define FORMAT_FILESYSTEM_IF_FAILED true
 
 
 
-### TC Menu / Display Settings
 
-* #define showRemoteDialogs true   
+/***********************************************************
+* SELECT BOARD TYPE 
+*
+* Default ESP32DUINO 
+***/
 
-***
+//#define DIYFB_SHIELD                    
+#define ESP32DUINO
 
 
-### Configure MAF
 
-_Uncomment to enable_
 
-_Test Data_ 
-* #include "mafData/TEST.h"   
+/***********************************************************
+* CONFIGURE COMMUNICATIONS
+***/
+
+// (default 0x77) / Alternate 0x76
+#define BME280_I2C_ADDR 0x77            
   
-_GM_LS2 MAF_
-* //#include "mafData/GM_LS2.h"     
 
-_PMAS MH95-3000 in 100mm housing_
-*//#include "mafData/MH95-3000-100.h"   
+
+
+/***********************************************************
+* CONFIGURE MAF
+* Uncomment active MAF
+* If you want to modify the code to include additional MAF sensors
+* You will need to create your own MAF data file. Use exampleSensor.h as an example
+***/
     
-_Example key > value data file (duplicate this as required)_     
-* //#include "mafData/exampleKeyValueData.h"
+// Uncomment One sensor only
+#define MAF_SENSOR_FILE "mafData/ACDELCO_92281162.h" 
+// #define MAF_SENSOR_FILE "mafData/ACDELCO_19330122.h" 
+// #define MAF_SENSOR_FILE "mafData/VDO_AFM_043.h"
 
-_Example Analog point data file (duplicate this as required)_  
-* //#include "mafData/exampleAnalogData.h" 
+// #define MAF_SENSOR_FILE  "MH95_3000_100"                 // PMAS MH95-3000 in 100mm housing              
+// #define MAF_SENSOR_FILE  "mafData/SIEMENS_5WK9605"       // Data from Tonys tests
+// #define MAF_SENSOR_FILE  "mafData/DELPHI_AF10118"        // kg/hr - Data from efidynotuning.com/maf.htm 
 
-_SIEMENS_5WK9605 MAF_
-* //#include "mafData/SIEMENS_5WK9605.h"     
-
-_DELPHI_AF10118_
-* //#include "mafData/DELPHI_AF10118.h"  
-
-***
+// #define MAF_SENSOR_FILE  "mafData/TEST"                  // Test Data
 
 
-
-### Configure Reference Pressure Sensor
-
-_Uncomment to enable MPXV7007 Sensor_
-* // #define REF_MPXV7007 
-
-_Uncomment to enable MPX4250 Sensor_
-* // #define REF_MPX4250
-
-***
-
-### Configure Pitot Sensor
-
-_Uncomment to enable MPXV7007DP Sensor_
-* //#define PITOT_MPXV7007DP                  
-
-_Uncomment to enable CUSTOM Sensor_
-* //#define PITOT_OTHER_TYPE
-
-***
-
-### Configure BARO Sensor
-
-_Uncomment to enable BARO_SPARKFUN_BME280 Sensor_
-* //#define BARO_SPARKFUN_BME280
-
-_Uncomment to enable BARO_MPX4115 Sensor_
-* //#define BARO_MPX4115 
-
-_Uncomment to enable BARO_ADAFRUIT_BME280 Sensor_
-* //#define BARO_ADAFRUIT_BME280              
-
-***
-
-
-### Configure Temperature Sensor
-
-_Uncomment to enable TEMP_SPARKFUN_BME280 Sensor_
-* //#define TEMP_SPARKFUN_BME280
-
-_Uncomment to enable TEMP_ADAFRUIT_BME280 Sensor_
-* //#define TEMP_ADAFRUIT_BME280
-
-_Uncomment to enable SIMPLE_TEMP_DHT11 Sensor_
-* //#define SIMPLE_TEMP_DHT11 
-
-***
-
-
-### Configure Humidity Sensor
-
-_Uncomment to enable RELH_SPARKFUN_BME280 Sensor_
-* //#define RELH_SPARKFUN_BME280
-
-_Uncomment to enable SIMPLE_RELH_DHT11 Sensor_
-* //#define SIMPLE_RELH_DHT11 
-
-_Uncomment to enable RELH_ADAFRUIT_BME280 Sensor_
-* //#define RELH_ADAFRUIT_BME280
-
-***
+#define MAF_TRIMPOT 0.0
 
 
 
-### Leak test settings
+/***********************************************************
+* CONFIGURE REFERENCE PRESSURE SENSOR
+* If you want to modify the code to include additional reference pressure sensors
+* You will need to add your volts to kPa algorithm in the function calculateRefPressure()
+***/
+#define DEFAULT_REF_PRESS 1
 
-_Leak test tolerance in cfm_
-* #define leakTestTolerance 2    
+// Uncomment One line only
+#define PREF_SENSOR_NOT_USED
+// #define PREF_SENSOR_TYPE_LINEAR_ANALOG 
+// #define PREF_SENSOR_TYPE_MPXV7007      
+// #define PREF_SENSOR_TYPE_MPX4250         
 
-***
+#define PREF_TRIMPOT 0.0
+#define PREF_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
 
 
-### Calibration Settings
 
-_ Reference pressure that calibration orifice was measured at (leave at 10" if calibrating with CD)_
-* #define calibrationRefPressure 10         
+/***********************************************************
+* CONFIGURE DIFFERENTIAL PRESSURE SENSOR
+* If you want to modify the code to include additional reference pressure sensors
+* You will need to add your volts to kPa algorithm in the function calculateDiffPressure()
+***/
+#define DEFAULT_DIFF_PRESS 1
 
-_Flow rate for calibration orifice (NOTE: Standard flow rate is 14.4cfm for a CD @ 10"/wg_)
-* #define calibrationFlowRate 14.4       
+// Uncomment One line only
+#define PDIFF_SENSOR_NOT_USED
+// #define PDIFF_SENSOR_TYPE_LINEAR_ANALOG 
+// #define PDIFF_SENSOR_TYPE_MPXV7007             
 
-***
+#define PDIFF_TRIMPOT 0.0
+#define PDIFF_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
 
-### Advanced Calibration Settings
 
-_Not used at this time_
-* #define calibrationPlateHighCFM 100       // Flow rate for large calibration orifice
-* #define calibrationPlateMidCFM 50         // Flow rate for med calibration orifice
-* #define calibrationPlateLowCFM 10         // Flow rate for small calibration orifice
+
+
+/***********************************************************
+* CONFIGURE PITOT PRESSURE SENSOR
+* If you want to modify the code to include additional pitot pressure sensors
+* You will need to add your volts to kPa algorithm in the function calculatePitotPressure()
+* Note Pitot sensors need to be a differential pressure sensor (DP)
+***/
+
+// Uncomment One line only
+#define PITOT_SENSOR_NOT_USED
+// #define PITOT_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from PITOT_PIN
+// #define PITOT_SENSOR_TYPE_MPXV7007DP
+
+#define PITOT_TRIMPOT 0.0
+#define PITOT_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
+
+
+/***********************************************************
+* CONFIGURE BARO SENSOR
+*
+* Default Baro 101.3529kpa - standard sea level baro pressure (14.7 psi) 
+***/
+
+
+// Uncomment One line only
+#define BARO_SENSOR_TYPE_FIXED_VALUE
+// #define BARO_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from REF_BARO_PIN
+// #define BARO_SENSOR_TYPE_REF_PRESS_AS_BARO
+// #define BARO_SENSOR_TYPE_ADAFRUIT_BME280
+// #define BARO_SENSOR_TYPE_SPARKFUN_BME280
+// #define BARO_SENSOR_TYPE_MPX4115
+
+#define DEFAULT_BARO 101.3529
+#define BARO_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
+#define startupBaroScalingFactor 1                          // scaling factor when using reference pressure sensor for baro correction
+#define startupBaroScalingOffset 100                        // scaling offset when using reference pressure sensor for baro correction
+
+#define BARO_TRIMPOT 0.0
+
+
+
+/***********************************************************
+* CONFIGURE TEMPERATURE SENSOR
+*
+* Default 21 Degrees Celsius
+***/
+#define DEFAULT_TEMP 21                                     // Value to return if no sensor used
+#define TEMP_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
+
+// Uncomment One line only
+//#define TEMP_SENSOR_NOT_USED
+#define TEMP_SENSOR_TYPE_FIXED_VALUE
+// #define TEMP_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from TEMPERATURE_PIN
+// #define TEMP_SENSOR_TYPE_SPARKFUN_BME280
+// #define TEMP_SENSOR_TYPE_ADAFRUIT_BME280
+// #define TEMP_SENSOR_TYPE_SIMPLE_TEMP_DHT11
+
+#define TEMP_TRIMPOT 0.0
+#define TEMP_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
+
+
+
+/***********************************************************
+* CONFIGURE HUMIDITY SENSOR
+*
+* Default 36% Rel H
+***/
+#define DEFAULT_RELH 36                                     // Value to return if no sensor used
+#define RELH_ANALOG_SCALE 1.0                               // Scaling factor for raw analog value
+
+// Uncomment ONE of the following
+//#define RELH_SENSOR_NOT_USED
+#define RELH_SENSOR_TYPE_FIXED_VALUE
+// #define RELH_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from HUMIDITY_PIN
+// #define RELH_SENSOR_TYPE_SPARKFUN_BME280
+// #define RELH_SENSOR_TYPE_ADAFRUIT_BME280
+// #define RELH_SENSOR_TYPE_SIMPLE_RELH_DHT11
+
+#define RELH_TRIMPOT 0.0
+
+
+/***********************************************************
+* ADVANCED CALIBRATION SETTINGS
+*
+* For a more detailed explanation of these settings
+*
+***/
+
+// NOTE: This method is currently unused
+// It is not clear if this method would produce usable results for all sensors.
+// Suggest that once project is stable, method is implimented and results compared against known good data to validate 
+
+// generate MAF data table using three point method
+#define calibrationPlateHighCFM 100                 // Flow rate for large calibration orifice
+#define calibrationPlateMidCFM 50                   // Flow rate for med calibration orifice
+#define calibrationPlateLowCFM 10                   // Flow rate for small calibration orifice
+```
