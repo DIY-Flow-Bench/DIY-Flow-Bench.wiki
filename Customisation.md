@@ -1,6 +1,6 @@
 ## Customising the code
 
-If you want to run different display units or integrate different MAF or Pressure sensors or compile for different platforms, then you can use the following guides to help you to customise the code.
+If you want to integrate different MAF or Pressure sensors or compile for different platforms, then you can use the following guides to help you to customise the code.
 
 ## Adding a new MAF sensor
 
@@ -46,36 +46,6 @@ Once you have created your data file, all that is left to do is to tell the soft
 Comment out any other MAF data file include statements and add one to point at your new file. There should only be one such include statement active at any time.
 
 Further discussions on MAF data file creation can be found in the forums - https://diyflowbench.com/forum/mafdata/5-creating-your-maf-data-file#7
-
-
-~~## Menu System (Displays)~~
-
-~~The project is built pre-configured to use an Arduino Mega 2560 and a standard 4x20 LCD display connected via I2C bus, along with a click wheel encoder as an input device. The display, input device and menu system are all handled by the tcMenu library.~~
-
-~~If you want to change the configuration to utilise a different display or input device, then you can use the tcMenu Designer application to generate a different tcMenu library. No other code changes are required.~~
-
-~~To generate a new tcMenu configuration, first you must download the tcMenuDesign application from the tcMenu GIThub page. Versions are available for all platforms~~
-
-~~https://github.com/davetcc/tcMenu/releases~~
-
-~~1. If you have not done so already, copy the DIY-Flow-Bench project to your local computer.~~
-~~2. Open the tcMenu Designer application.~~
-~~3. Open the DIY-Flow-Bench project file which you can find in the root of the DIY-Flow-Bench project (it's called menu.emf but may have a different suffix to the name depending on version).~~
-~~4. From the tcMenu Designer applications 'Code' menu, select 'Generate Code'. This will open up a dialog.~~
-~~5. In the Code Generator dialog you can select the platform, input type and display type.~~
-~~6. You can also change the pins and parameters in the lower portion of the dialog.~~
-~~7. When you are happy, click on the 'Generate Code' button.~~
-
-~~The application will then re-generate and replace the following files:~~
-
-~~- DIY-Flow-Bench_menu.h~~
-~~- DIY-Flow-Bench_menu.cpp~~
-
-~~It should also add any library files needed to your IDE~~
-
-~~If you want to customise the menu any further than this, for example add additional menu items, you can find more information on how to do this over on the tcMenu project page -  https://www.thecoderscorner.com/products/arduino-libraries/tc-menu/~~
-
-NOTE: Menu system superseded in ESP version
 
 
 ## Changing I2C Addresses
