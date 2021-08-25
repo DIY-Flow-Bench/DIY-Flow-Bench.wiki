@@ -209,20 +209,3 @@ The remaining settings are set via the web user interface.
 
 #define RELH_TRIMPOT 0.0
 
-
-/***********************************************************
-* ADVANCED CALIBRATION SETTINGS
-*
-* For a more detailed explanation of these settings
-*
-***/
-
-// NOTE: This method is currently unused
-// It is not clear if this method would produce usable results for all sensors.
-// Suggest that once project is stable, method is implimented and results compared against known good data to validate 
-
-// generate MAF data table using three point method
-#define calibrationPlateHighCFM 100                 // Flow rate for large calibration orifice
-#define calibrationPlateMidCFM 50                   // Flow rate for med calibration orifice
-#define calibrationPlateLowCFM 10                   // Flow rate for small calibration orifice
-```
