@@ -46,8 +46,4 @@ The test surface should also ideally be flat and large enough to safely support 
 
 ## Controls
 
-You will need to mount the controls and displays somewhere. This is of course a very subjective thing and so there is no right or wrong way of doing this. However it is worth considering that you ideally need the controls and display to be easy accessible whilst using the bench. One easy to implement solution is to mount everything inside of a suitable enclosure and then mount this to the wall behind the bench or the rear of the bench itself.
-
-Some consideration should be made to future modification of the bench should you want to integrate auto valve mapping at a later date (a future planned feature) as you will need to house stepper motor drivers and an additional PSU
-
-Support for operation of the bench using a tablet is planned for the V2 release. 
+The WebUI currently provides basic on/off controls for the bench. The ESP32 GPIO's can be used with a relay module to control the power to your vac motors.
