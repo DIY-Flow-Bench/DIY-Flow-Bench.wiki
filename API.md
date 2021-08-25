@@ -12,7 +12,7 @@ The API can easily be interrogated by third party applications.
 
 From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation. 
 
-NOTE: CRC is temporarily disabled on ESP32
+NOTE: CRC is temporarily disabled on V2.0
 
 
 ## API Command List
