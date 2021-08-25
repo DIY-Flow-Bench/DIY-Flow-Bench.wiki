@@ -1,8 +1,8 @@
 The DIYFB project is based on an ESP32 processor and a custom interface PCB commonly referred to as a 'shield'.
 
-Shields are available fully assembled or can be purchased in kit form which includes the PCB along with the relevant components.
+Shields are currently in development and will be fully assembled or can be purchased in kit form which includes the PCB along with the relevant components.
 
-You can also make your own PCB using the gerber files included in the project, or design one from scratch if you wish.
+You can also make your own shield from scratch if you wish.
 
 The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
 
@@ -21,6 +21,7 @@ In addition to this the following circuits are provided
 
 - PWM output for fan speed reference 
 - Relay outputs for fan motor control
+- Orifice decode for pressure drop benches
 
 
 - Serial input for API control
