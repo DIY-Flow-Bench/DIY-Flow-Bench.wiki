@@ -11,21 +11,15 @@ There's a number of online resources that list MAF sensor characteristics, some 
 A good choice of sensor based on maximum flow is the sensor used with LS2 engines (AC Delco Part No. 92281162). This has a maximum flow of approximately 277cfm, which should be sufficient for most benches. This is also a sensor that we have OEM Data for. The datafile can be found in the mafData folder.
 
 
-## ~~Arduino~~
-
-~~The shield is designed to work on an Arduino Mega 2560. These are readily and cheaply available.~~
-
-~~You can easily port the code to work on other Arduino platforms by creating a pin-out map in the boards.h file.~~
-
-~~NOTE: shield design has been pushed out until the V2 release.~~
-
 ## ESP32
 
 The processor type has been upgraded to use the ESP32. At present the development version is using the ESPduino but this may change prior to the official release as it is I/O limited.
 
-You can easily port the code to work on other Arduino platforms by creating a pin-out map in the boards.h file.
+The officially recommended board is the Wemos D1 R32
 
-NOTE: shield design has been pushed out until the V2 release.
+You can easily port the code to work on other ESP32 baords by creating a pin-out map in the boards.h file.
+
+NOTE: shield design has been pushed out until the V2.1 release.
 
 
 ## Pressure sensors
@@ -46,11 +40,3 @@ The BM_**E**_280 is a combined Temp / Humidity / Baro sensor.
 
 NOTE: The more readily available BM_**P**_280 does not measure humidity
 
-
-~~## Display~~
-
-~~It is not necessary to connect a display to be able to use the system You can easily monitor and control the system via the Arduino serial monitor. You can do this by using the commands listed in the API section of the WIKI.~~
-
-~~Should you want to connect a display and use the system without needing to use the serial monitor, you can use any of the display & controller combinations supported by the TCMenu project.~~
-
-NOTE: the ESP32 port does not use or require a display unit as the GUI is provided by a web interface that can be accessed via a browser on a computer or tablet. It is also possible to access via a mobile.
