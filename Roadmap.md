@@ -21,22 +21,16 @@ https://github.com/DeeEmm/DIY-Flow-Bench/projects/1
 
 
 
-## ESP32 Port
-_Estimated ETA - August 15, 2021_
+## Version 2.0 (ESP32 Port)
+_Completed August 25 2021_
 
-At the time of this update (August 2021) I have created a functional port of the V1 code to the ESP32 platform that can be used via a web GUI in a browser over Wifi. I am closing out the tasks related to related to the ESP32 port with the aim of moving into preparing the V2 Beta.
+ESP32 Port completed and code merged back into main as V.2.0
 
-Current progress on this project can be viewed at
+[Code released as V.2.0-RC1](https://github.com/DeeEmm/DIY-Flow-Bench/releases/tag/V.2.0-RC.1)
 
-https://github.com/DeeEmm/DIY-Flow-Bench/projects/4
+[Official discussion for RC1](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/86)
 
-I have also started work on developing the shield. I will announce when this is available to purchase but plans are to launch this alongside the V2 release.
-
-Peer validation testing will be continued on the ESP32 branch of the project
-
-
-
-## Version 2 Beta
+## Version 2.1 Beta
 _Revised ETA - August 31, 2021_
 
 This version incorporates the finalisation of the hardware platform along with development of some additional software features. 
@@ -46,7 +40,7 @@ This version incorporates the finalisation of the hardware platform along with d
 - Data logging / data export
 - Support for additional sensors
 
-Current progress of the V2 project along with a full list of items can be viewed at 
+Current progress of the V2.1 project along with a full list of items can be viewed at 
 
 https://github.com/DeeEmm/DIY-Flow-Bench/projects/3
 
