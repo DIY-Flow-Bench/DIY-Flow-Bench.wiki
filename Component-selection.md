@@ -37,32 +37,22 @@ The +/- range is also very useful for pitot probes as you can then use the bench
 
 ## Selecting Temperature / Humidity / Barometric Sensors
 
-To calculate accurate flow figures the current temperature, humidity and barometric pressure needs to be considered. The BME280 sensor combines all three readings into one sensor. These are readily and cheaply available. We recommend the Sparkfun 10-pin BME280 breakout board as it makes the sensor easy to connect, plus we've tested it and it works. (NOTE: we tested a generic version)
+To calculate accurate flow figures the current temperature, humidity and barometric pressure needs to be considered. The BME280 sensor combines all three readings into one sensor. These are readily and cheaply available. We recommend the Sparkfun 10-pin BME280 breakout board as it makes the sensor easy to connect, plus we've tested it and it works.
 
-NOTE: whilst the BMP280 is from the same family of sensors, it only measures temperature and barometric pressure. Support for the BMP will be dropped by RC1.
+NOTE: whilst the BMP280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor.
 
 
-## Display / Input Method Support
+## Web UI
 
-The default display used by the code is the DfRobot 1602 LCD Keypad Shield. This simply plugs directly onto the Arduino board. This display will work out-of-the-box and integrates on-board push buttons which are used for menu control. 
+The DIYFB system is designed to be used from a tablet or WiFi enabled device with a web browser. It should work with all modern smartphones, tablets and computers.
 
-Other displays and input methods can be used as long as they are supported by the tcMenu library. For example:
-
-- I2C based Liquid Crystal displays
-- Adafruit GFX displays
-- U8G2 based displays
-- Rotary encoder / click wheels
-- Discrete push-buttons or other direct input methods
-
-NOTE: Whilst tcMenu supports full graphic displays, they will require additional functions and methods not yet written to drive the graphics. So at this stage we recommend using either the default screen or a multi line character based LCD derivative such as a 2002 or a 2004.
-
-The planned Arduino shield which plugs directly onto the Arduino board may interfere with the DfRobot 1602 LCD Keypad Shield. At this stage it is unknown whether the DfRobot 1602 LCD Keypad Shield will be compatible with V2 hardware for this reason.
+When building your flown bench it is worth considering purchasing a cheap tablet that can be used as the interface.
 
 
 ## Advanced API communications
 
-From V1 Beta Release #9 an API interface is available via the serial communications interface. This allows access to all menu functions via Serial communications. For example; the Arduino serial monitor. All menu commands are available to the API. Additionally there are various diagnostic commands available to the API that are not available to the regular LCD menus.
+An API interface is available via the serial communications interface. This allows access to all menu functions via Serial communications. For example; the Arduino serial monitor. All menu commands are available to the API. Additionally there are various diagnostic commands available to the API that are not available to the regular LCD menus.
 
-The system can easily be used without an LCD display unit attached, instead using the serial monitor to send and receive commands
+The system can easily be used via the serial monitor to send and receive commands
 
 For a full listing of all API commands, please refer to the API section
