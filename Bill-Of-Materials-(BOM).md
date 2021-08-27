@@ -42,11 +42,11 @@ Unfortunately the 7007DP has increased in cost since the Covid outbreak began. T
 
 BME280 
 
-The BM_**E**_280 is a combined Temp / Humidity / Baro sensor.
+The BM**E**280 is a combined Temp / Humidity / Baro sensor.
 
 It communicates via I2C and so does not use any GPIO pins.
 
-NOTE: The more readily available BM_**P**_280 does not measure humidity
+NOTE: The more readily available BM**P**280 does not measure humidity
 
 ## Official DIYFB V1.0 Shield BOM
 
