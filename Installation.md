@@ -25,6 +25,7 @@ The following dependencies are used in the project and should be installed via t
 - **SPIFFS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (SPIFFS is part of the arduino-esp32 Library)
 - **ArduinoJson.h**  [https://arduinojson.org/](https://arduinojson.org/) (Note V6 used)
 - **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
+- **Adafruit_ADS1X15.h** [https://github.com/adafruit/Adafruit_ADS1X15](https://github.com/adafruit/Adafruit_ADS1X15)
 
 
 ## Compiling and uploading the firmware
