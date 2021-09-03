@@ -38,6 +38,8 @@ You can use other sensors but need to consider that using a sensor with a much l
 
 Unfortunately the 7007DP has increased in cost since the Covid outbreak began. This is because this particular type of sensor is widely used in respirators.
 
+Please also see note below BOM
+
 ## Temperature / Humidity / Baro
 
 BME280 
@@ -63,7 +65,7 @@ __Notes:__
 |	---	|	---	|	---	|	---	|	---	|
 |	1	|	2x16 Pin Molex Header	|	CN1,CN2	| 39-30-0160	|	2	|
 |	2	|	330nF	|	C4,C1,C18	|	CT4-0805Y334M500	|	3	|
-|	3	|	MPX4250AP	|	U5,U4,U3	|	MPX4250AP	|	3	|
+|	3	|	MPX4250AP **(See note: 1)**	|	U5,U4,U3	|	MPX4250AP	|	3	|
 |	4	|	10nF	|	C5,C2,C19	|	CT4-0805B103K500F3	|	3	|
 |	5	|	1uF	|	C6,C3,C20	|	CT4-0805B105K500F3	|	3	|
 |	6	|	10KΩ(1002)	|	R4,R3,R1,R2,R8,R7,R6,R5	|	MF1/4W-10KΩ±1% T52	|	8	|
@@ -71,11 +73,32 @@ __Notes:__
 |	8	|	ADS1015-ADAFRUIT	|	U7	|	ADS1015_12Bit	|	1	|
 |	9	|	ULN2003A-DIP16	|	Q14	|	ULN2003A-DIP16	|	1	|
 |	10	|	WEMOS D1 R32	|	U21	|	 WEMOS D1 R32	|	1	|
-|	11	|	MPXV7007DP	|	U15,U14,U12	|	MPXV7007DP	|	3	|
+|	11	|	MPXV7007DP **(See note: 1)**	|	U15,U14,U12	|	MPXV7007DP	|	3	|
 |	12	|	mini blade fuse holder	|	F2	|	?	|	1	|
 |	13	|	DC005-2.1MM Socket	|	P1	|	RS PRO Through Hole DC Power Socket 2.1mm Right Angle 2A	|	1	|
 |	14	|	LM2596S DC-DC	|	U8,U9	|	OZ0055	|	2	|
 |	15	|	BME280	|	U1	|	BME280	|	1	|
+
+
+**(Note: 1)** You only need to use one sensor type. The two different types listed in the BOM simply to allow two different footprints to be added to the PCB design. This allows the end user to select which type of sensor they want to use. 
+
+You can choose either, but I recommend the MPX7007DP as it has the correct range (+/- 28"/aq) and will measure both vacuum and pressure - which means that you do not need to change the pipework when you swap the bench from measuring inlet, to exhaust.
+
+There are basically three different sensors on the board. They are as follows:
+
+- U3 / U12 : Reference pressure
+
+- U5 / U14 : Differential Pressure
+
+- U4 / U15 : Pitot Probe
+
+The reference pressure sensor (along with the baro pressure) is needed to be able to convert mass flow to volumetric flow - The MAF sensor measures in kg/h. So if you want to be able to display the flow in cfm then you will need the reference pressure sensor.
+
+The differential pressure sensor is used if you have an orifice, pitot or venturi style bench. Instead of using a MAF it uses the pressure drop across the orifice, pitot tubes or venturi along with the reference pressure to calculate the flow.
+
+The pitot sensor is simply a tool that allows you to connect a pitot probe and measure the pressure within the port to detect high and low flow areas. It is  completely separate to the operation of the bench and is included just for convenience. It is not needed for the bench ot be able to measure overall flow.
+
+So if you plan to use a MAF and want to view the results in cfm, then you only need the reference pressure sensor. The reference pressure sensor also allows you to set your reference pressure for each test, which ensures that you are using repeatable conditions. It also allows you to be able to carry out a leak down test, which should be an essential part of the job setup.
 
 
 
