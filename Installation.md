@@ -29,7 +29,7 @@ The following dependencies are used in the project and should be installed via t
 
 Depending on the hardware you use, the following additional libraries may also be required
 
-- **Adafruit_Sensor.h** [https://github.com/adafruit/Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor)
+- **Adafruit_Sensor.h** [https://github.com/adafruit/Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor) Also known as the 'Adafruit Unified Sensor' library
 - **Adafruit_BME280.h** [https://github.com/adafruit/Adafruit_BME280_Library](https://github.com/adafruit/Adafruit_BME280_Library)
 
 
