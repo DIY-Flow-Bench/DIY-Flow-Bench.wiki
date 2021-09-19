@@ -29,22 +29,6 @@ The remaining settings are set via the web user interface.
 //#define VENTURI_STYLE_BENCH
 
 
-/***********************************************************
-* What orifices are used?
-* 
-* TODO: Move into configuration data
-*
-* {diameter_in_mm, cfm_flow@15"}
-***/
-// double orificeData [][2] = {
-//     {51.85,209.5},
-//     {42.38,139.5},
-//     {29.98,70.4},
-//     {21.16,35.5},
-//     {9.92,7.8}
-// };
-
-
 
 /***********************************************************
 * DEFAULT USER SETTINGS
@@ -64,7 +48,6 @@ The remaining settings are set via the web user interface.
 
 
 
-
 /***********************************************************
 * SELECT BOARD TYPE 
 *
@@ -73,7 +56,6 @@ The remaining settings are set via the web user interface.
 
 //#define DIYFB_SHIELD                    
 #define ESP32DUINO
-
 
 
 
@@ -93,7 +75,6 @@ The remaining settings are set via the web user interface.
 #define SEALEVELPRESSURE_HPA (1013.25)
   
   
-
 
 /***********************************************************
 * CONFIGURE ADC
