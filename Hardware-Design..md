@@ -44,6 +44,8 @@ The business end of the bench is where you attach your test object to be measure
 
 The test surface should also ideally be flat and large enough to safely support the weight of the cylinder head as well as be able to provide a seal between the bench surface and any adaptor used.
 
+If you can find some, clear tube is the ultimate material. You can view the inside of the cylinder which allows you to see how the airflow behaves entering the cylinder by using flow probes in the inlet port
+
 ## Controls
 
 The WebUI currently provides basic on/off controls for the bench. The ESP32 GPIO's can be used with a relay module to control the power to your vac motors.
