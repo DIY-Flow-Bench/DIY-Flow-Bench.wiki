@@ -50,76 +50,11 @@ Further discussions on MAF data file creation can be found in the forums - https
 
 ## Changing I2C Addresses
 
-If there is a conflict with devices sharing the same I2C address, for example your display and  the BME280, you will need to change the address on one of the units. Generally if this happens the display will show a row of blocks on the top display line when the system boots up.
+If your I2C device uses a different address to the default values set in the code it will be necessary to change the I2C address. The I2C addresses are set within the configuration.h file.
 
-As there are a variety of displays that may be used, for this instruction I will concentrate on how to change the address on the the BME280 unit. You can also check on the manufacturers website for the display that you have to see how to change the address for that unit.
-
-In short you will need to change the address of the unit (on the unit) and also change the DIYFB code so that it knows what the new address is.
-
-In the case of the Sparkfun BME280 style devices, on the rear of the PCB you will see some solder pads marked ADDR / 1 and 0. Normally the pad marked 1 is joined to centre pad. You will need to cut this trace and then solder the left pad to the centre pad. This will change the address from 0x20 to 0x27.
-
-You then need to change the default address in the configuration file. Search for BME280_I2C_ADDR to find the necessary section.
 
 ## Scanning for the I2C address of your device
 
-If your display does not work and you don't know the Address you can scan the I2C addresses using the sketch below
+When the device is starting it scans the I2C bus and prints a list of device addresses to the serial monitor.
 
-
-	/*****************************************************
-	 * name:I2C_Address
-	 * function:read the address of the I2C lcd1602
-	 * Connection:
-	 * I2C                 UNO 
-	 * GND                 GND
-	 * VCC                  5V
-	 * SDA                  A4(pin20 in mega2560)
-	 * SCL                  A5(pin21 in mega2560)
-	 * Source: http://wiki.sunfounder.cc/index.php?title=I%C2%B2C_LCD1602
-	 ********************************************************/
-	
-	#include <Wire.h>
-	
-	void setup()
-	{
-	  Wire.begin();
-	  Serial.begin(9600);
-	  Serial.println("\nI2C Scanner");
-	}
-	void loop()
-	{
-	  byte error, address;
-	  int nDevices;
-	  Serial.println("Scanning...");
-	  nDevices = 0;
-	  for(address = 1; address < 127; address++ )
-	  {
-	    // The i2c_scanner uses the return value of
-	    // the Write.endTransmission to see if
-	    // a device did acknowledge to the address.
-	    Wire.beginTransmission(address);
-	    error = Wire.endTransmission();
-	    if (error == 0)
-	    {
-	      Serial.print("I2C device found at address 0x");
-	      if (address<16)
-	        Serial.print("0");
-	      Serial.print(address,HEX);
-	      Serial.println(" !");
-	      nDevices++;
-	    }
-	    else if (error==4)
-	    {
-	      Serial.print("Unknown error at address 0x");
-	      if (address<16)
-	        Serial.print("0");
-	      Serial.println(address,HEX);
-	    }
-	  }
-	  if (nDevices == 0)
-	    Serial.println("No I2C devices found\n");
-	  else
-	    Serial.println("done\n");
-	  delay(5000); // wait 5 seconds for next scan
-
-
-This code will scan though all 127 possible addresses and report those valid addresses it finds in the serial monitor.
+You can easily check to see what I2C addresses your devices use by connecting the serial monitor and then instigating a reset.
