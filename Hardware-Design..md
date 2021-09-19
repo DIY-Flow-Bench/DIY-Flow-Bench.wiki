@@ -49,3 +49,5 @@ If you can find some, clear tube is the ultimate material. You can view the insi
 ## Controls
 
 The WebUI currently provides basic on/off controls for the bench. The ESP32 GPIO's can be used with a relay module to control the power to your vac motors.
+
+Future updates will include batch fan control as well as VFD fan speed control
