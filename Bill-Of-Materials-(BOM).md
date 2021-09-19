@@ -105,3 +105,4 @@ So if you plan to use a MAF and want to view the results in cfm, then you only n
 ## Changelog
 
 - 26/08.21 - Current PCB design is untested, prototype boards have been ordered. Will update once prototype has been reviewed
+- 19/09.21 - Prototype board currently undergoing unit testing. 
