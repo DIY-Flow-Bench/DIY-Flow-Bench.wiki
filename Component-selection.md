@@ -1,6 +1,6 @@
 ## Getting the right components
 
-Selection of the components you use to build your bench is the most important aspect of ensuring that your build goes smoothly, or in some cases even works at all. Not all MAF sensors are made equal and not all MAF sensors have published flow characteristic data that you can use to set up your MAF sensor within the code.
+If you want to build your own shield, selection of the components you use to build your bench is the most important aspect of ensuring that your build goes smoothly, or in some cases even works at all. Not all MAF sensors are made equal and not all MAF sensors have published flow characteristic data that you can use to set up your MAF sensor within the code.
 
 For ease of creation we recommend using one of the default sensors as the data for these are already included in the code. The GM LS2 sensor is a good choice as it has a maximum flow value of 277cfm and validated flow data.
 
@@ -26,20 +26,22 @@ It should also be noted that calculating MAF mapping from OBD2 data is not accur
 
 ## Selecting pressure sensors.
 
-You can use a wide range of pressure sensors. There are many different types available that will work. For example there are lots of sensors packaged up for use in Arduino projects on breakout boards that can be used. 
+You can use a wide range of pressure sensors. There are many different types available that will work. For example there are lots of sensors packaged up for use in Arduino projects on breakout boards that can be used. We have included several different footprints in the PCB to cater for a wider range of sensors.
 
-One consideration however is the range of the sensor (its Full Scale Deflection or FSD). If the range of the sensor is an order of magnitude larger than the range you need to measure, then the sensor will have a poor resolution as it is only reading across a very small portion of its overall range and this will directly impact the quality and accuracy of the results.
+The biggest consideration when choosing a sensor is the range of the sensor (its Full Scale Deflection or FSD). If the range of the sensor is an order of magnitude larger than the range you need to measure, then the sensor will have a poor resolution as it is only reading across a very small portion of its overall range and this will directly impact the quality and accuracy of the results.
 
-We have selected MPXV7007DP pressure sensors as they have a range of +/- 28"/wg which is about the range of a professional flow bench.  It should also be noted that the sensor we have chosen will read both positive and negative values. This is important as the bench will change from vacuum to pressure when testing exhaust port flow. You can still use a regular sensor that only has a positive range, however you will need to swap the tubing over when you change bench direction.
+We recommend the NXP MPXV7007DP pressure sensors as they have a range of +/- 28"wg which is about the range of a professional flow bench.  It should also be noted that the sensor we have chosen will read both positive and negative values. This is important as the bench will change from vacuum to pressure when reversing the air flow to test exhaust port flow. You can still use a regular sensor that only has a vacuum range, however you will need to swap the tubing over when you change bench direction.
 
-The +/- range is also very useful for pitot probes as you can then use the bench reference pressure, which will then display results as high pressure and low pressure areas.
+Absolute pressure sensors can also be used. These are generally used for measuring barometric pressure and so will generally have an ambient reading of 100kpa (typical atmospheric pressure) with the pressure range extending above and below that value. This effectively gives you a +/- range
+
+The +/- range is also very useful for pitot probes, which will then display results as high pressure and low pressure areas.
 
 
 ## Selecting Temperature / Humidity / Barometric Sensors
 
-To calculate accurate flow figures the current temperature, humidity and barometric pressure needs to be considered. The BME280 sensor combines all three readings into one sensor. These are readily and cheaply available. We recommend the Sparkfun 10-pin BME280 breakout board as it makes the sensor easy to connect, plus we've tested it and it works.
+To calculate accurate flow figures the current temperature, humidity and barometric pressure needs to be considered. The BME280 sensor combines all three readings into one sensor. These are readily and cheaply available. You can use any type of BME280 breakout board. We have included pin header layouts for several of the most popular types such as Adafruit and Sparkfun. If you have a different style of breakout board that is not pin compatible you can still use it but you will need to use hookup cables to connect it.
 
-NOTE: whilst the BMP280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor.
+It is important to note that whilst the BMP280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor. Many BMP sensors are incorrectly labelled as BME sensors on ebay.
 
 
 ## Web UI
