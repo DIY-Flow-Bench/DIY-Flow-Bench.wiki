@@ -34,7 +34,7 @@ A good place to start is our [Technical reference](https://github.com/DeeEmm/DIY
 
 Our [Facebook Page](https://www.facebook.com/groups/diyflowbench) is also a really good place to discuss bench design and get some ideas from the community. This is a path well trodden and there are many members that have built their own benches.
 
-The DIYFB project can also easily be retrofitted to existing benches offering existing bench users an upgrade pathway to use the DIYFB project with older style manometer benches or outdated controllers.
+The DIYFB project can also easily be retrofitted to existing benches offering existing bench users an upgrade pathway to use the DIYFB project with older style manometer benches or to replace outdated controllers.
 
 
 
@@ -42,7 +42,7 @@ The DIYFB project can also easily be retrofitted to existing benches offering ex
 
 
 - V2 Release Candidate is available with feature development frozen for this release
-- Shield design is currently in process and will be completed for the V2.1 release.
+- Shield manufacture is currently in beta and the final version will be completed for the V2.1 release.
 - More details on each version can be found below
 
 ## Version 2.0
