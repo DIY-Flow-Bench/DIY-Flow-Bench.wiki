@@ -55,6 +55,6 @@ If your I2C device uses a different address to the default values set in the cod
 
 ## Scanning for the I2C address of your device
 
-When the device is starting it scans the I2C bus and prints a list of device addresses to the serial monitor.
+When the flow bench is starting it scans the I2C bus and prints a list of device addresses to the serial monitor.
 
 You can easily check to see what I2C addresses your devices use by connecting the serial monitor and then instigating a reset.
