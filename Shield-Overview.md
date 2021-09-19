@@ -1,6 +1,12 @@
 The DIYFB project is based on an ESP32 processor and a custom interface PCB commonly referred to as a 'shield'.
 
-Shields are currently in development and will be fully assembled or can be purchased in kit form which includes the PCB along with the relevant components.
+![IMG_20210903_143919](https://user-images.githubusercontent.com/3038710/133922482-57e8bf98-d6d8-48c3-bd36-64670b8195fd.jpg)
+
+Shields are currently undergoing beta testing and will be available soon.
+
+![IMG_20210903_143926](https://user-images.githubusercontent.com/3038710/133922503-b599dd03-3b62-4afd-a93f-ea157dc72cbf.jpg)
+
+Shields will be available either fully assembled or purchased in kit form which includes the PCB along with the relevant components.
 
 You can also make your own shield from scratch if you wish.
 
