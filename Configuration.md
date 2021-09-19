@@ -2,7 +2,7 @@
 
 To configure your flow bench you will need to change some configuration settings in the configuration file. This sets up the system hardware and determines what kind of flow bench you have along with what kind of sensors you are using.
 
-The configuration.h file iis shown below. It includes detailed comments for each option.
+The configuration.h file is shown below. It includes detailed comments for each option.
 
 The remaining settings are set via the web user interface.
 
@@ -27,6 +27,22 @@ The remaining settings are set via the web user interface.
 //#define ORIFICE_STYLE_BENCH
 //#define PITOT_STYLE_BENCH
 //#define VENTURI_STYLE_BENCH
+
+
+/***********************************************************
+* What orifices are used?
+* 
+* TODO: Move into configuration data
+*
+* {diameter_in_mm, cfm_flow@15"}
+***/
+// double orificeData [][2] = {
+//     {51.85,209.5},
+//     {42.38,139.5},
+//     {29.98,70.4},
+//     {21.16,35.5},
+//     {9.92,7.8}
+// };
 
 
 
@@ -62,12 +78,38 @@ The remaining settings are set via the web user interface.
 
 
 /***********************************************************
-* CONFIGURE COMMUNICATIONS
+* CONFIGURE BME280
 ***/
 
-// (default 0x77) / Alternate 0x76
-#define BME280_I2C_ADDR 0x77            
+// (default 0x76) / Alternate 0x77
+// Check report in serial monitor on boot for address
+#define BME280_I2C_ADDR 0x76            
   
+  
+  
+/***********************************************************
+* CONFIGURE ENVIRONMENTAL PARAMS
+***/
+#define SEALEVELPRESSURE_HPA (1013.25)
+  
+  
+
+
+/***********************************************************
+* CONFIGURE ADC
+*
+* NOTE: standard shield can use adafruit 1015 or 1115 ADC
+* MAF / PRef / PDiff / Pitot sensors all come through ADC
+* This allows conversion from 5v to 3.3 via ADC > I2C
+***/
+
+// Default is 0x48
+// Check report in serial monitor on boot for address
+#define ADC_I2C_ADDR 0x48 
+
+#define ADC_TYPE_ADS1015 // 12 bit (3 mV/bit)
+// #define ADC_TYPE_ADS1115 // 16 bit (188uV/bit)
+
 
 
 
@@ -90,8 +132,14 @@ The remaining settings are set via the web user interface.
 // #define MAF_SENSOR_FILE  "mafData/TEST"                  // Test Data
 
 
-#define MAF_TRIMPOT 0.0
+// Set signal source (Uncomment One line only)
+//#define MAF_SRC_PIN
+#define MAF_SRC_ADC_1015
+//#define MAF_SRC_ADC_1115
 
+
+#define MAF_TRIMPOT 0.0
+#define MAF_ADC_CHANNEL 0
 
 
 /***********************************************************
@@ -99,16 +147,25 @@ The remaining settings are set via the web user interface.
 * If you want to modify the code to include additional reference pressure sensors
 * You will need to add your volts to kPa algorithm in the function calculateRefPressure()
 ***/
-#define DEFAULT_REF_PRESS 1
+#define DEFAULT_REF_PRESS_VALUE 1
 
-// Uncomment One line only
+// Set signal source (Uncomment One line only)
+//#define PREF_SRC_PIN
+#define PREF_SRC_ADC_1015
+//#define PREF_SRC_ADC_1115
+
+// Set sensor type (Uncomment One line only)
 #define PREF_SENSOR_NOT_USED
 // #define PREF_SENSOR_TYPE_LINEAR_ANALOG 
 // #define PREF_SENSOR_TYPE_MPXV7007      
 // #define PREF_SENSOR_TYPE_MPX4250         
 
+
 #define PREF_TRIMPOT 0.0
 #define PREF_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
+#define PREF_ADC_CHANNEL 1
+
+
 
 
 
@@ -117,16 +174,21 @@ The remaining settings are set via the web user interface.
 * If you want to modify the code to include additional reference pressure sensors
 * You will need to add your volts to kPa algorithm in the function calculateDiffPressure()
 ***/
-#define DEFAULT_DIFF_PRESS 1
+#define DEFAULT_DIFF_PRESS_VALUE 1
 
-// Uncomment One line only
-#define PDIFF_SENSOR_NOT_USED
+// Set signal source (Uncomment One line only)
+//#define PDIFF_SRC_PIN
+#define PDIFF_SRC_ADC_1015
+//#define PDIFF_SRC_ADC_1115
+
+// Set sensor type (Uncomment One line only)
+#define PDIFF_SENSOR_NOT_USED            
 // #define PDIFF_SENSOR_TYPE_LINEAR_ANALOG 
 // #define PDIFF_SENSOR_TYPE_MPXV7007             
 
 #define PDIFF_TRIMPOT 0.0
 #define PDIFF_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
-
+#define PDIFF_ADC_CHANNEL 2
 
 
 
@@ -137,13 +199,20 @@ The remaining settings are set via the web user interface.
 * Note Pitot sensors need to be a differential pressure sensor (DP)
 ***/
 
-// Uncomment One line only
+// Set signal source (Uncomment One line only)
+//#define PITOT_SRC_PIN
+#define PITOT_SRC_ADC_1015
+//#define PITOT_SRC_ADC_1115
+
+
+// Set sensor type (Uncomment One line only)
 #define PITOT_SENSOR_NOT_USED
 // #define PITOT_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from PITOT_PIN
 // #define PITOT_SENSOR_TYPE_MPXV7007DP
 
 #define PITOT_TRIMPOT 0.0
 #define PITOT_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
+#define PITOT_ADC_CHANNEL 3
 
 
 /***********************************************************
@@ -154,14 +223,13 @@ The remaining settings are set via the web user interface.
 
 
 // Uncomment One line only
-#define BARO_SENSOR_TYPE_FIXED_VALUE
+// #define BARO_SENSOR_TYPE_FIXED_VALUE
 // #define BARO_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from REF_BARO_PIN
 // #define BARO_SENSOR_TYPE_REF_PRESS_AS_BARO
-// #define BARO_SENSOR_TYPE_ADAFRUIT_BME280
-// #define BARO_SENSOR_TYPE_SPARKFUN_BME280
+#define BARO_SENSOR_TYPE_BME280
 // #define BARO_SENSOR_TYPE_MPX4115
 
-#define DEFAULT_BARO 101.3529
+#define DEFAULT_BARO_VALUE 101.3529
 #define BARO_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
 #define startupBaroScalingFactor 1                          // scaling factor when using reference pressure sensor for baro correction
 #define startupBaroScalingOffset 100                        // scaling offset when using reference pressure sensor for baro correction
@@ -175,15 +243,14 @@ The remaining settings are set via the web user interface.
 *
 * Default 21 Degrees Celsius
 ***/
-#define DEFAULT_TEMP 21                                     // Value to return if no sensor used
+#define DEFAULT_TEMP_VALUE 21                               // Value to return if no sensor used
 #define TEMP_ANALOG_SCALE 1.0                               // Scaling factor used for raw analog value
 
 // Uncomment One line only
 //#define TEMP_SENSOR_NOT_USED
-#define TEMP_SENSOR_TYPE_FIXED_VALUE
+// #define TEMP_SENSOR_TYPE_FIXED_VALUE
 // #define TEMP_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from TEMPERATURE_PIN
-// #define TEMP_SENSOR_TYPE_SPARKFUN_BME280
-// #define TEMP_SENSOR_TYPE_ADAFRUIT_BME280
+#define TEMP_SENSOR_TYPE_BME280
 // #define TEMP_SENSOR_TYPE_SIMPLE_TEMP_DHT11
 
 #define TEMP_TRIMPOT 0.0
@@ -196,16 +263,16 @@ The remaining settings are set via the web user interface.
 *
 * Default 36% Rel H
 ***/
-#define DEFAULT_RELH 36                                     // Value to return if no sensor used
+#define DEFAULT_RELH_VALUE 36                               // Value to return if no sensor used
 #define RELH_ANALOG_SCALE 1.0                               // Scaling factor for raw analog value
 
 // Uncomment ONE of the following
 //#define RELH_SENSOR_NOT_USED
-#define RELH_SENSOR_TYPE_FIXED_VALUE
+// #define RELH_SENSOR_TYPE_FIXED_VALUE
 // #define RELH_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from HUMIDITY_PIN
-// #define RELH_SENSOR_TYPE_SPARKFUN_BME280
-// #define RELH_SENSOR_TYPE_ADAFRUIT_BME280
+#define RELH_SENSOR_TYPE_BME280
 // #define RELH_SENSOR_TYPE_SIMPLE_RELH_DHT11
 
 #define RELH_TRIMPOT 0.0
+
 
