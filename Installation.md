@@ -25,12 +25,7 @@ The following dependencies are used in the project and should be installed via t
 - **SPIFFS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (SPIFFS is part of the arduino-esp32 Library)
 - **ArduinoJson.h**  [https://arduinojson.org/](https://arduinojson.org/) (Note V6 used)
 - **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
-- **Adafruit_ADS1X15.h** [https://github.com/adafruit/Adafruit_ADS1X15](https://github.com/adafruit/Adafruit_ADS1X15)
 
-Depending on the hardware you use, the following additional libraries may also be required
-
-- **Adafruit_Sensor.h** [https://github.com/adafruit/Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor) Also known as the 'Adafruit Unified Sensor' library
-- **Adafruit_BME280.h** [https://github.com/adafruit/Adafruit_BME280_Library](https://github.com/adafruit/Adafruit_BME280_Library)
 
 
 ## Compiling and uploading the firmware
