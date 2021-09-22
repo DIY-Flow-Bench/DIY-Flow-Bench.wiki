@@ -1,5 +1,7 @@
 ## Designing your flow bench
 
+<img width="1645" alt="Screen Shot 2021-09-22 at 6 00 54 pm" src="https://user-images.githubusercontent.com/3038710/134311851-f4882079-6473-4f63-aec1-3a762708afdc.png">
+
 You may think that simply wiring up a MAF to an arduino and installing it in a length of pipe is all that you need to do, in a way it is, but there are some caveats to doing this. To get the best results, i.e. the most accurate and repeatable results, you need to consider how the air flows inside your flow bench and design your bench so that the MAF sensor is not influenced by disruptions to the airflow.
 
 Here are some quick tips 
@@ -45,6 +47,12 @@ The business end of the bench is where you attach your test object to be measure
 The test surface should also ideally be flat and large enough to safely support the weight of the cylinder head as well as be able to provide a seal between the bench surface and any adaptor used.
 
 If you can find some, clear tube is the ultimate material. You can view the inside of the cylinder which allows you to see how the airflow behaves entering the cylinder by using flow probes in the inlet port
+
+## Metering the Air Flow
+
+To ensure that the reference pressure used is constant between readings you can fit an air bleed to the vacuum pickup pipe. This allows you to  control a small opening to meter the amount of air bled into the system. Allowing air into the system will lower the reference pressure allowing you to dial it in to the desired value. You can create a simple air bleed by installing a tee piece with a capped-off end that has holes drilled around the edge. Rotating the cap exposes the holes.
+
+You can also use the fan speed output to control the fan speed using a VFD or other type of speed controller. There is also an automated air bleed output that you can use to operate a control valve to automatically meter the reference pressure. The air bleed can be used in conjunction with set fan speeds or several fans operated in sequence.
 
 ## Controls
 
