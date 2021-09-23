@@ -17,18 +17,18 @@ Here is a good general design which will fit in a 900mm tall bench
 - Ensure you have a minimum of 300mm between the MAF piece and Vac source
 - Adding a 90 degree fitting before the vac source will help remove turbulence / vortices
 
-Typical setup:
+Typical setup (as shown in image above):
 
 From top to bottom
 
-- 400mm long 100mm (4") section
+- 400mm long 100mm section
 - Rubber connector
 - LS2 MAF sensor
 - Rubber connector
-- 300mm long 100mm (4") section
+- 300mm long 90mm section
 - 90 degree 
-- 400mm long 100mm section into...
-- Vac unit
+- 400mm long 50mm section into...
+- Shop-Vac unit
 
 NOTE: Using a slot style MAF requires a single length of any diameter tube. The flow data can be transposed for other diameters.
 
