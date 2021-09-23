@@ -49,7 +49,7 @@ If you a building a large separate vacuum source, it is worth considering making
 
 You can also 'cheat' by connecting the exhaust port to the test surface so that instead of blowing out of the exhaust valve from within the cylinder and requiring you to reverse the flow of the bench, you suck air through the exhaust port from the exhaust side. This is most easily achieved by using a 90 degree pipe fitting connected to the test surface that is in turn connected to the exhaust port. Using an exhaust stub pipe bolted to the head makes this simple to set up. 
 
-Of course, the keyboard warriors amongst you will say that sucking the air through the exhaust port instead of blowing it through does not give a true reading, but the actual difference is negligible. There is a far greater difference between the ambient air used by your test bench and the 300 deg+ air used by your engine. Remember not to lose sight of the fact that a flow bench is never going to mimic the actual conditions seen in an engine, it's simply a tool to help you quantify improvements that you make.
+Of course, the keyboard warriors amongst you will say that sucking the air through the exhaust port instead of blowing it through does not give a true reading, but the actual difference is negligible. There is a far greater difference between the ambient air used by your test bench and the 300 deg+ air created by your engine. Remember not to lose sight of the fact that a flow bench is never going to mimic the actual conditions seen in an engine, it's simply a tool to help you quantify improvements that you make.
 
 ## Test surface
 
