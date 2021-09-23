@@ -10,6 +10,8 @@ The distance that it takes for the flow to become fully formed is known as the e
 
 Car manufacturers also have these same limitations, so they have overcome them by adding flow straighteners to reduce this distance. Newer slot style sensors are designed in such a way that they are less susceptible to flow disruptions and do not require flow straighteners. This helps obtain more stable and accurate readings in a much smaller distance. However, even with these styles of sensors, there is still value in maximising the straight section of pipe entering and exiting the MAF. If you have the space in your design it is worth considering that a straight section before and after the MAF will help stabilise readings.
 
+## Basic Design
+
 Here is a good general design which will fit in a 900mm tall bench (as shown in image above):
 
 From top to bottom
@@ -24,6 +26,8 @@ From top to bottom
 - Eccentric reducer into long 50mm section connected to a high powered Shop-Vac unit
 
 NOTE: Using a slot style MAF requires a single length of any diameter tube. The published MAF flow data can be transposed for other pipe diameters.
+
+Of course you can get much more fancy than this, but it is a quick and easy bench to build and will give you reasonable results. The amin limiting factor is the vacuum source
 
 ## Vac Source
 
