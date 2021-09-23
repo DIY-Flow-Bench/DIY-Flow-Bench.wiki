@@ -27,7 +27,7 @@ From top to bottom
 
 NOTE: Using a slot style MAF requires a single length of any diameter tube. The published MAF flow data can be transposed for other pipe diameters.
 
-Of course you can get much more fancy than this, but it is a quick and easy bench to build and will give you reasonable results. The amin limiting factor is the vacuum source
+Of course you can get much more fancy than this, but it is a quick and easy bench to build and will give you reasonable results. The main limiting factor is the vacuum source
 
 ## Vac Source
 
