@@ -43,7 +43,7 @@ If you want to flow higher numbers than a shop vac can produce, then you are pro
 
 Consideration to how you can reverse the bench operation from vacuum to pressure for testing exhaust port flow is also a factor in your design. If you are just using a simple shop vac setup then you will need to make sure that it has both a 'Vac' and a 'Blow' port that can be connected to. 
 
-If you are using a slot style MAF, this can simply be rotated in the housing to reverse the measurement direction, however for fixed style MAF sensors you will need to physically reverse it.
+If you are using a slot style MAF, this can simply be rotated in the housing to reverse the measurement direction, however for fixed style MAF sensors you will need to physically swap it.
 
 If you a building a large separate vacuum source, it is worth considering making it with a pressure port on one end and a vacuum port on the other so that the bench can be easily and quickly swapped between operations. If you are building an all-in-one integrated plenum design bench you will need to use some form of flow management with flaps or sliding dividers inside to direct the flow as necessary. 
 
