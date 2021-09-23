@@ -32,6 +32,8 @@ The flow bench design is very much user-oriented. There are some basic guideline
 
 A good place to start is our [Technical reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Reference-Information) section where we have captured some web based info including basic bench designs that should help you get started.
 
+We also have a [discussion forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions) where you can ask questions or read through previous discussion threads.
+
 Our [Facebook Page](https://www.facebook.com/groups/diyflowbench) is also a really good place to discuss bench design and get some ideas from the community. This is a path well trodden and there are many members that have built their own benches.
 
 The DIYFB project can also easily be retrofitted to existing benches offering existing bench users an upgrade pathway to use the DIYFB project with older style manometer benches or to replace outdated controllers.
