@@ -10,27 +10,20 @@ The distance that it takes for the flow to become fully formed is known as the e
 
 Car manufacturers also have these same limitations, so they have overcome them by adding flow straighteners to reduce this distance. Newer slot style sensors are designed in such a way that they are less susceptible to flow disruptions and do not require flow straighteners. This helps obtain more stable and accurate readings in a much smaller distance. However, even with these styles of sensors, there is still value in maximising the straight section of pipe entering and exiting the MAF. If you have the space in your design it is worth considering that a straight section before and after the MAF will help stabilise readings.
 
-Here is a good general design which will fit in a 900mm tall bench
-
-- Use the same diameter pipe as your MAF. This is 100mm in / 90mm out for the LS1 MAF
-- Ensure you have a minimum of 400mm between MAF sensor and the test piece
-- Ensure you have a minimum of 300mm between the MAF piece and Vac source
-- Adding a 90 degree fitting before the vac source will help remove turbulence / vortices
-
-Typical setup (as shown in image above):
+Here is a good general design which will fit in a 900mm tall bench (as shown in image above):
 
 From top to bottom
 
-- 400mm long 100mm section
+- Use the same diameter pipe as your MAF. This is 100mm in / 90mm out for the LS1 MAF
+- 400mm long 100mm section between MAF sensor and the test piece
 - Rubber connector
 - LS2 MAF sensor
 - Rubber connector
-- 300mm long 90mm section
-- 90 degree 
-- 400mm long 50mm section into...
-- Shop-Vac unit
+- 300mm long 90mm section between MAF sensor and Vac source
+- Adding a 90 degree fitting before the vac source will help remove turbulence / vortices 
+- Eccentric reducer into long 50mm section connected to a high powered Shop-Vac unit
 
-NOTE: Using a slot style MAF requires a single length of any diameter tube. The flow data can be transposed for other diameters.
+NOTE: Using a slot style MAF requires a single length of any diameter tube. The published MAF flow data can be transposed for other pipe diameters.
 
 ## Vac Source
 
