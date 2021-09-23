@@ -39,11 +39,17 @@ You might also want to consider adding some form of vacuum bleed off so that you
 
 If you want to flow higher numbers than a shop vac can produce, then you are probably looking at building your own vac source. This generally involves integrating multiple vacuum cleaner motors within a plenum box that can then be connected to the flow bench.
 
+## Exhaust port testing
+
 Consideration to how you can reverse the bench operation from vacuum to pressure for testing exhaust port flow is also a factor in your design. If you are just using a simple shop vac setup then you will need to make sure that it has both a 'Vac' and a 'Blow' port that can be connected to. 
 
-If you are using a slot style MAF, this can simply be rotated in the housing to reverse the measurement direction, however for fixed style MAF sensors you will need to reverse it.
+If you are using a slot style MAF, this can simply be rotated in the housing to reverse the measurement direction, however for fixed style MAF sensors you will need to physically reverse it.
 
 If you a building a large separate vacuum source, it is worth considering making it with a pressure port on one end and a vacuum port on the other so that the bench can be easily and quickly swapped between operations. If you are building an all-in-one integrated plenum design bench you will need to use some form of flow management with flaps or sliding dividers inside to direct the flow as necessary. 
+
+You can also 'cheat' by connecting the exhaust port to the test surface so that instead of blowing out of the exhaust valve from within the cylinder and requiring you to reverse the flow of the bench, you suck air through the exhaust port from the exhaust side. This is most easily achieved by using a 90 degree pipe fitting connected to the test surface that is in turn connected to the exhaust port. Using an exhaust stub pipe bolted to the head makes this simple to set up. 
+
+Of course, the keyboard warriors amongst you will say that sucking the air through the exhaust port instead of blowing it through does not give a true reading, but the actual difference is negligible. There is a far greater difference between the ambient air used by your test bench and the 300 deg+ air used by your engine. Remember not to lose sight of the fact that a flow bench is never going to mimic the actual conditions seen in an engine, it's simply a tool to help you quantify improvements that you make.
 
 ## Test surface
 
@@ -53,7 +59,7 @@ The business end of the bench is where you attach your test object to be measure
 
 The test surface should also ideally be flat and large enough to safely support the weight of the cylinder head as well as be able to provide a seal between the bench surface and any adaptor used.
 
-If you can find some, clear tube is the ultimate material. You can view the inside of the cylinder which allows you to see how the airflow behaves entering the cylinder by using flow probes in the inlet port
+If you can find some, clear tube is the ultimate material. You can view the inside of the cylinder which allows you to see how the airflow behaves entering the cylinder by using flow probes in the inlet port. Often an adaptor stand will be used that raises the cylinder head up off of the test surface. This integrates a tube to mimic the cylinder. Making this part from clear tube will help you to see what's happening inside the combustion chamber around the valves using flow wands.
 
 ## Metering the Air Flow
 
