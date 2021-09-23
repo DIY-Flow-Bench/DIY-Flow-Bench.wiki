@@ -39,13 +39,17 @@ You might also want to consider adding some form of vacuum bleed off so that you
 
 If you want to flow higher numbers than a shop vac can produce, then you are probably looking at building your own vac source. This generally involves integrating multiple vacuum cleaner motors within a plenum box that can then be connected to the flow bench.
 
-Consideration to how you can reverse the bench operation from vacuum to pressure for testing exhaust port flow is also a factor in your design. If you are just using a simple shop vac setup then you will need to make sure that it has both a 'Vac' and a 'Blow' port that can be connected to. If you a building a large separate vacuum source, it is worth considering making it with a pressure port on one end and a vacuum port on the other so that the bench can be easily and quickly swapped between operations. If you are building an all-in-one integrated plenum design bench you will need to use some form of flow management with flaps or sliding dividers inside to connect the test port to the blow or vac side of the motors as necessary. 
+Consideration to how you can reverse the bench operation from vacuum to pressure for testing exhaust port flow is also a factor in your design. If you are just using a simple shop vac setup then you will need to make sure that it has both a 'Vac' and a 'Blow' port that can be connected to. 
+
+If you are using a slot style MAF, this can simply be rotated in the housing to reverse the measurement direction, however for fixed style MAF sensors you will need to reverse it.
+
+If you a building a large separate vacuum source, it is worth considering making it with a pressure port on one end and a vacuum port on the other so that the bench can be easily and quickly swapped between operations. If you are building an all-in-one integrated plenum design bench you will need to use some form of flow management with flaps or sliding dividers inside to direct the flow as necessary. 
 
 ## Test surface
 
 The business end of the bench is where you attach your test object to be measured. If you are testing a cylinder head, it is important that you mimic the cylinder beneath the head as it has a large influence on the flow characteristics. You also need to make sure that the bench inlet (the hole that you place your test object over) is of a suitable size to accommodate the typical range of heads and cylinder sizes that you may encounter.
 
-110mm waste pipe is a perfect size that will accommodate most modern production vehicles. from go karts and motorcycles right up to small block chevy. This allows you make up interface plates that have a tube of the correct diameter to represent your cylinder. The tube will slide neatly inside the much larger 110mm pipe.
+110mm waste pipe is a perfect size that will accommodate most modern production vehicles. From go karts and motorcycles right up to small block chevy. This allows you make up interface plates that have a tube of the correct diameter to represent your cylinder. The tube will slide neatly inside the much larger 110mm pipe. If you need a pipe diameter of this size then it is worth starting off with a MAF of this size too as the reduction in pipe diameter between the test piece and the MAF may introduce some turbulence and affect readings.
 
 The test surface should also ideally be flat and large enough to safely support the weight of the cylinder head as well as be able to provide a seal between the bench surface and any adaptor used.
 
