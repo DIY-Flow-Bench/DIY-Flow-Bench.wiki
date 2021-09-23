@@ -2,29 +2,35 @@
 
 <img width="1645" alt="Screen Shot 2021-09-22 at 6 00 54 pm" src="https://user-images.githubusercontent.com/3038710/134311851-f4882079-6473-4f63-aec1-3a762708afdc.png">
 
-You may think that simply wiring up a MAF to an arduino and installing it in a length of pipe is all that you need to do, in a way it is, but there are some caveats to doing this. To get the best results, i.e. the most accurate and repeatable results, you need to consider how the air flows inside your flow bench and design your bench so that the MAF sensor is not influenced by disruptions to the airflow.
+You may think that simply wiring up a MAF to an arduino and installing it in a length of pipe is all that you need to do, in a way it is, but there are some caveats to doing this. To get the best results, i.e. the most accurate and repeatable results, you need to consider how the air flows inside your flow bench and design your bench so that the MAF sensor is not influenced by disruptions to the airflow. 
 
-Here are some quick tips 
+Depending on what type of MAF sensor you are using you may need to increase the length of straight tube before and after the MAF. This is to prevent turbulence affecting the measurement. This is not an issue with slot style MAF sensors due to the way that they work, but can be an issue with regular MAF sensors. Generally most sensors integrate some form of honeycomb air straightener to reduce this turbulence prior to measurement. 
 
+The distance that it takes for the flow to become fully formed is known as the entrance length, this represents the length from the entrance to the pipe section that the flow takes to settle, which for this application is essentially the distance between the head and the MAF sensor.  you can accurately calculate this but you will often see it expressed in terms of diameters. You will see many figures quoted for this (40 diameters / 10 diameters / etc) most anecdotal but generally all of which are impractical to implement due to space limitations.
+
+Car manufacturers also have these same limitations, so they have overcome them by adding flow straighteners to reduce this distance. Newer slot style sensors are designed in such a way that they are less susceptible to flow disruptions. This helps obtain more stable and accurate readings in a much smaller distance. Even with these styles of sensors, there is still value in maximising the section of pipe entering and exiting the MAF. If you have the space in your design it is worth considering that a straight section before and after the MAF will help stabilise readings.
+
+Here is a good general design which will fit in a 900mm tall bench
+
+- Use the same diameter pipe as your MAF. This is 100mm in / 90mm out for the LS1 MAF
 - Ensure you have a minimum of 400mm between MAF sensor and the test piece
-- If you are using a reducer to change the size of your test port from 110mm to suit the size of your chosen MAF, ensure that there is 400mm between the reducer and both the test piece and MAF.
-- Ensure you have a minimum of 400mm between the MAF piece and Vac source
-- Adding a 90 degree fitting before the vac source will help remove turbulence
+- Ensure you have a minimum of 300mm between the MAF piece and Vac source
+- Adding a 90 degree fitting before the vac source will help remove turbulence / vortices
 
 Typical setup:
 
 From top to bottom
 
 - 400mm long 100mm (4") section
-- 100mm rubber connector
+- Rubber connector
 - LS2 MAF sensor
-- 100mm rubber connector
-- 400mm long 100mm (4") section
+- Rubber connector
+- 300mm long 100mm (4") section
 - 90 degree 
 - 400mm long 100mm section into...
 - Vac unit
 
-Remember, the important aspect when designing your bench is to leave a minimum of 400mm after any change in direction or diameter to allow the flow to stabilise before it passes through the MAF. 
+NOTE: Using a slot style MAF requires a single length of any diameter tube. The flow data can be transposed for other diameters.
 
 ## Vac Source
 
