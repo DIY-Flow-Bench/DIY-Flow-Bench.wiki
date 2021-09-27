@@ -33,7 +33,7 @@ Of course you can get much more fancy than this, but it is a quick and easy benc
 
 In its simplest form you can use a regular shop vac as your vacuum source. This does have some limitations as it will only flow a finite amount of air. 
 
-There is a warning function within the code that warns you if you are approaching the limits of your vacuum source. If your heads outflow your vac, then flow readings from higher valve lifts will all appear to the the same. This is because the flow reading will basically showing the maximum flow of the vac unit and not the flow of the head itself. Ideally your vac source needs to be able to provide a minimum of 120% of your expected flow.
+There is a warning function within the code that warns you if you are approaching the limits of your vacuum source. If your heads outflow your vac, then flow readings from higher valve lifts will all appear to be the the same. This is because the flow reading will basically showing the maximum flow of the vac unit and not the flow of the head itself. Ideally your vac source needs to be able to provide a minimum of 120% of your expected flow.
 
 You might also want to consider adding some form of vacuum bleed off so that you can bleed off excessive vacuum in the case of testing small or restrictive items.
 
@@ -45,7 +45,7 @@ Consideration to how you can reverse the bench operation from vacuum to pressure
 
 If you are using a slot style MAF, this can simply be rotated in the housing to reverse the measurement direction, however for fixed style MAF sensors you will need to physically swap it.
 
-If you a building a large separate vacuum source, it is worth considering making it with a pressure port on one end and a vacuum port on the other so that the bench can be easily and quickly swapped between operations. If you are building an all-in-one integrated plenum design bench you will need to use some form of flow management with flaps or sliding dividers inside to direct the flow as necessary. 
+If you are building a large separate vacuum source, it is worth considering making it with a pressure port on one end and a vacuum port on the other so that the bench can be easily and quickly swapped between operations. If you are building an all-in-one integrated plenum design bench you will need to use some form of flow management with flaps or sliding dividers inside to direct the flow as necessary. 
 
 You can also 'cheat' by connecting the exhaust port to the test surface so that instead of blowing out of the exhaust valve from within the cylinder and requiring you to reverse the flow of the bench, you suck air through the exhaust port from the exhaust side. This is most easily achieved by using a 90 degree pipe fitting connected to the test surface that is in turn connected to the exhaust port. Using an exhaust stub pipe bolted to the head makes this simple to set up. 
 
