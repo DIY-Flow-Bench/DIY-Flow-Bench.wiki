@@ -12,6 +12,6 @@ To check what I2C devices are being detected take a look at the serial monitor w
 
 ## WebUI displays but has no data
 
-If the unit starts to boot up but then appears to stop it is most likely experiencing a kernel panic. This is most easily viewed in the serial monitor where the device will start to report the start sequence but reboot before it completes.
+If the WebUI appears but no data is displayed it is possible that the unit is experiencing a kernel panic. This is most easily viewed in the serial monitor where the device will report the start sequence but then reboot.
 
 The most common cause for this is incorrect configuration settings. Check that you have the correct I2C devices enabled
