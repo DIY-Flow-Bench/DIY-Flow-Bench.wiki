@@ -2,9 +2,13 @@ The WebUI is a pre-compiled and compressed file that is copied to the ESP32 on i
 
 Compressing the file in this manner produces a file that is just 5kb in size compared to 35kb. This is a great benefit when using the ESP32 platform, as filespace is limited to just 4mb. The more free space available, the more room we have to store datalogs.
 
+## Compiling / compressing the Web UI
+
+The raw web UI files can be found in the /ESP32/DIY-Flow-Bench/src folder. They can actually be used in their raw format but will obviously take up more room in their uncompressed format. This means that you can edit and use the raw files if you wanted. The best option however is to compress the files, this is achieved by using a package called Gulp
+
 ## NodeJS and gulp
 
-To minify and compress the files the NodeJS package 'gulp' is used. It utilises the following dependencies:
+To minify and compress the files the NodeJS package 'gulp' is used. The environment required for DIY-Flow-Bench requires that gulp is installed with the following dependencies:
 
 - gulp
 - gulp-cssnano 
@@ -15,27 +19,11 @@ To minify and compress the files the NodeJS package 'gulp' is used. It utilises 
 - gulp-remove-html-comments
 - gulp-clean
 
-Installation of NodeJS and Gulp is outside of the scope of our support but is well covered on the interwebs. It should be noted that these packages along with their versions are detailed within the package.json file included within the repository...
+Installation of NodeJS and Gulp is outside of the scope of our support but is well covered on the interwebs. 
 
-```
-  "dependencies": {
-    "gulp-clean": "^0.4.0",
-    "gulp-cli": "^1.4.0",
-    "gulp-cssnano": "^1.1.0",
-    "gulp-gzip": "^1.4.2",
-    "gulp-htmlmin": "^5.0.1",
-    "gulp-remove-html-comments": "^1.0.1",
-    "gulp-replace": "^1.1.3",
-    "gulp-terser": "^2.0.1"
-  },
-  "devDependencies": {
-    "gulp": "^4.0.2"
-  }
-```
+We have included gulpfile.js / package.json / package-lock.json / platformio.ini within the repository to give you a head start on getting your environment set up but advise that you use the most current stable versions of those packages to avoid any potential vulnerabilities..
 
-All packages have been installed and tested under node v16.7.0 / gulp 4.0.2 and are the specific versions that the provided gulpfile.js has been tested under. If you use the versions detailed herein, gulp should work as outlined. 
-
-Gulp can also be made to work under other versions should you prefer, just as third party tools can also be used to minify and compress the Web-UI source files. As long as the result is valid html/css/js it should work.
+Gulp can also be made to work under other versions should you prefer, just as other third party tools can also be used to minify and compress the Web-UI source files. As long as the result is valid html/css/js it should work.
 
 ## Gulp build tasks
 
@@ -72,3 +60,5 @@ gulp
 ## Native file support
 
 It should also be noted that the native uncombined and unminified HTML/CSS/JS files will also work if copied directly to the ESP32 via SPIFFS file transfer. The drawback here is obviously the file space impact that this has, but it does provide those not comfortable with using NodeJS and gulp a method by which they can edit and test modifications to the Web-UI
+
+This method can be useful for testing or for those where using gulp or minifying the files by another method is not achievable.
