@@ -12,23 +12,27 @@ You can also make your own shield from scratch if you wish.
 
 The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
 
-The following sensors are included on the shield:
+The following sensors are supported by I2C and are included on the shield:
 
-- Reference pressure sensor
-- Barometric pressure sensor
-- Temperature sensor
-- Relative humidity sensor
-- Pitot differential pressure sensor
-- Orifice differential pressure sensor
-- Stepper motor driver
-- Serial data interface
+- BME280 Barometric pressure sensor
+- BME280 Temperature sensor
+- BME280 Relative humidity sensor
+- ADC1115 > MAF Sensor
+- ADC1115 > Reference pressure sensor 
+- ADC1115 > Pitot differential pressure sensor
+- ADC1115 > Orifice differential pressure sensor
 
 In addition to this the following circuits are provided
 
+- DRV4988 Stepper motor driver
 - PWM output for fan speed reference 
 - Relay outputs for fan motor control
 - Orifice decode for pressure drop benches
 
+- SPI Serial programming interface (Serial0)
+- Serial input for API control (Serial0)
+- Serial input for external gauge (Serial1)
 
-- Serial input for API control
-- Serial input for external gauge
+It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors.
+
+All Sensor configurations are provided for within the standard code and can be configured within a single configuration file.
