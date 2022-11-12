@@ -8,7 +8,9 @@ The raw web UI files can be found in the /ESP32/DIY-Flow-Bench/src folder. They 
 
 ## NodeJS and gulp
 
-To minify and compress the files the NodeJS package 'gulp' is used. The environment required for DIY-Flow-Bench requires that gulp is installed with the following dependencies:
+To minify and compress the files the NodeJS package 'gulp' is used. [Gulp](https://github.com/gulpjs/gulp) is a command line tool that helps automate workflow tasks. It supports a variety of tasks that can all be packaged up to run as a single automated process.
+
+The environment required for DIY-Flow-Bench requires that gulp is installed with the following dependencies:
 
 - gulp
 - gulp-cssnano 
@@ -20,6 +22,8 @@ To minify and compress the files the NodeJS package 'gulp' is used. The environm
 - gulp-clean
 
 Installation of NodeJS and Gulp is outside of the scope of our support but is well covered on the interwebs. 
+
+NOTE: If you develop using VSCode then there are several extensions that can be used to run Gulp tasks
 
 We have included gulpfile.js / package.json / package-lock.json / platformio.ini within the repository to give you a head start on getting your environment set up but advise that you use the most current stable versions of those packages to avoid any potential vulnerabilities..
 
@@ -41,7 +45,7 @@ The following additional individual gulp actions are also available
 - 'compress' - compresses build/index.html and places result in data/index.html.gz
 - 'clean' - deletes content of the build/ folder
 
-To call the relevant gulp task you should issue the following commands
+To call the relevant gulp task you should issue the following commands in your terminal or VSCode extension
 
 ```
 gulp css
