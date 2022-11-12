@@ -1,8 +1,12 @@
-The ESP32 code is developed in VSCode using the PlatformIO plugin, however it can also be compiled and uploaded using the Arduino editor. ESP32 support is not provided automatically within the Arduino editor, as with many other boards you need to install some additional components for it to work.
+The ESP32 code is developed in VSCode using the PlatformIO plugin, however it can also be compiled and uploaded using the Arduino editor. ESP32 support is not provided automatically within the either editor, you will need to install some additional components for ESP32 support to work.
 
-Below we will outline how to set up your environments for both VSCode and the Arduino editor
+There are some benefits to using VSCode as the ESP32 integration is a lot better and it offers more advanced features, however the Arduino editor is perhaps simpler and less daunting to the newcomer. Whichever platform you choose you will be able to open, compile and upload the DIY-Flow-bench code.
+
+Below we will outline how to set up your environments for both the Arduino editor and VSCode
 
 # Setting up the Arduino editor
+
+If you are already familiar with the Arduino editor, or perhaps already have it installed then you might like to set it up for the ESP32.
 
 Essentially there's three parts to installing the ESP32 firmware using the Arduino editor.
 
@@ -31,9 +35,11 @@ The following dependencies are used in the project and should be installed via t
 
 ## Compiling and uploading the firmware
 
-In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'
+In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'. 
 
-Next you need to set up the partitions, go to Tools > Partition Scheme and select 'No OTA 2MB APP / 2MB SPIFFS' this will allocate 2mb to application storage and 2mb for the SPIFFS partition
+NOTE: Selecting this specific board will expose some additional settings to you which allows you to configure the following parameters.
+
+Next you need to set up the storage partitions, go to Tools > Partition Scheme and select 'No OTA 2MB APP / 2MB SPIFFS' this will allocate 2mb to application storage and 2mb for the SPIFFS partition. 
 
 Now you can compile and upload the firmware.
 
@@ -65,7 +71,7 @@ Once done you have the application running you can edit the 'WiFi SSID' and 'WiF
 
 # Setting up the VSCode environment
 
-If you are a VSCode user or want to use VSCode instead of the Arduino editor then the following step by step outlin should help you get up and running. Essentially this is a four stage process
+If you are a VSCode user or want to use VSCode instead of the Arduino editor then the following step by step outline should help you get up and running. Essentially this is a four stage process
 
 - Installing VSCode
 - Installing the PlatformIO plugin
@@ -80,7 +86,7 @@ Once you have installed VSCode, open the app up and on the left hand side of the
 
 Next open the DIY-Flow-Bench project that you have previously downloaded by browsing to the project folder. Once opened you should be able to view the project file tree by clicking the 'Explorer' icon in the left sidebar.
 
-One of the great things with VSCode and PlatformIO is that all dependencies and compile-time settings are stored in a file called 'platformIO.ini' This file is read by PlatformIO whenever you compile the project and it will automagically download any missing dependencies into a folder called 'libdeps' that it will create in the project tree.
+One of the great things with VSCode and PlatformIO is that all project dependencies and compile-time settings are stored in a file called 'platformIO.ini' This file is read by PlatformIO whenever you open or compile the project and it will automagically download any missing dependencies into a folder called 'libdeps' that it will create in the project tree. It also sets the board type and environment. platformIO.ini is already provided in the project root and should be automatically detected when you open the project.
 
 ## Compiling and uploading the firmware
 
