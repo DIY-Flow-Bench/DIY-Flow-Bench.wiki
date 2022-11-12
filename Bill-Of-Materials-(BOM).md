@@ -106,4 +106,4 @@ So if you plan to use a MAF and want to view the results in cfm, then you only n
 
 - 26/08.21 - Current PCB design is untested, prototype boards have been ordered. Will update once prototype has been reviewed
 - 19/09.21 - Prototype board currently undergoing unit testing. 
-- 12/11.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
+- 23/09.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
