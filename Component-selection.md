@@ -2,7 +2,7 @@
 
 If you want to build your own shield, selection of the components you use to build your bench is the most important aspect of ensuring that your build goes smoothly, or in some cases even works at all. Not all MAF sensors are made equal and not all MAF sensors have published flow characteristic data that you can use to set up your MAF sensor within the code.
 
-For ease of creation we recommend using one of the default sensors as the data for these are already included in the code. The GM LS2 sensor is a good choice as it has a maximum flow value of 277cfm and validated flow data.
+For ease of creation we recommend using one of the default sensors as the data for these are already included in the code. The GM LS2 sensor (ACDELCO_92281162) is a good choice as it has a maximum flow value of 277cfm and validated flow data.
 
 If for some reason you cannot use the standard sensors, or just want to use something different, then you will find the following information useful.
 
@@ -15,7 +15,7 @@ Fortunately some manufacturers publish datasheets that include technical informa
 
 You may also find data published online that lists MAF voltage to flow values. There are some links on the Reference Information page that may be of help.
 
-Some MAF sensors however do not give a volts to flow type of output. They may provide an output that is frequency related or is in strokes versus time, where strokes describes the rise and fall of the piston. Whilst these types of MAF sensors may be able to be integrated, there will be some additional work to be able to do this that falls outside of what is supported here. 
+Some MAF sensors however do not give a volts to flow type of output. They may provide an output that is frequency related or is in strokes versus time, where strokes describes the rise and fall of the piston. Whilst these types of MAF sensors mare planned to be integrated, there will be some additional work to be able to do this that falls outside of what is currently supported. 
 
 There are also some sensors that do not have a volts > datavalue relationship in their datasheets, but instead use 1024 datapoints thus providing a 10bit datastructure that can be directly used by the Arduino.
 
@@ -41,19 +41,19 @@ The +/- range is also very useful for pitot probes, which will then display resu
 
 To calculate accurate flow figures the current temperature, humidity and barometric pressure needs to be considered. The BME280 sensor combines all three readings into one sensor. These are readily and cheaply available. You can use any type of BME280 breakout board. We have included pin header layouts for several of the most popular types such as Adafruit and Sparkfun. If you have a different style of breakout board that is not pin compatible you can still use it but you will need to use hookup cables to connect it.
 
-It is important to note that whilst the BMP280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor. Many BMP sensors are incorrectly labelled as BME sensors on ebay.
+It is important to note that whilst the BM**P**280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor (NOTE the E not P). Many BM**P** sensors are incorrectly labelled as BM**E** sensors on ebay. 
 
 
 ## Web UI
 
 The DIYFB system is designed to be used from a tablet or WiFi enabled device with a web browser. It should work with all modern smartphones, tablets and computers.
 
-When building your flown bench it is worth considering purchasing a cheap tablet that can be used as the interface.
+When building your flow bench it is worth considering purchasing a cheap tablet that can be used as the interface.
 
 
 ## Advanced API communications
 
-An API interface is available via the serial communications interface. This allows access to all menu functions via Serial communications. For example; the Arduino serial monitor. All menu commands are available to the API. Additionally there are various diagnostic commands available to the API that are not available to the regular LCD menus.
+An API interface is available via the serial communications interface. This allows access to all menu functions via Serial communications. For example; the Arduino serial monitor. All menu commands are available to the API. Additionally there are various diagnostic commands available to the API that are not available to the regular WebUI.
 
 The system can easily be used via the serial monitor to send and receive commands
 
