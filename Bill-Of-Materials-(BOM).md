@@ -21,7 +21,7 @@ You can easily port the code to work on other ESP32 boards by creating a pin-out
 
 ~~NOTE: shield design has been pushed out until the V2.1 release.~~
 
-This V1 Shield design is now available to download from the [PCB folder](https://github.com/DeeEmm/DIY-Flow-Bench/tree/master/PCB). At the time of this update it is untested.
+This V1 Shield design is now available to download from the [PCB folder](https://github.com/DeeEmm/DIY-Flow-Bench/tree/master/PCB). ~~At the time of this update it is untested.~~ The shield does have a few minor issues with missing nets, the shield design is under review and currently issues will be fixed in the next release.
 
 Once the shield design has been tested they will be available to purchase from the website.
 
@@ -36,7 +36,7 @@ https://www.nxp.com/docs/en/data-sheet/MPXV7007.pdf
 
 You can use other sensors but need to consider that using a sensor with a much larger range will reduce the resolution over the typical range you will use. You will also need to use a sensor that has a +/- range as the bench will change from vacuum to pressure when reversing direction for exhaust port testing or for use with a Pitot tube
 
-Unfortunately the 7007DP has increased in cost since the Covid outbreak began. This is because this particular type of sensor is widely used in respirators.
+~~Unfortunately the 7007DP has increased in cost since the Covid outbreak began. This is because this particular type of sensor is widely used in respirators.~~ 7007DP costs have started to come down again with over manufacture contributing.
 
 Please also see note below BOM
 
@@ -44,7 +44,7 @@ Please also see note below BOM
 
 BME280 
 
-The BM**E**280 is a combined Temp / Humidity / Baro sensor.
+The BM**E**280 is a combined Temp / Humidity / Baro sensor. (NOTE BM 'E' not 'P)
 
 It communicates via I2C and so does not use any GPIO pins.
 
@@ -96,7 +96,7 @@ The reference pressure sensor (along with the baro pressure) is needed to be abl
 
 The differential pressure sensor is used if you have an orifice, pitot or venturi style bench. Instead of using a MAF it uses the pressure drop across the orifice, pitot tubes or venturi along with the reference pressure to calculate the flow.
 
-The pitot sensor is simply a tool that allows you to connect a pitot probe and measure the pressure within the port to detect high and low flow areas. It is  completely separate to the operation of the bench and is included just for convenience. It is not needed for the bench ot be able to measure overall flow.
+The pitot sensor is simply a tool that allows you to connect a pitot probe and measure the pressure within the port to detect high and low flow areas. It is completely separate to the operation of the bench and is included just for convenience. It is not needed for the bench to be able to measure overall flow.
 
 So if you plan to use a MAF and want to view the results in cfm, then you only need the reference pressure sensor. The reference pressure sensor also allows you to set your reference pressure for each test, which ensures that you are using repeatable conditions. It also allows you to be able to carry out a leak down test, which should be an essential part of the job setup.
 
@@ -106,3 +106,4 @@ So if you plan to use a MAF and want to view the results in cfm, then you only n
 
 - 26/08.21 - Current PCB design is untested, prototype boards have been ordered. Will update once prototype has been reviewed
 - 19/09.21 - Prototype board currently undergoing unit testing. 
+- 12/11.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
