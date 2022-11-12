@@ -35,13 +35,13 @@ The following dependencies are used in the project and should be installed via t
 
 ## Compiling and uploading the firmware
 
-In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'. 
+First you need to set up the Arduino environment. In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'. 
 
 NOTE: Selecting this specific board will expose some additional settings to you which allows you to configure the following parameters.
 
 Next you need to set up the storage partitions, go to Tools > Partition Scheme and select 'No OTA 2MB APP / 2MB SPIFFS' this will allocate 2mb to application storage and 2mb for the SPIFFS partition. 
 
-Now you can compile and upload the firmware.
+Then you can select y our upload port and compile and upload the firmware using the buttons in the top left of the editor.
 
 ## Running the app
 
