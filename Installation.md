@@ -99,7 +99,34 @@ Uploading the firmware is pretty straightforwards as PlatformIO will automatical
 It is worth noting that clicking on the 'home' icon in the status bar will open up the PlatformIO home page where you can view a list of automatically detected ports by clicking on the 'Devices' icon.
 
 
-## A note for those working from a development branch
+## Running the app
+
+The first time you run the app it will create a WiFi access-point called DIYFB. Connect to this Wifi Network using the following password
+
+```
+123456789
+```
+
+Once connected you should be able to type the following address into your browser
+
+[http://diyfb.local](http://diyfb.local)
+
+If your computer does not support Multicast DNS (mDNS) you may have to access the application using its IP address. To find the IP address, open up the serial monitor and reboot the board. It will report system info including the IP address in the serial monitor.
+
+You should then be able to access the application. When accessing the application for the first time it does not have a Web-UI file installed, you will need to upload the index.html.gz page manually. This can be found in the data folder of the repository. The application provides an upload dialog to do this via the browser.
+
+Once uploaded you can refresh the page to view the application.
+
+Baseline configuration and calibration data is automatically created. Configuration data can be viewed and edited from the configuration tab in the Web-UI. 
+
+NOTE: If the data in the configuration tab looks like capitalised text instead of valid values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
+
+## Connecting to local WiFi
+
+Once done you have the application running you can edit the 'WiFi SSID' and 'WiFi Password' credentials on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. When you reboot the board it will automatically attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point (AP Mode) that can be accessed by using the credentials stored in the 'WiFi AP SSID' and 'WiFi AP Password' Fields.
+
+
+## A note for those working with code from a development branch
 
 As the committed code has not been configured for release the environment may not be set up for the correct board. To check / alter which board is set up you will need to check both platformIO and configuration.h
 
@@ -128,29 +155,4 @@ Similarly in configuration.h you need to ensure that the correct board is select
 
 Additionally other configuration settings may be disabled or altered.
 
-
-## Running the app
-
-The first time you run the app it will create a WiFi access-point called DIYFB. Connect to this Wifi Network using the following password
-
-```
-123456789
-```
-
-Once connected you should be able to type the following address into your browser
-
-[http://diyfb.local](http://diyfb.local)
-
-If your computer does not support Multicast DNS (mDNS) you may have to access the application using its IP address. To find the IP address, open up the serial monitor and reboot the board. It will report system info including the IP address in the serial monitor.
-
-You should then be able to access the application. When accessing the application for the first time it does not have a Web-UI file installed, you will need to upload the index.html.gz page manually. This can be found in the data folder of the repository. The application provides an upload dialog to do this via the browser.
-
-Once uploaded you can refresh the page to view the application.
-
-Baseline configuration and calibration data is automatically created. Configuration data can be viewed and edited from the configuration tab in the Web-UI. 
-
-NOTE: If the data in the configuration tab looks like capitalised text instead of valid values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
-
-## Connecting to local WiFi
-
-Once done you have the application running you can edit the 'WiFi SSID' and 'WiFi Password' credentials on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. When you reboot the board it will automatically attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point (AP Mode) that can be accessed by using the credentials stored in the 'WiFi AP SSID' and 'WiFi AP Password' Fields.
+NOTE: The above ONLY applies to development branches, it does not apply to official releases where all settings are pre-configured to work with the WemosD1 / DIY-Flow-Bench shield.
