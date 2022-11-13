@@ -41,7 +41,7 @@ NOTE: Selecting this specific board will expose some additional settings to you 
 
 Next you need to set up the storage partitions, go to Tools > Partition Scheme and select 'No OTA 2MB APP / 2MB SPIFFS' this will allocate 2mb to application storage and 2mb for the SPIFFS partition. 
 
-Then you can select y our upload port and compile and upload the firmware using the buttons in the top left of the editor.
+Then you can select your upload port and compile and upload the firmware using the buttons in the top left of the editor.
 
 ## Running the app
 
@@ -97,6 +97,37 @@ When compiling for the first time the process will likely fail as it has to down
 Uploading the firmware is pretty straightforwards as PlatformIO will automatically try to locate the boards USB port. If it does not automatically find the port you can try power cycling the board and trying again. If this fails you can also manually set the port using the link in the status bar.
 
 It is worth noting that clicking on the 'home' icon in the status bar will open up the PlatformIO home page where you can view a list of automatically detected ports by clicking on the 'Devices' icon.
+
+
+## A note for those working from a development branch
+
+As the committed code has not been configured for release the environment may not be set up for the correct board. To check / alter which board is set up you will need to check both platformIO and configuration.h
+
+In platformIO you need to make sure that the board is not set to ESP-WROVER-KIT and the upload speed is reduced to 460800. This is the fastest tested speed that the WemosD1 was able to achieve in tests.
+
+platformIO
+```
+[env:release]
+board = esp32
+upload_speed = 460800
+
+...
+
+[env:debug]
+board = esp32
+upload_speed = 460800
+```
+
+Similarly in configuration.h you need to ensure that the correct board is selected
+
+```
+#define DIYFB_SHIELD                    
+//#define ESP32DUINO
+//#define ESP32_WROVER_KIT // DEBUG BUILD
+```
+
+Additionally other configuration settings may be disabled or altered.
+
 
 ## Running the app
 
