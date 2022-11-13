@@ -2,9 +2,9 @@ The ESP32 code is developed in VSCode using the PlatformIO plugin, however it ca
 
 There are some benefits to using VSCode as the ESP32 integration is a lot better and it offers more advanced features, however the Arduino editor is perhaps simpler and less daunting to the newcomer. Whichever platform you choose you will be able to open, compile and upload the DIY-Flow-bench code.
 
-Below we will outline how to set up your environments for both the Arduino editor and VSCode
+Below we will outline how to set up both environments.
 
-# Setting up the Arduino editor
+## Setting up the Arduino editor
 
 If you are already familiar with the Arduino editor, or perhaps already have it installed then you might like to set it up for the ESP32.
 
@@ -20,7 +20,7 @@ You need to set up the editor...
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
-## Dependencies
+### Dependencies
 
 The following dependencies are used in the project and should be installed via the library manager.
 
@@ -33,7 +33,7 @@ The following dependencies are used in the project and should be installed via t
 - **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
 
 
-## Compiling and uploading the firmware
+### Compiling and uploading the firmware
 
 First you need to set up the Arduino environment. In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'. 
 
@@ -43,7 +43,7 @@ Next you need to set up the storage partitions, go to Tools > Partition Scheme a
 
 Then you can select your upload port and compile and upload the firmware using the buttons in the top left of the editor.
 
-## Running the app
+### Running the app
 
 The first time you run the app it will create a WiFi access-point called DIYFB. Connect to this Wifi Network using the following password
 
@@ -65,11 +65,11 @@ Baseline configuration and calibration data is automatically created. Configurat
 
 NOTE: If the data in the configuration tab looks like capitalised text instead of valid values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
 
-## Connecting to local WiFi
+### Connecting to local WiFi
 
 Once done you have the application running you can edit the 'WiFi SSID' and 'WiFi Password' credentials on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. When you reboot the board it will automatically attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point (AP Mode) that can be accessed by using the credentials stored in the 'WiFi AP SSID' and 'WiFi AP Password' Fields.
 
-# Setting up the VSCode environment
+## Setting up the VSCode environment
 
 If you are a VSCode user or want to use VSCode instead of the Arduino editor then the following step by step outline should help you get up and running. Essentially this is a four stage process
 
@@ -78,7 +78,7 @@ If you are a VSCode user or want to use VSCode instead of the Arduino editor the
 - Compiling and uploading the firmware
 - Transferring the webserver files to the board
 
-## Installing VSCode & PlatformIO
+### Installing VSCode & PlatformIO
 
 VSCode is a free download and is available from https://code.visualstudio.com/ Download and install the application as you would any other app.
 
@@ -88,7 +88,7 @@ Next open the DIY-Flow-Bench project that you have previously downloaded by brow
 
 One of the great things with VSCode and PlatformIO is that all project dependencies and compile-time settings are stored in a file called 'platformIO.ini' This file is read by PlatformIO whenever you open or compile the project and it will automagically download any missing dependencies into a folder called 'libdeps' that it will create in the project tree. It also sets the board type and environment. platformIO.ini is already provided in the project root and should be automatically detected when you open the project.
 
-## Compiling and uploading the firmware
+### Compiling and uploading the firmware
 
 To compile the software you can either use the link within the PlatformIO sidebar (Project Tasks > release > Build) or use the 'tick' icon in the status bar at the bottom of the screen. The editor will then open a dialog up at the bottom of the screen and you should see the compilers verbose output as it compiles and links each dependency.
 
@@ -99,7 +99,7 @@ Uploading the firmware is pretty straightforwards as PlatformIO will automatical
 It is worth noting that clicking on the 'home' icon in the status bar will open up the PlatformIO home page where you can view a list of automatically detected ports by clicking on the 'Devices' icon.
 
 
-## Running the app
+### Running the app
 
 The first time you run the app it will create a WiFi access-point called DIYFB. Connect to this Wifi Network using the following password
 
@@ -121,12 +121,12 @@ Baseline configuration and calibration data is automatically created. Configurat
 
 NOTE: If the data in the configuration tab looks like capitalised text instead of valid values, then either the config.json file has not been created or is corrupt. Rebooting the ESP32 will force the creation of the config.json and cal.json files if they do not exist.
 
-## Connecting to local WiFi
+### Connecting to local WiFi
 
 Once done you have the application running you can edit the 'WiFi SSID' and 'WiFi Password' credentials on the configuration page so that the ESP32 will connect to the nominated WiFi network. Simply edit and and save the data. When you reboot the board it will automatically attempt to connect to your local WiFi network using the credentials supplied. If it does not establish a connection within the time period defined by 'WiFi Timeout' then it will default back to creating a WiFi access point (AP Mode) that can be accessed by using the credentials stored in the 'WiFi AP SSID' and 'WiFi AP Password' Fields.
 
 
-## A note for those working with code from a development branch
+### A note for those working with code from a development branch
 
 As the committed code has not been configured for release the environment may not be set up for the correct board. To check / alter which board is set up you will need to check both platformIO and configuration.h
 
