@@ -2,7 +2,7 @@ If you are already familiar with the ESP32 platform or already have your program
 
 ## Requirements
 
-DIYFB runs on the ESP32 platform. It should run on any ESP32 based controller with at least 4meg of memory.
+DIYFB runs on the ESP32 platform. We recommend an Espduino style board like the Wemos D1 as this is compatible with the official DIY-Flow-Bench shield, but you should be able to easily port the code to any other ESP32 board with at least 4meg of memory.
 
 ## Hardware setup
 
@@ -11,6 +11,8 @@ DIYFB runs on the ESP32 platform. It should run on any ESP32 based controller wi
 Out of the box the DIYFB controller is set up to work with the AC Delco 92281162 MAF sensor. No other sensors are required to be able to generate flow readings. Temperature, Humidity and Barometric sensor readings are set to a fixed value that can be configured in the configuration.h file. 
 
 _NOTE: Temperature, Humidity and Barometric sensor values are required to convert from Mass flow to volumetric flow._
+
+It is worth familiarising yourself with the [MAF Data File](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data-Files) page if you are considering running a different style of MAF sensor as there are some caveats to be aware of.
 
 ### Additional sensors. 
 
