@@ -12,11 +12,11 @@ The project consists of three distinct parts. The DIYFB firmware, the DIYFB Shie
 
 ### DIYFB Firmware
 
-The firmware runs on an ESP32 processor and runs out of the box on the DIYFB Shield. Initial setup and configuration is carried out using a direct WiFi connection using AP mode. Configuration is carried out within the web browser. WiFi access details can be set to connect the system to your local WiFi network if desired
+The firmware runs on an ESP32 processor and runs out of the box with the DIYFB Shield. Initial setup and configuration is carried out using a direct WiFi connection using direct Access Point mode. Configuration is carried out within the web browser. WiFi access details can be set to connect the system to your local WiFi network if desired.
 
 The firmware also includes the capability to record and store flow test data in the local file system on the ESP processor. Files can be managed using the in built file manager which supports download and upload capabilities.
 
-The firmware can also be configured to work with other hardware by remapping the pins and configuring different input methods within a single configuration file 
+The firmware can also be configured to work with other hardware or DIY Shields by remapping the pins and configuring different input methods within a single configuration file. 
 
 
 ### DIYFB Shield
@@ -27,10 +27,14 @@ Supplied either fully assembled or as a DIY kit, it can also provide a cheap and
 
 Currently the shield is still in beta with an initial release planned to coincide with the code launch.
 
+The application can also be used with DIY shields or breadboarded solutions by remapping the pins and configuring different input methods.
+
 
 ### Flow Bench Design
 
-The flow bench design is very much user-oriented. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shopvac as a vac source. However, if you want something a little better you can easily improve on this design by using a larger or multiple vac sources and more complicated bench design employing plenum chambers and reference orifices. There are many such designs available in printed publications and online. 
+The flow bench design is very much user-oriented. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shopvac as a vac source. In its simplest form this is essentially a length of tube with the MAF sensor mounted in the middle, the vac source at one end and the test object at the other.
+
+However, if you want something a little better you can easily improve on this design by using a larger or multiple vac sources and more complicated bench design employing plenum chambers and reference orifices. There are many such designs available in printed publications and online. 
 
 A good place to start is our [Technical reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Reference-Information) section where we have captured some web based info including basic bench designs that should help you get started.
 
@@ -63,7 +67,7 @@ Key features of this release are
 
 ## Version 2.1
 
-Work on the V2.1 codebase is in progress. The planned launch date has unfortunately been delayed several times due to Covid and other factors (life). Final development is currently in progress. There will be a further period of review and testing before the official launch of the V2.1 release when the current code is finalised. Most major features have been pushed back to later releases with the focus now being on getting a stable release.
+Work on the V2.1 codebase is in progress. The planned launch date has unfortunately been delayed several times due to Covid and other factors (life). Final development is currently in progress. There will be a further period of review and testing before the official launch of the V2.1 release when the current code is finalised. Most major new features have been pushed back to later releases with the focus now being on getting a stable release finished.
 
 You can view the progress so far in the project tracker:
 
