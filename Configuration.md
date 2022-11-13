@@ -1,6 +1,8 @@
 ## Configuring your flow bench
 
-To configure your flow bench you will need to change some configuration settings in the configuration file. This sets up the system hardware and determines what kind of flow bench you have along with what kind of sensors you are using.
+The standard configuration file is set up for use with the DIY-Flow-Bench shield and recommended default MAF sensor and should work without any modifications.
+
+To configure your flow bench for other sensor configurations or flow bench types you will need to change settings in the configuration file. This sets up the system hardware and determines what kind of flow bench you have along with what kind of sensors you are using.
 
 The configuration.h file is shown below. It includes detailed comments for each option. You may need to tweak these for your hardware.
 
