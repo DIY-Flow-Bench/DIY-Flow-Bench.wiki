@@ -327,3 +327,116 @@ The remaining settings are set via the web user interface.
 
 ```
 
+## Creating custom pin definitions
+
+If you are running your own shield or have created custom hardware then it might be beneficial to create your own custom pin mapping. The benefit of this is that you can easily copy and paste your entire custom pin mapping into new releases. 
+
+Creating a custom pin mapping is pretty straightforwards. The easiest way to do this is to copy one of the existing pin mappings, these can be found in the file pins.h
+
+The section below shows the pin map for one board, copy the entire section and paste it at the end of the file. Note the setting "BOARD_TYPE" you will need to create a unique name for your pin map and change this setting. NOTE that you cannot use spaces or special characters.
+
+
+```
+/***********************************************************
+ * CUSTOM ESP32 / ESP32DUINO BASED SOLUTION
+ *
+ * NOTE: the ESPDuino has 18 available I/O pins
+ * On the Wemos D1R32 board there are also 3 additional I/O pins not on the header - 15/32/33
+ *
+ * Available GPIO Pins = 2/4/35/34/36/39 | 18/19/23/5/13/12 | 14/27/16/17/25/26 
+ * 1/3/21/22 reserved for Serial / I2C Additionally 16/17 reserved for gauge data connection
+ * NOTE: GPIO 5, 15, 16, 17, 18, 19, 23 cannot be used for ADC
+ * NOTE: 12. 13. 14, 15 may be used for JTAG Debugging provided that normal use is disabled
+ ***/
+#ifdef ESP32DUINO
+    
+    #define BOARD_TYPE              "ESP32DUINO"
+    
+    // Define Physical Pins
+    
+    // VAC CONTROL
+    #define VAC_SPEED_PIN               25                      // Built in DAC1 - used for speed reference for VFD
+    #define VAC_BLEED_VALVE_PIN         26                      // Built in DAC2 - used for bleed valve control
+    
+    #define VAC_BANK_1_PIN              5                       // vac motor(s) on/off
+    #define VAC_BANK_2_PIN              13                      // Provision for 2 stage Vac motor control
+    #define VAC_BANK_3_PIN              12                      // Provision for 3 stage Vac motor control
+    
+    //STEPPER MOTOR CONTROLLER
+    #define AVO_ENBL_PIN                18                     
+    #define AVO_STEP_PIN                19
+    #define AVO_DIR_PIN                23
+    
+    #define VCC_3V3_PIN                 35                      // TODO: Define pin
+    #define VCC_5V_PIN                  35                      // 10k-10k divider across 5v across 5v supply
+    
+    // SENSORS
+    #define SPEED_SENSOR_PIN            0                       // turbine speed for turbo flow bench
+    
+    // NOTE: these inputs are handled by ADC
+    #define MAF_PIN                     33                     // NOTE: I2C ADC is used instead
+    #define REF_PRESSURE_PIN            33                     // NOTE: I2C ADC is used instead
+    #define DIFF_PRESSURE_PIN           33                     // NOTE: I2C ADC is used instead
+    #define PITOT_PIN                   33                     // NOTE: I2C ADC is used instead
+    
+    // NOTE: These inputs are handled by BME280
+    #define TEMPERATURE_PIN             33                     // NOTE: I2C BME280 used
+    #define REF_BARO_PIN                33                     // NOTE: I2C BME280 used
+    #define HUMIDITY_PIN                33                     // NOTE: I2C BME280 used
+
+  
+    
+    // ORIFICE DETECTION                                                                                    
+    #define ORIFICE_BCD_BIT1_PIN        34                      
+    #define ORIFICE_BCD_BIT2_PIN        36                      
+    #define ORIFICE_BCD_BIT3_PIN        39                      
+
+    // COMMS
+    #define SERIAL0_TX_PIN              1                       // API
+    #define SERIAL0_RX_PIN              3                       // API
+    #define SERIAL2_TX_PIN              16                      // GAUGE PROTOCOL
+    #define SERIAL2_RX_PIN              17                      // GAUGE PROTOCOL
+    #define SCA_PIN                     21                      // BME280 etc
+    #define SCL_PIN                     22                      // BME280 etc
+    
+    
+
+    // SPARE
+    #define SPARE_PIN_1                 14                      
+    #define SPARE_PIN_2                 27
+    
+    // NOTE: Wemos D1R32 also has additional spare I/O points broken out on the board but not in the header (defined below)
+    // Preference is NOT to use these in the core code as it ties the project to this specific board (other boards do not have these)
+    // These are included here for for users making a custom shield that need additional I/O
+
+    #define SPARE_PIN_3                 15                      // NOTE: Pin 15 cannot be used for ADC (Analog in)
+    #define SPARE_PIN_4                 32
+    #define SPARE_PIN_5                 33
+
+    
+#endif
+```
+
+You can then edit the pin numbers to suit your shield / custom solution.
+
+Next, in configuration.h you will need to look for the following section...
+
+```
+/***********************************************************
+* SELECT BOARD TYPE 
+*
+* Default DIYFB_SHIELD 
+* NOTE: ESP32_WROVER_KIT can be used for debug workflows in VSCode / PlatformIO
+* NOTE: If defining new board make sure to add board type definition to Hardware::begin
+***/
+
+#define WEMOS_D1_R32 // Using official Shield
+// #define ARDUCAM_ESP32S // Using official Shield // TODO Finalise pin mapping (copied from WEMOS_D1_R32 but pins are not correctly mapped yet)
+// #define ESP32DUINO // Generic pin mapping for ESP32 UNO style footprint. 
+// #define ESP32_WROVER_KIT // DEBUG BUILD ONLY
+```
+
+You will note the same setting as in pins.h. In this case "#define ESP32DUINO". You will need to copy this line and change it to the same name you defined in pins.h for your custom configuration. You will also need to make sure that all other #define statements are commented out, so that only your board is loaded.
+
+
+
