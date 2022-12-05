@@ -329,11 +329,11 @@ The remaining settings are set via the web user interface.
 
 ## Creating custom pin definitions
 
-If you are running your own shield or have created custom hardware then it might be beneficial to create your own custom pin mapping. The benefit of this is that you can easily copy and paste your entire custom pin mapping into new releases. 
+If you are running your own shield or have created custom hardware then it might be beneficial to create your own custom pin mapping. The benefit of this is that your custom pin mapping will not get overwritten when updating and you can easily copy and paste your entire custom pin mapping into new releases. 
 
 Creating a custom pin mapping is pretty straightforwards. The easiest way to do this is to copy one of the existing pin mappings, these can be found in the file pins.h
 
-The section below shows the pin map for one board, copy the entire section and paste it at the end of the file. Note the setting "BOARD_TYPE" you will need to create a unique name for your pin map and change this setting. NOTE that you cannot use spaces or special characters.
+The section below shows the pin map for one board, copy the entire section and paste it at the end of the file. Note the setting "BOARD_TYPE" and the opening IFDEF statement '#ifdef ESP32DUINO" you will need to create a unique name for your pin map and change these settings. NOTE that you cannot use spaces or special characters. (You can use the underscore or hyphen characters instead of a space.)
 
 
 ```
