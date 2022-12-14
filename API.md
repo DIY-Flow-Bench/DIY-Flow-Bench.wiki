@@ -48,7 +48,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
   S : WiFi SSID
   T : Temperature in Celcius
   t : Temperature in Fahrenheit
-  U : Uptime in Minutes
+  U : Uptime in hhhh.mm
   V : Version
   X : xTask memory usage   
   ? : Help
