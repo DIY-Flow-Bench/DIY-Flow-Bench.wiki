@@ -2,6 +2,7 @@
 
 - [Introduction](https://github.com/DeeEmm/DIY-Flow-Bench/wiki)
 - [Quick Start Guide](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Quick-Start-Guide)
+- [DEMO](https://diyflowbench.com/demo/)
 
 ## Shield Design
 - [Overview](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/shield-overview)
