@@ -92,11 +92,11 @@ Good luck with your build and if you have any questions, feel free to reach out 
 
 Or you can see if anyone is online at the Discord help page over at:
 
-- [https://discord.gg/85uk6dy](https://discord.gg/85uk6dy)
+- [https://discord.gg/eAbktJj](https://discord.gg/eAbktJj)
 
 Please also feel free to contribute to the discussions on our Facebook page:
 
-- [https://www.facebook.com/groups/diyflowbench/](https://discord.gg/85uk6dy)
+- [https://www.facebook.com/groups/diyflowbench/](https://www.facebook.com/groups/diyflowbench/)
 
 
 
