@@ -26,11 +26,13 @@ The following dependencies are used in the project and should be installed via t
 
 - **Wire.h** [https://github.com/espressif/arduino-esp32/blob/master/libraries/Wire/src/Wire.h](https://github.com/espressif/arduino-esp32/blob/master/libraries/Wire/src/Wire.h) (Wire is part of the arduino-esp32 Library)
 - **WiFi.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (WiFi is part of the arduino-esp32 Library)
-- **AsyncTCP.h** [https://github.com/me-no-dev/AsyncTCP](https://github.com/me-no-dev/AsyncTCP)
-- **ESPAsyncWebServer.h** [https://github.com/me-no-dev/ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer)
+- **AsyncTCP.h** [https://github.com/esphome/AsyncTCP-esphome](https://github.com/esphome/AsyncTCP-esphome) (This version is used in preference to original me-no-dev code)
+- **ESPAsyncWebServer.h** [https://github.com/esphome/ESPAsyncWebServer-esphome](https://github.com/esphome/ESPAsyncWebServer-esphome) (This version is used in preference to original me-no-dev code)
 - **SPIFFS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (SPIFFS is part of the arduino-esp32 Library)
-- **ArduinoJson.h**  [https://arduinojson.org/](https://arduinojson.org/) (Note V6 used)
+- **ArduinoJson.h**  [https://arduinojson.org/](https://arduinojson.org/) (Note V6.19.4 used)
 - **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
+- **ADS1115-lite.h**  [https://github.com/terryjmyers/ADS1115-Lite.git](https://github.com/terryjmyers/ADS1115-Lite.git)
+- **Tiny_BME280_Arduino_Library**  [https://github.com/fabyte/Tiny_BME280_Arduino_Library.git](https://github.com/fabyte/Tiny_BME280_Arduino_Library.git)
 
 
 ### Compiling and uploading the firmware
