@@ -26,8 +26,8 @@ The following dependencies are used in the project and should be installed via t
 
 - **Wire.h** [https://github.com/espressif/arduino-esp32/blob/master/libraries/Wire/src/Wire.h](https://github.com/espressif/arduino-esp32/blob/master/libraries/Wire/src/Wire.h) (Wire is part of the arduino-esp32 Library)
 - **WiFi.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (WiFi is part of the arduino-esp32 Library)
-- **AsyncTCP.h** [https://github.com/esphome/AsyncTCP-esphome](https://github.com/esphome/AsyncTCP-esphome) (This version is used in preference to original me-no-dev code)
-- **ESPAsyncWebServer.h** [https://github.com/esphome/ESPAsyncWebServer-esphome](https://github.com/esphome/ESPAsyncWebServer-esphome) (This version is used in preference to original me-no-dev code)
+- **AsyncTCP.h** [https://github.com/esphome/AsyncTCP](https://github.com/esphome/AsyncTCP) (This version is used in preference to original me-no-dev code)
+- **ESPAsyncWebServer.h** [https://github.com/esphome/ESPAsyncWebServer.git](https://github.com/esphome/ESPAsyncWebServer.git) (This version is used in preference to original me-no-dev code)
 - **SPIFFS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (SPIFFS is part of the arduino-esp32 Library)
 - **ArduinoJson.h**  [https://arduinojson.org/](https://arduinojson.org/) (Note V6.19.4 used)
 - **ESPmDNS.h** [https://github.com/espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) (ESPmDNS is part of the arduino-esp32 Library)
