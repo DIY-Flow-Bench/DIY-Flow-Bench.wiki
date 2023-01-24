@@ -1,6 +1,8 @@
-The ESP32 code is developed in VSCode using the PlatformIO plugin, however it can also be compiled and uploaded using the Arduino editor. ESP32 support is not provided automatically within the either editor, you will need to install some additional components for ESP32 support to work.
+The ESP32 code is developed in VSCode using the PlatformIO plugin, this is the recommended way to compile and upload the code. However it should also be possible to compile and upload the code using the Arduino editor.
 
-There are some benefits to using VSCode as the ESP32 integration is a lot better and it offers more advanced features, however the Arduino editor is perhaps simpler and less daunting to the newcomer. Whichever platform you choose you will be able to open, compile and upload the DIY-Flow-bench code.
+ESP32 support is not provided automatically within the either editor, you will need to install some additional components for ESP32 support to work.
+
+There are many benefits to using VSCode as the ESP32 integration is a lot better and it offers more advanced features, however the Arduino editor is perhaps simpler and less daunting to the newcomer. 
 
 Below we will outline how to set up both environments.
 
