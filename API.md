@@ -33,7 +33,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
   d : Debug On / Off
   E : Enum
   F : Flow Value in CFM
-  F : Flow Value in KG/H
+  f : Flow Value in KG/H
   H : Humidity Value
   I : IP Address
   J : JSON Status Data
