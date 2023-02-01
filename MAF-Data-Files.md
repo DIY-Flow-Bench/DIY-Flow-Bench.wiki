@@ -17,8 +17,8 @@ You may note when looking at the mafData files that floating point values are no
 - Keys represent millivolts or hertz.
 - Data table length is not fixed 
 - Keys do not need to be contiguous nor linear
-- Keys do not need to start at zero
 - Keys do not need to finish at a specific value
+- Keys do however need to start at zero
 
 The mafData tables are interrogated by software using the measured sensor value. This value may be voltage or frequency. Essentially whatever value is inputted into the software, will result in the relevant lookup table value being returned from the table. If an exact match is not found, the output value is interpolated from adjacent results.
 
