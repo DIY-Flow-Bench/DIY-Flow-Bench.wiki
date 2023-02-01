@@ -128,7 +128,9 @@ The following dependencies are used in the project and should be installed via t
 
 ### Compiling and uploading the firmware
 
-First you need to set up the Arduino environment. In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'. 
+First you need to Rename DIY-Flow-Bench.cpp to DIY-Flow-Bench.ino for Arduino IDE compatibility
+
+Next you need to set up the Arduino environment. In the Arduino Editor go to Tools > Boards > ESP32 and select the 'ESP32 Dev Module'. 
 
 NOTE: Selecting this specific board will expose some additional settings to you which allows you to configure the following parameters.
 
