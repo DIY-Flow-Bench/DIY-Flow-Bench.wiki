@@ -44,7 +44,7 @@ In addition to this the following circuits are provided
 - Serial input for API control (Serial0)
 - Serial input for external gauge (Serial1)
 
-It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap the GPIO. You will also need to forfeit some other functionality to free up the pins.
+It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap the GPIO. You may also need to forfeit some other functionality to free up pins.
 
 ## Pin Mapping
 
