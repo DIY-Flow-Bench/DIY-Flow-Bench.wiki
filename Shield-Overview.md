@@ -9,7 +9,7 @@ The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocess
 
 It is not too hard to build your own shield. In fact you can purchase a kit that allows you to assemble your own shield based on the official DIYFB shield design. Note that this shield will only work with the Wemos D1 R32.
 
-If you want to use a different microprocessor, you can also build a custom shield. You can use the DIYFB PCB schematics and the pin designations above as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
+If you want to use a different microprocessor, you can also build a custom shield. You can use the DIYFB PCB schematics and the pin designations below as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
 
 
 ## Official DIYFB Shield
