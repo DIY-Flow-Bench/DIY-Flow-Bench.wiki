@@ -1,14 +1,15 @@
 ## Overview
 
-The DIYFB project is based on an ESP32 microcontroller and a custom interface PCB commonly referred to as a 'shield'. The shield is a PCB that the microcontroller plugs into and houses all of the electronic circuitry that makes the project work.
+The DIYFB project is based on an ESP32 microcontroller and a custom interface PCB commonly referred to as a 'shield'. The shield is a PCB that the microcontroller plugs into and includes all of the electronic circuitry that makes the project work.
 
-The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocessor and is tailored to its unique pin layout. Whilst other ESP32 based microprocessors may share a similar UNO style footprint, they will most likely not work with the shield as the pin functions are not common.
+The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocessor and is tailored to its unique pin layout. Whilst other ESP32 based microprocessors may share a similar UNO style footprint, they will most likely not work with the shield as the pin function locations are not common.
+
 
 ## Build your own Shield
 
 It is not too hard to build your own shield. In fact you can purchase a kit that allows you to assemble your own shield based on the official DIYFB shield design. Note that this shield will only work with the Wemos D1 R32.
 
-If you want to use a different microprocessor, you can also build a custom shield. You can use the DIYFB PCB schematics as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
+If you want to use a different microprocessor, you can also build a custom shield. You can use the DIYFB PCB schematics and the pin designations above as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
 
 
 ## Official DIYFB Shield
@@ -16,6 +17,114 @@ If you want to use a different microprocessor, you can also build a custom shiel
 ![IMG_20210903_143919](https://user-images.githubusercontent.com/3038710/133922482-57e8bf98-d6d8-48c3-bd36-64670b8195fd.jpg)
 
 Shields are currently undergoing beta testing and will be available soon.
+
+The following listing shows the pin mapping for the official shield
+
+```
+/***********************************************************
+ * OFFICIAL DIYFB Shield With Wemos D1 R32
+ *
+ ***/
+#ifdef WEMOS_D1_R32
+
+    #define BOARD_TYPE              "WEMOS_D1_R32"
+
+    // Define Physical Pins
+    
+    // VAC CONTROL
+    #define VAC_SPEED_PIN               25                      // Built in DAC1 - used for speed reference for VFD (0-3v)
+    #define VAC_BLEED_VALVE_PIN         26                      // Built in DAC2 - used for bleed valve control
+    
+    #define VAC_BANK_1_PIN              13                      // vac motor(s) on/off
+    #define VAC_BANK_2_PIN              12                      // Provision for 2 stage Vac motor control
+    #define VAC_BANK_3_PIN              14                      // Provision for 3 stage Vac motor control
+    
+    //STEPPER MOTOR CONTROLLER                   
+    #define AVO_STEP_PIN                15                      // NOTE: Pin 15 cannot be used for ADC (Analog in)
+    #define AVO_DIR_PIN                 27                      
+                  
+    #define FLOW_VALVE_STEP_PIN         32
+    #define FLOW_VALVE_DIR_PIN          33
+
+    #define VCC_3V3_PIN                 99                      // Not required
+    #define VCC_5V_PIN                  35                      // 10k-10k divider across 5v supply
+    
+    // SENSORS
+    #define SPEED_SENSOR_PIN            2                       // turbine / rotor speed for turbo / blower flow bench 
+
+    // ORIFICE DETECTION                                                                                    
+    #define ORIFICE_BCD_BIT1_PIN        34                                       
+    #define ORIFICE_BCD_BIT2_PIN        36                                           
+    #define ORIFICE_BCD_BIT3_PIN        39                         
+
+    // NOTE: these inputs are handled by ADC
+    #define MAF_PIN                     99                     // NOTE: I2C ADC is used instead
+    #define REF_PRESSURE_PIN            99                     // NOTE: I2C ADC is used instead
+    #define DIFF_PRESSURE_PIN           99                     // NOTE: I2C ADC is used instead
+    #define PITOT_PIN                   99                     // NOTE: I2C ADC is used instead
+    
+    // NOTE: These inputs are handled by BME280
+    #define TEMPERATURE_PIN             99                     // NOTE: I2C BME280 used
+    #define REF_BARO_PIN                99                     // NOTE: I2C BME280 used
+    #define HUMIDITY_PIN                99                     // NOTE: I2C BME280 used                     
+    
+    // COMMS    
+    #define SERIAL0_TX_PIN              1                       // API
+    #define SERIAL0_RX_PIN              3                       // API
+    #define SERIAL2_TX_PIN              16                      // GAUGE PROTOCOL
+    #define SERIAL2_RX_PIN              17                      // GAUGE PROTOCOL
+    #define SDA_PIN                     21                      // BME280 etc
+    #define SCL_PIN                     22                      // BME280 etc
+
+    #define SD_CS                       5
+    #define SD_MOSI                     23                 
+    #define SD_MISO                     19             
+    #define SD_SCK                      18                   
+
+
+    #define WEMOS_SPARE_PIN_1           4                       // NOTE cannot be used for analog                 
+```
+
+In addition to this the following terminal designations apply to the the Official shield when used with WEMOS D1 R32 board
+
+
+```
+X1.1   - MAF_PIN
+X1.2   - SPEED_SENSOR_PIN
+X1.3   - 0V-BUS
+X1.4   - ORIFICE_BCD_BIT1
+X1.5   - ORIFICE_BCD_BIT2
+X1.6   - ORIFICE_BCD_BIT3
+X1.7   - 12V
+X1.8   - 5V
+X1.9   - SERIAL0_RX
+X1.10  - SERIAL0_TX
+X1.11  - SERIAL2_RX
+X1.12  - SERIAL2_TX
+X1.13  - SPARE_PIN
+X1.14  - NC
+X1.15  - NC
+X1.16  - NC
+```
+
+```
+X2.1   - VFD_SPEED_REF 
+X2.2   - BLEED_VALVE_REF
+X2.3   - 0V-BUS
+X2.4   - 5V
+X2.5   - FLOW_CONTROL_STEP_A1
+X2.6   - FLOW_CONTROL_STEP_A2
+X2.7   - FLOW_CONTROL_STEP_B1
+X2.8   - FLOW_CONTROL_STEP_B2
+X2.9   - VAC_BANK_1
+X2.10  - VAC_BANK_2
+X2.11  - VAC_BANK_3
+X2.12  - NC
+X2.13  - VALVE_OPENER_STEP_A1
+X2.14  - VALVE_OPENER_STEP_A2
+X2.15  - VALVE_OPENER_STEP_B1
+X2.16  - VALVE_OPENER_STEP_B2
+```
 
 ![IMG_20210903_143926](https://user-images.githubusercontent.com/3038710/133922503-b599dd03-3b62-4afd-a93f-ea157dc72cbf.jpg)
 
