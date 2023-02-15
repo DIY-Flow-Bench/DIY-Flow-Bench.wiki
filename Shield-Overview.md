@@ -93,8 +93,8 @@ X1.1   - 12V
 X1.2   - GND
 X1.3   - 5V
 X1.4   - 0V-BUS
-X1.5   - 
-X1.6   - 
+X1.5   - NC
+X1.6   - NC
 X1.7   - SPEED_SENSOR_PIN
 X1.8   - MAF_PIN
 X1.9   - SERIAL0_RX
