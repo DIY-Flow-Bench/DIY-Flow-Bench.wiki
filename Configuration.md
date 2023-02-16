@@ -12,43 +12,11 @@ The remaining settings are set via the web user interface.
 
 
 ```
-/***********************************************************
- * @name The DIY Flow Bench project
- * @details Measure and display volumetric air flow using an ESP32 & Automotive MAF sensor
- * @link https://diyflowbench.com
- * @author DeeEmm aka Mick Percy deeemm@deeemm.com
- * 
- * @file configuration.h
- * 
- * @brief define variables and configure hardware
- * 
- * @remarks For more information please visit the WIKI on our GitHub project page: https://github.com/DeeEmm/DIY-Flow-Bench/wiki
- * Or join our support forums: https://github.com/DeeEmm/DIY-Flow-Bench/discussions
- * You can also visit our Facebook community: https://www.facebook.com/groups/diyflowbench/
- * 
- * @license This project and all associated files are provided for use under the GNU GPL3 license:
- * https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/LICENSE
- * 
- ***/
-#pragma once
-
-#include "constants.h"
-
-
-// Don't forget to update the changelog & README Versions!!
-// TODO: Automate build numbering with git tasks
-
-#define MAJOR_VERSION "V2"
-#define MINOR_VERSION "0"
-#define BUILD_NUMBER "23012401"
-#define RELEASE "V.2.0-RC.3-WIP"
-#define DEV_BRANCH "https://github.com/DeeEmm/DIY-Flow-Bench/tree/ESP32"
-
-
 
 /***********************************************************
 * SELECT BENCH TYPE
 * NOTE: Only MAF style bench working at this stage
+* Other bench types planned for V3 release
 ***/
 
 #define MAF_STYLE_BENCH
@@ -66,9 +34,9 @@ The remaining settings are set via the web user interface.
 * NOTE: If defining new board make sure to add board type definition to Hardware::begin
 ***/
 
+// #define ARDUCAM_ESP32S 
 #define WEMOS_D1_R32 // Using official Shield
-// #define ARDUCAM_ESP32S // Using official Shield // TODO Finalise pin mapping (copied from WEMOS_D1_R32 but pins are not correctly mapped yet)
-// #define ESP32DUINO // Generic pin mapping for ESP32 UNO style footprint. 
+// #define ESP32DUINO // Generic pin mapping for ESP32 UNO style footprint. Copy or modify this for custom board mapping
 // #define ESP32_WROVER_KIT // DEBUG BUILD ONLY
 
 
@@ -80,6 +48,12 @@ The remaining settings are set via the web user interface.
 
 #define FORMAT_FILESYSTEM_IF_FAILED true
 
+
+/***********************************************************
+* CONFIGURE SD Card
+***/
+
+// #define SD_CARD_IS_ENABLED
 
 
 /***********************************************************
@@ -95,8 +69,11 @@ The remaining settings are set via the web user interface.
 
 #define SERIAL0_BAUD 115200
 #define SERIAL2_BAUD 9600
-
-#define WEBSERVER_ENABLED                                   // Disable if running headless
+// #define MAC_ADDRESS {0x32, 0xAE, 0xA4, 0x07, 0x0D, 0x00}    // MAC Address (uncomment to enable)
+// #define STATIC_IP {192,168,1,222}                           // Static IP address (uncomment to enable)
+#define SUBNET {192,168,1,1}                                // Subnet (For static IP)
+#define GATEWAY {255,255,0,0}                               // Default gateway (For static IP)
+#define WEBSERVER_ENABLED                                   // Disable to run headless
 
 
 
@@ -117,7 +94,7 @@ The remaining settings are set via the web user interface.
 #define API_JSON_LENGTH 1020
 #define API_SCAN_DELAY_MS 250
 #define PRINT_BUFFER_LENGTH 128
-//#define API_CHECKSUM_IS_ENABLED                           // Add checksum to serial API response TODO: UPDATE CHECKSUM TO NATIVE ESP32 CRC32
+// #define API_CHECKSUM_IS_ENABLED                       
 #define WEBSOCK_CLEAN_FREQ 600000
 #define STATUS_UPDATE_RATE 500                              // time between SSE push in milliseconds
 #define FILESYSTEM SPIFFS
@@ -190,9 +167,11 @@ const int BME280_I2C_ADDR = 0x76;
 const int ADC_I2C_ADDR = 0x48; 
 #define ADC_SCAN_DELAY_MS 250                               // Need to allow enough time for ADC read (min 10ms)
 #define ADC_MAX_RETRIES 10
+#define ADC_RANGE 32767    
+#define ADC_GAIN 6.144                                      // 16bit range for 1115
 
 #define ADC_TYPE_ADS1115 // 16 bit (188uV/bit)
-// #define ADC_TYPE_ADS1015 // 12 bit (3 mV/bit)            // UNTESTED (Not supported in ADS1115_lite library but might work)
+// #define ADC_TYPE_ADS1015 // 12 bit (3 mV/bit)            // UNTESTED (Not supported in ADS1115_lite library but can possibly be made work)
 
 
 
@@ -246,7 +225,6 @@ const int ADC_I2C_ADDR = 0x48;
 #define PREF_SRC_ADC
 
 // Set sensor type (Uncomment One line only)
-// #define PREF_SENSOR_NOT_USED
 // #define PREF_SENSOR_TYPE_LINEAR_ANALOG 
 #define PREF_SENSOR_TYPE_MPXV7007        
 
@@ -275,8 +253,7 @@ const int ADC_I2C_ADDR = 0x48;
 // #define PDIFF_SRC_IS_PIN
 #define PDIFF_SRC_IS_ADC
 
-// Set sensor type (Uncomment One line only)
-// #define PDIFF_SENSOR_NOT_USED            
+// Set sensor type (Uncomment One line only)   
 // #define PDIFF_SENSOR_TYPE_LINEAR_ANALOG 
 #define PDIFF_SENSOR_TYPE_MPXV7007          
 
@@ -305,7 +282,7 @@ const int ADC_I2C_ADDR = 0x48;
 // Set sensor type (Uncomment One line only)
 // #define PITOT_SENSOR_NOT_USED
 // #define PITOT_SENSOR_TYPE_LINEAR_ANALOG                // Use analog signal from PITOT_PIN
-#define PITOT_SENSOR_TYPE_MPXV7007DP
+#define PITOT_SENSOR_TYPE_MPXV7007
 
 #define PITOT_MV_TRIMPOT 0.0                              // Millivolt offset
 #define PITOT_ANALOG_SCALE 1.0                            // Scaling factor used for raw analog value
@@ -381,7 +358,6 @@ const int ADC_I2C_ADDR = 0x48;
 #define RELH_ANALOG_SCALE 1.0                               // Scaling factor for raw analog value
 
 // Uncomment ONE of the following
-// #define RELH_SENSOR_NOT_USED
 // #define RELH_SENSOR_TYPE_FIXED_VALUE
 // #define RELH_SENSOR_TYPE_LINEAR_ANALOG                   // Use analog signal from HUMIDITY_PIN
 #define RELH_SENSOR_TYPE_BME280
@@ -390,115 +366,25 @@ const int ADC_I2C_ADDR = 0x48;
 #define RELH_MV_TRIMPOT 0.0                                 // Millivolt offset
 #define RELH_FINE_ADJUST 0.0                                // Adjust end value
 
-```
 
-## Creating custom pin definitions
-
-If you are running your own shield or have created custom hardware then it might be beneficial to create your own custom pin mapping. The benefit of this is that your custom pin mapping will not get overwritten when updating and you can easily copy and paste your entire custom pin mapping into new releases. 
-
-Creating a custom pin mapping is pretty straightforwards. The easiest way to do this is to copy one of the existing pin mappings, these can be found in the file pins.h
-
-The section below shows the pin map for one board, copy the entire section and paste it at the end of the file. Note the setting "BOARD_TYPE" and the opening IFDEF statement '#ifdef ESP32DUINO" you will need to create a unique name for your pin map and change these settings. NOTE that you cannot use spaces or special characters. (You can use the underscore or hyphen characters instead of a space.)
-
-
-```
+// REVIEW - Advanced calibration settings
 /***********************************************************
- * CUSTOM ESP32 / ESP32DUINO BASED SOLUTION
- *
- * NOTE: the ESPDuino has 18 available I/O pins
- * On the Wemos D1R32 board there are also 3 additional I/O pins not on the header - 15/32/33
- *
- * Available GPIO Pins = 2/4/35/34/36/39 | 18/19/23/5/13/12 | 14/27/16/17/25/26 
- * 1/3/21/22 reserved for Serial / I2C Additionally 16/17 reserved for gauge data connection
- * NOTE: GPIO 5, 15, 16, 17, 18, 19, 23 cannot be used for ADC
- * NOTE: 12. 13. 14, 15 may be used for JTAG Debugging provided that normal use is disabled
- ***/
-#ifdef ESP32DUINO
-    
-    #define BOARD_TYPE              "ESP32DUINO"
-    
-    // Define Physical Pins
-    
-    // VAC CONTROL
-    #define VAC_SPEED_PIN               25                      // Built in DAC1 - used for speed reference for VFD
-    #define VAC_BLEED_VALVE_PIN         26                      // Built in DAC2 - used for bleed valve control
-    
-    #define VAC_BANK_1_PIN              5                       // vac motor(s) on/off
-    #define VAC_BANK_2_PIN              13                      // Provision for 2 stage Vac motor control
-    #define VAC_BANK_3_PIN              12                      // Provision for 3 stage Vac motor control
-    
-    //STEPPER MOTOR CONTROLLER
-    #define AVO_ENBL_PIN                18                     
-    #define AVO_STEP_PIN                19
-    #define AVO_DIR_PIN                23
-    
-    #define VCC_3V3_PIN                 35                      // TODO: Define pin
-    #define VCC_5V_PIN                  35                      // 10k-10k divider across 5v across 5v supply
-    
-    // SENSORS
-    #define SPEED_SENSOR_PIN            0                       // turbine speed for turbo flow bench
-    
-    // NOTE: these inputs are handled by ADC
-    #define MAF_PIN                     33                     // NOTE: I2C ADC is used instead
-    #define REF_PRESSURE_PIN            33                     // NOTE: I2C ADC is used instead
-    #define DIFF_PRESSURE_PIN           33                     // NOTE: I2C ADC is used instead
-    #define PITOT_PIN                   33                     // NOTE: I2C ADC is used instead
-    
-    // NOTE: These inputs are handled by BME280
-    #define TEMPERATURE_PIN             33                     // NOTE: I2C BME280 used
-    #define REF_BARO_PIN                33                     // NOTE: I2C BME280 used
-    #define HUMIDITY_PIN                33                     // NOTE: I2C BME280 used
-
-  
-    
-    // ORIFICE DETECTION                                                                                    
-    #define ORIFICE_BCD_BIT1_PIN        34                      
-    #define ORIFICE_BCD_BIT2_PIN        36                      
-    #define ORIFICE_BCD_BIT3_PIN        39                      
-
-    // COMMS
-    #define SERIAL0_TX_PIN              1                       // API
-    #define SERIAL0_RX_PIN              3                       // API
-    #define SERIAL2_TX_PIN              16                      // GAUGE PROTOCOL
-    #define SERIAL2_RX_PIN              17                      // GAUGE PROTOCOL
-    #define SCA_PIN                     21                      // BME280 etc
-    #define SCL_PIN                     22                      // BME280 etc
-    
-    
-
-    // SPARE
-    #define SPARE_PIN_1                 14                      
-    #define SPARE_PIN_2                 27
-    
-    // NOTE: Wemos D1R32 also has additional spare I/O points broken out on the board but not in the header (defined below)
-    // Preference is NOT to use these in the core code as it ties the project to this specific board (other boards do not have these)
-    // These are included here for for users making a custom shield that need additional I/O
-
-    #define SPARE_PIN_3                 15                      // NOTE: Pin 15 cannot be used for ADC (Analog in)
-    #define SPARE_PIN_4                 32
-    #define SPARE_PIN_5                 33
-
-    
-#endif
-```
-
-You can then edit the pin numbers to suit your shield / custom solution.
-
-Next, in configuration.h you will need to look for the following section...
-
-```
-/***********************************************************
-* SELECT BOARD TYPE 
+* ADVANCED CALIBRATION SETTINGS
 *
-* Default DIYFB_SHIELD 
-* NOTE: ESP32_WROVER_KIT can be used for debug workflows in VSCode / PlatformIO
-* NOTE: If defining new board make sure to add board type definition to Hardware::begin
+* For a more detailed explanation of these settings
+*
 ***/
 
-#define WEMOS_D1_R32 // Using official Shield
-// #define ARDUCAM_ESP32S // Using official Shield // TODO Finalise pin mapping (copied from WEMOS_D1_R32 but pins are not correctly mapped yet)
-// #define ESP32DUINO // Generic pin mapping for ESP32 UNO style footprint. 
-// #define ESP32_WROVER_KIT // DEBUG BUILD ONLY
+// NOTE: This method is currently unused
+// It is not clear if this method would produce usable results for all sensors.
+// Suggest that once project is stable, method is implimented and results compared against known good data to validate 
+// Potential for use of saw bench blade or similar for easily available orifice of known size (currently using CD)
+
+// generate MAF data table using three point method
+#define calibrationPlateHighCFM 100                         // Flow rate for large calibration orifice
+#define calibrationPlateMidCFM 50                           // Flow rate for med calibration orifice
+#define calibrationPlateLowCFM 10                           // Flow rate for small calibration orifice
+
 ```
 
 You will note the same setting as in pins.h. In this case "#define ESP32DUINO". You will need to copy this line and change it to the same name you defined in pins.h for your custom configuration. You will also need to make sure that all other #define statements are commented out, so that only your board is loaded.
