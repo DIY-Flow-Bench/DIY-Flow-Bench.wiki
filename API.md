@@ -12,7 +12,7 @@ The API can easily be interrogated by third party applications.
 
 From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation. 
 
-NOTE: CRC is temporarily disabled on V2.0
+NOTE: CRC is disabled by default but can be enabled in the configuration file
 
 
 ## API Command List
@@ -104,26 +104,23 @@ Where:
 
 NOTE: The delimiter character can be set in the configuration file.
 
-<!--
 
 ## Checksum calculation
 
 
 
-The checksum is calculated using a simple CRC function based on the built-in CRC functions of the AVR LIBC, which is the main library of the Arduino software. It is calculated from the message data.
+The checksum is calculated using a simple CRC function based on the built-in CRC functions of the ESP32 ROM CRC Library, which is the main library of the ESP3 software. It is calculated from the message data.
 
 The checksum function is shown below
 
-    uint16_t calcCRC(char* str) {
-        // Initialise CRC
-        uint16_t CRC = 0; 
-        // Traverse each character in the string
-        for (int i=0;i<strlen(str);i++) {
-            // update the CRC value using the built in _crc16_update function
-            CRC= _crc16_update (CRC, str[i]); 
-        }
-        return CRC;
-    }
+```
+uint32_t API::calcCRC (const char* str) {
+
+  CRC = (crc32_le(0, (const uint8_t*)str, 4));
+
+  return CRC;
+}
+```
 
 The checksum is then appended to the end of the message data. 
 
@@ -131,14 +128,17 @@ A typical message data using the example above would comprise of 'V:1.1.20080705
 
 The checksum is calculated and added using the code below:
 
-    // Append delimiter to message data
-    messageData += API_DELIM ;
 
-    // Convert message data to char array for CRC function
-    messageData.toCharArray(serialResponse, sizeof(serialResponse));
-
-    // Send API Response
-    Serial.print(messageData + calcCRC(serialResponse) + "\r\n");
+```
+      if (*apiResponseBlob != 0) {
+        _message.blobPrintf("%s\n", apiResponseBlob);     
+      } else if (*apiResponse != 0) {
+        _message.serialPrintf("%s\n", apiResponse);    
+      }else {
+        //invalid response
+        _message.serialPrintf("%s\n", "Invalid Response");
+      }
+```
 
 The checksum is then appended to the message data and sent to the serial port which results in a response similar to the example we used above
 
@@ -155,27 +155,10 @@ Using the example we used above:
     |-------------|   |---|  
      Message Data      CRC
 
-The message data portion of the response can then be used to create a new checksum using the function listed above. 
+If decoding using an ESP32 the message data portion of the response can then be used to create a new checksum using the same function listed above. 
 
     newCRC = calcCRC(messageData);
 
 The new checksum can then be compared to the stored checksum to validate that the data received has not changed or become corrupted.
 
-It is worth noting that as the CRC functions in the AVR LIBC are written in optimised assembler, you may need to use different code for other platforms to calculate the same value. This would be the equivalent function in C to calculate the CRC:
 
-
-    uint16_t crc16_update(uint16_t crc, uint8_t a)
-    {
-    int i;
-    crc ^= a;
-    for (i = 0; i < 8; ++i)
-    {
-        if (crc & 1)
-        crc = (crc >> 1) ^ 0xA001;
-        else
-        crc = (crc >> 1);
-    }
-    return crc;
-    }
-
--->
