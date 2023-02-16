@@ -21,7 +21,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
 
 
 ```
-  DIYFB API Commands
+ DIYFB API Commands
   ==============================
   API Response Format
   Command : Value : Checksum
@@ -30,8 +30,10 @@ API functions are accessed using the following commands. NOTE: API commends are 
   5 : 5V Voltage Value
   B : Barometric Pressure
   C : JSON Configuration Data
-  d : Debug On / Off
-  E : Enum
+  D : MAF data max value
+  d : MAF data key max value
+  E : Enum1
+  e : Enum2
   F : Flow Value in CFM
   f : Flow Value in KG/H
   H : Humidity Value
@@ -52,7 +54,8 @@ API functions are accessed using the following commands. NOTE: API commends are 
   V : Version
   X : xTask memory usage   
   ? : Help
-  ~ : Restart
+  ~ : Restart ESP
+  $ : Reset WiFi
   @ : Stream Status
   ! : Debug Mode
   < : Last Error
