@@ -1,4 +1,11 @@
+- 16/02/23 UPDATE!! Release Candidate #5 now released
+
+- 01/02/23 UPDATE!! Release Candidate #4 now released
+
+- 23/01/23 UPDATE!! Release Candidate #3 now released
+
 - 12/11/22 UPDATE!! Final code dev for V2.1 underway. Check November 2022 Update in forums for more info.
+
 - 23/09/21 UPDATE!! Prototype Shield testing underway. Unit tests about 75% complete
 
 - 25/08/21 UPDATE!! The ESP32 port is now complete and the codebase has been merged back into the main repo. Everything has been bundled up into a new release - V.2.0-RC.1. 
