@@ -31,9 +31,9 @@ All sensors are included on the official DIYFB Shield.
 - Compile and upload the code to the board.
 - Power up the board.
 - Join the AP WiFi network called "DIYFB". (The password is "123456789").
-- Visit http://diyfb.local in your browser.
-- You will be presented with a screen that tells you that you need to upload the web-servers index.html.gz file
-- Browse to the index.html.gz file in the ESP32/DIY-Flow-Bench/data/ folder of the repo you downloaded and upload it.
+- Visit http://diyfb.local in your browser or the IP address shown in the serial monitor on boot.
+- You will be presented with a screen that tells you that you need to upload the web-servers index.html file
+- Browse to the index.html file in the ESP32/DIY-Flow-Bench/data/ folder of the repo you downloaded and upload it.
 - Reset the board.
 - Refresh your browser.
 - You can now access the DIYFB app.
