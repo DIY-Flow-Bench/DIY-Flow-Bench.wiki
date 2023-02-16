@@ -1,11 +1,10 @@
-## Version 2.0 Release Candidate 2
-_Launched August 25 2021_
+## Version 2.0 Release Candidates
 
-ESP32 Port completed and code merged back into main as V.2.0
+V2.0 is now at release candidate stage and is focusing on code finalisation and validation.
 
-[Code released as V.2.0-RC1](https://github.com/DeeEmm/DIY-Flow-Bench/releases)
+The main focus of units tests is now accuracy and repeatability.
 
-[Official discussion for RC1](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/89)
+[Download the Latest Release](https://github.com/DeeEmm/DIY-Flow-Bench/releases)
 
 ## Version 2.1 Beta
 _Revised ETA - Q1 2023_
