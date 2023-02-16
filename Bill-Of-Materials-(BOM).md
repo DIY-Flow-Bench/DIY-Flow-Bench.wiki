@@ -1,3 +1,5 @@
+**NOTE: THIS BOM REQUIRES UPDATING !!**
+
 Below is the bill of materials for the basic Version 1 flow bench shield. These are the parts that you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
 
 ## MAF Sensor
