@@ -1,6 +1,6 @@
 Operation of the bench is relatively simple. 
 
-The WebUi shows the current status of the flown bench and provides the interface to control its operation. The webUI is split up into two main sections, the Dashboard and the Configuration page.
+The WebUi shows the current status of the flow bench and provides the interface to control its operation. The webUI is split up into two main sections, the Dashboard and the Configuration page.
 
 ## Dashboard
 
@@ -13,17 +13,21 @@ The dashboard shows the current sensor value readings
 - Barometric pressure
 - Relative humidity
 
+You can also toggle between the following views by clicking the display tiles
+
+- Flow at actual depression / flow at conversion depression
+- Pitot / Differential Pressure
+
 The dashboard also contains controls to operate the bench
 
-- Refresh - Update the sensor values
-- On - Stream sensor values until off button is pressed. 
-- Off - stop sensor value update.
+- On - Vac motor output ON. 
+- Off - Vac motor output OFF
+- Clear Alarm - Clears the currently displayed alarm
 
-In addition the On/Off buttons also control the GPIO outputs for the vacuum source.
 
 ## Configuration
 
-The configuration page contains the configuration settings for the flown bench. Settings can be modified by typing directly into the relevant field. The updated values can then be saved using the save button.
+The configuration page contains the configuration settings for the flow bench. Settings can be modified by typing directly into the relevant field. The updated values can then be saved using the save button.
 
 ### File Manager
 
