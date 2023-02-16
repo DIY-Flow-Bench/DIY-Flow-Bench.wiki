@@ -137,23 +137,25 @@ The following sensors are supported by I2C and are included on the shield:
 - BME280 Barometric pressure sensor
 - BME280 Temperature sensor
 - BME280 Relative humidity sensor
-- ADC1115 > MAF Sensor
+- ADC1115 > MAF Sensor (for both voltage and frequency based sensors)
 - ADC1115 > Reference pressure sensor 
 - ADC1115 > Pitot differential pressure sensor
 - ADC1115 > Orifice differential pressure sensor
 
 In addition to this the following circuits are provided
 
-- DRV4988 Stepper motor driver
 - PWM output for fan speed reference 
-- Relay outputs for fan motor control
-- Orifice decode for pressure drop benches
+- PWM output for bleed valve control
+- DRV4988 Stepper motor driver for bleed valve control
+- DRV4988 Stepper motor driver for Auto Valve Adjuster
+- Relay drivers for fan motor control (3 stage)
+- Orifice decoder for pressure drop benches (3 bit / support for 8 orifices)
 
 - SPI Serial programming interface (Serial0)
 - Serial input for API control (Serial0)
 - Serial input for external gauge (Serial1)
 
-It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap the GPIO. You may also need to forfeit some other functionality to free up pins.
+It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap some of the existing the GPIO. You may therefore need to forfeit some other functionality to free up pins.
 
 ## Pin Mapping
 
