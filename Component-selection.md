@@ -15,9 +15,9 @@ Fortunately some manufacturers publish datasheets that include technical informa
 
 You may also find data published online that lists MAF voltage to flow values. There are some links on the Reference Information page that may be of help.
 
-Some MAF sensors however do not give a volts to flow type of output. They may provide an output that is frequency related or is in strokes versus time, where strokes describes the rise and fall of the piston. Whilst these types of MAF sensors mare planned to be integrated, there will be some additional work to be able to do this that falls outside of what is currently supported. 
+Some MAF sensors however do not give a volts to flow type of output. They may provide an output that is frequency related or is in strokes versus time, where strokes describes the rise and fall of the waveform. Whilst these types of MAF sensors are planned to be integrated for the V3 release, they will not work with the current V2 code. You can however use a frequency to voltage converter to translate the frequency output into 0-5v signal. 
 
-There are also some sensors that do not have a volts > datavalue relationship in their datasheets, but instead use 1024 datapoints thus providing a 10bit datastructure that can be directly used by the Arduino.
+There are also some sensors that do not have a volts > data-value relationship in their datasheets, but instead use 1024 datapoints thus providing a 10bit data-structure that can be directly used by the Arduino. This type of output also relates to the output voltage range of the sensor, so as long as you know the minimum and maximum voltage output, you can translate the data-values.
 
 So it is a good idea to research your MAF sensor before procuring it, as just getting any random sensor from the local wreckers yard may not yield you with a usable sensor. Make sure you have access to the sensor data before buying it, or even better use the projects default recommendation.
 
@@ -28,7 +28,7 @@ It should also be noted that calculating MAF mapping from OBD2 data is not accur
 
 You can use a wide range of pressure sensors. There are many different types available that will work. For example there are lots of sensors packaged up for use in Arduino projects on breakout boards that can be used. We have included several different footprints in the PCB to cater for a wider range of sensors.
 
-The biggest consideration when choosing a sensor is the range of the sensor (its Full Scale Deflection or FSD). If the range of the sensor is an order of magnitude larger than the range you need to measure, then the sensor will have a poor resolution as it is only reading across a very small portion of its overall range and this will directly impact the quality and accuracy of the results.
+The biggest consideration when choosing a sensor is the range of the sensor (its Full Scale Deflection or 'FSD'). If the range of the sensor is an order of magnitude larger than the range you need to measure, then the sensor will have a poor resolution as it is only reading across a very small portion of its overall range and this will directly impact the quality and accuracy of the results.
 
 We recommend the NXP MPXV7007DP pressure sensors as they have a range of +/- 28"wg which is about the range of a professional flow bench.  It should also be noted that the sensor we have chosen will read both positive and negative values. This is important as the bench will change from vacuum to pressure when reversing the air flow to test exhaust port flow. You can still use a regular sensor that only has a vacuum range, however you will need to swap the tubing over when you change bench direction.
 
