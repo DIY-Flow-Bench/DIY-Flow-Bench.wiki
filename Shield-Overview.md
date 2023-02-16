@@ -18,6 +18,41 @@ If you want to use a different microprocessor, you can also build a custom shiel
 
 Shields are currently undergoing beta testing and will be available soon.
 
+Shields will be available fully assembled or in kit form which includes the PCB along with the relevant components.
+
+The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
+
+The following sensors are supported by I2C and are included on the shield:
+
+- BME280 Barometric pressure sensor
+- BME280 Temperature sensor
+- BME280 Relative humidity sensor
+- ADC1115 > MAF Sensor (for both voltage and frequency based sensors)
+- ADC1115 > Reference pressure sensor 
+- ADC1115 > Pitot differential pressure sensor
+- ADC1115 > Orifice differential pressure sensor
+
+In addition to this the following circuits are provided
+
+- PWM output for fan speed reference 
+- PWM output for bleed valve control
+- DRV4988 Stepper motor driver for bleed valve control
+- DRV4988 Stepper motor driver for Auto Valve Adjuster
+- Relay drivers for fan motor control (3 stage)
+- Orifice decoder for pressure drop benches (3 bit / support for 8 orifices)
+
+- SPI Serial programming interface (Serial0)
+- Serial input for API control (Serial0)
+- Serial input for external gauge (Serial1)
+
+It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap some of the existing the GPIO. You may therefore need to forfeit some other functionality to free up pins.
+
+## Pin Mapping
+
+All Sensor configurations are provided for within the standard code and can be configured within a single configuration file.
+
+You can easily create your own custom pin configurations using the included maps as a template.
+
 The following listing shows the pin mapping for the official shield
 
 ```
@@ -85,7 +120,9 @@ The following listing shows the pin mapping for the official shield
     #define WEMOS_SPARE_PIN_1           4                       // NOTE cannot be used for analog                 
 ```
 
-In addition to this the following terminal designations apply to the the Official shield when used with WEMOS D1 R32 board
+## Terminal Schedule
+
+The following terminal designations apply to the the Official shield when used with WEMOS D1 R32 board
 
 
 ```
@@ -127,38 +164,3 @@ X2.16  - VALVE_OPENER_STEP_B2
 ```
 
 ![IMG_20210903_143926](https://user-images.githubusercontent.com/3038710/133922503-b599dd03-3b62-4afd-a93f-ea157dc72cbf.jpg)
-
-Shields will be available fully assembled or in kit form which includes the PCB along with the relevant components.
-
-The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
-
-The following sensors are supported by I2C and are included on the shield:
-
-- BME280 Barometric pressure sensor
-- BME280 Temperature sensor
-- BME280 Relative humidity sensor
-- ADC1115 > MAF Sensor (for both voltage and frequency based sensors)
-- ADC1115 > Reference pressure sensor 
-- ADC1115 > Pitot differential pressure sensor
-- ADC1115 > Orifice differential pressure sensor
-
-In addition to this the following circuits are provided
-
-- PWM output for fan speed reference 
-- PWM output for bleed valve control
-- DRV4988 Stepper motor driver for bleed valve control
-- DRV4988 Stepper motor driver for Auto Valve Adjuster
-- Relay drivers for fan motor control (3 stage)
-- Orifice decoder for pressure drop benches (3 bit / support for 8 orifices)
-
-- SPI Serial programming interface (Serial0)
-- Serial input for API control (Serial0)
-- Serial input for external gauge (Serial1)
-
-It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap some of the existing the GPIO. You may therefore need to forfeit some other functionality to free up pins.
-
-## Pin Mapping
-
-All Sensor configurations are provided for within the standard code and can be configured within a single configuration file.
-
-You can easily create your own custom pin configurations using the included maps as a template.
