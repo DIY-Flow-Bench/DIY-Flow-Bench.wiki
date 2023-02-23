@@ -2,14 +2,19 @@
 
 The DIYFB project is based on an ESP32 microcontroller and a custom interface PCB commonly referred to as a 'shield'. The shield is a PCB that the microcontroller plugs into and includes all of the electronic circuitry that makes the project work.
 
+<img width="2032" alt="Screenshot 2023-02-22 at 1 37 35 pm" src="https://user-images.githubusercontent.com/3038710/220843107-49243e58-2a3c-4537-b797-fc984d2c6159.png">
+
+
 The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocessor and is tailored to its unique pin layout. Whilst other ESP32 based microprocessors may share a similar UNO style footprint, they will most likely not work with the shield as the pin function locations are not common.
 
 
 ## Build your own Shield
 
-It is not too hard to build your own shield. In fact you can purchase a kit that allows you to assemble your own shield based on the official DIYFB shield design. Note that this shield will only work with the Wemos D1 R32.
+The official shield is intended to be a DIY build-it-yourself design. It uses off-the-shelf 'break-out-boards' (BOBs) for most of the sub circuits and discrete components for the rest. The sub boards were chosen as they are easy to source and they make the shield simple to assemble, even for the novice. The remainder of the components are mostly through-hole mount resistors and capacitors.
 
-If you want to use a different microprocessor, you can also build a custom shield. You can use the DIYFB PCB schematics and the pin designations below as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
+Of course, using the same principle of utilising off-the-shelf BOBs, it is also not too hard to build your own shield or even scratch build a breadboard solution. 
+
+You could even use a different ESP32 if you wanted. You can use the DIYFB PCB schematics and the pin designations below as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
 
 
 ## Official DIYFB Shield
