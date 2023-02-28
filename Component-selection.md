@@ -54,6 +54,12 @@ To calculate accurate flow figures the current temperature, humidity and baromet
 
 It is important to note that whilst the BM**P**280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor (NOTE the E not P). Many BM**P** sensors are incorrectly labelled as BM**E** sensors on ebay. 
 
+## Selecting a Swirl Encoder
+
+The Swirl Encoder is a two channel quadrature encoder. Any voltage compatible (3.3v) encoder should be suitable. It should also be possible to use 5v encoders if the signals are level shifted down to 3.3v
+
+NOTE: Swirl is reported as a speed value and will be negative when rotating backwards.
+
 
 ## Web UI
 
