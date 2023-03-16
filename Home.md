@@ -6,7 +6,7 @@ The DIY Flow Bench is a basic system to measure and display volumetric air flow.
 
 ![DIY Flow Bench Web Interface](https://user-images.githubusercontent.com/3038710/126745200-fead302f-e0aa-48b6-8165-f72902b1edac.png)
 
-The project is based around a standard automotive Mass Air Flow sensor and ESP32 programmable processor. Support for orifice and pitot style benches is also planned. Data is displayed via a web browser interface that can be accessed via WiFi using a computer or tablet. Data can also be accessed via third party systems and apps using a serial API.
+The project is based around a standard automotive Mass Air Flow sensor and ESP32 programmable processor. Support for orifice and pitot style benches is also underway. Data is displayed via a web browser interface that can be accessed via WiFi using a computer or tablet. Data can also be accessed via third party systems and apps using a serial API.
 
 The project consists of three distinct parts. The DIYFB firmware, the DIYFB Shield and the Flow bench physical design
 
@@ -14,7 +14,7 @@ The project consists of three distinct parts. The DIYFB firmware, the DIYFB Shie
 
 The firmware runs on an ESP32 processor and runs out of the box with the DIYFB Shield. Initial setup and configuration is carried out using a direct WiFi connection using direct Access Point mode. Configuration is carried out within the web browser. WiFi access details can be set to connect the system to your local WiFi network if desired.
 
-The firmware also includes the capability to record and store flow test data in the local file system on the ESP processor. Files can be managed using the in built file manager which supports download and upload capabilities.
+The firmware also includes the capability to record and store flow test data on an SD card connected to the ESP processor. Files can be managed using the in built file manager which supports download and upload capabilities.
 
 The firmware can also be configured to work with other hardware or DIY Shields by remapping the pins and configuring different input methods within a single configuration file. 
 
@@ -29,10 +29,12 @@ Currently the shield is still in beta with an initial release planned to coincid
 
 The application can also be used with DIY shields or breadboarded solutions by remapping the pins and configuring different input methods.
 
+The shield design is open source and available under the CERN–OHL–W license which allows people to make their own derivative designs provided that attribution is provided and that any derivative design is also made publicly available. PCB schematics and gerbers can be found in the project repository.
+
 
 ### Flow Bench Design
 
-The flow bench design is very much user-oriented. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shopvac as a vac source. In its simplest form this is essentially a length of tube with the MAF sensor mounted in the middle, the vac source at one end and the test object at the other.
+The flow bench design is very much user-oriented and will largely be driven by what you are measuring and how much effort you want to put in. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shop-vac as a vac source. In its simplest form this is essentially a length of tube with the MAF sensor mounted in the middle, the vac source at one end and the test object at the other.
 
 However, if you want something a little better you can easily improve on this design by using a larger or multiple vac sources and more complicated bench design employing plenum chambers and reference orifices. There are many such designs available in printed publications and online. 
 
@@ -46,32 +48,13 @@ The DIYFB project can also easily be retrofitted to existing benches offering ex
 
 
 
-## Current Project Status
+## Project Status
 
-For the current project status please check the discussions section for the most recent Project Update Announcement
+For the current project status please check the project README file on the main page.
 
-- V2 Release Candidate is available for download with feature development frozen for this release
-- Shield manufacture is currently in beta and the final version will be completed for the V2.1 release.
-- More details on each version can be found below
+You can also view the project roadmap in the project tracker:
 
-## Version 2.0
-
-This is the ESP32 port of the original Arduino code. The current release candidate is available for download from the [releases page](https://github.com/DeeEmm/DIY-Flow-Bench/releases)
-
-Key features of this release are
-
-- Operate bench from tablet / computer / phone
-- Port to ESP32 platform
-- Improved calibration functionality
-
-
-## Version 2.1
-
-Work on the V2.1 codebase is in progress. The planned launch date has unfortunately been delayed several times due to Covid and other factors (life). Final development is currently in progress. There will be a further period of review and testing before the official launch of the V2.1 release when the current code is finalised. Most major new features have been pushed back to later releases with the focus now being on getting a stable release finished.
-
-You can view the progress so far in the project tracker:
-
-https://github.com/DeeEmm/DIY-Flow-Bench/projects/3
+https://github.com/DeeEmm/DIY-Flow-Bench/projects
 
 
 ## Previous / Archived Versions
