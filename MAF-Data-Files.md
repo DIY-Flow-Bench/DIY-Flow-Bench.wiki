@@ -34,6 +34,7 @@ Next make sure you set the appropriate values for the following variables
 - mafSensorType - This is used by the status dialog (generally same as the filename)
 - MAFoutputType - **VOLTAGE** or **FREQUENCY** style MAF sensors are supported
 - MAFdataUnit - **KG_H** or **MG_S**
+- mafDiameter - integer value for MAF housing inner diameter in mm
 
 ### Data Scaling
 
@@ -60,3 +61,23 @@ Frequency based sensors are supported and use the same lookup table format.
 When creating a lookup table for a frequency based sensor note that you need to set the **MAFoutputType** variable to `FREQUENCY`. This variable determines how the software processes the raw signal data.
 
 **NOTE:** Frequency based sensors are currently not working in the beta releases but will be fixed for the final release
+
+## MAF Housing Diameter
+
+Slot style MAF sensors can be used in custom diameter housings. This allows the flow capabilities of the sensor to be increased by increasing the housing diameter.
+
+The MAF data files contain the MAF housing inner diameter that the flow data relates to. This is generally the OEM housing size.
+
+On the configuration page in the WebUI there is a MAF Diameter setting. This is the size of the installed housing.
+
+<img width="728" alt="Screenshot 2023-04-04 at 11 54 16 am" src="https://user-images.githubusercontent.com/3038710/229670725-12a58ccd-a0ac-45be-bf00-8ee7a864fa70.png">
+
+The code then automatically scales the flow value based on the difference in housing diameters using these two values
+
+```
+OEM housing area : Installed housing area
+```
+
+This will work for both larger and smaller than original MAF housings
+
+If either value is set to zero or the two values are the same the calculation is not performed and the original MAF flow data is used. This means that the scaling is only applied if the original diameter is listed in the MAF Data file AND a positive non-standard diameter is entered into the GUI. 
