@@ -42,7 +42,7 @@ If you are scaling your output from OEM datasheets you may need to rescale the o
 
 ```millivolts = volts x 1000```
 
-It is important to scale the value to remove any fractional part (0.xx) and return an integer value. You can use any scale factor that you need, but you must endure that the 'mafScaling' value is set so that the MAFData can be converted back into its original value a kg/h or mg/s
+It is important to scale the value to remove any fractional part (0.xx) and return an integer value. You can use any scale factor that you need, but you must endure that the 'mafScaling' value is set so that the MAFData can be converted back into its original kg/h or mg/s value.
 
 Once you have created your data file, all that is left to do is to tell the software to use it. You can do this by adding a file include call, to point at your MAF file. This is done in the configuration.h file. Just search for 'CONFIGURE MAF' to find the relevant section and look for a statement that looks like this...
 
