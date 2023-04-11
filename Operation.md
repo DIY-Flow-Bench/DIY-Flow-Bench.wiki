@@ -16,7 +16,8 @@ The dashboard shows the current sensor value readings
 You can also toggle between the following views by clicking the display tiles
 
 - Flow at actual depression / flow at conversion depression
-- Pitot / Differential Pressure
+- Reference Pressure / Differential Pressure
+- Swirl / Pitot
 
 The dashboard also contains controls to operate the bench
 
@@ -24,6 +25,28 @@ The dashboard also contains controls to operate the bench
 - Off - Vac motor output OFF
 - Clear Alarm - Clears the currently displayed alarm
 
+As well as controls to save and view data.
+
+### Lift data recording
+To record a lift data point, click the 'Save Data' button on the Dashboard to show the lift capture dialog. Select the lift value that you are measuring and then click the 'Capture' button to save the current flow data.
+
+The data is saved to the liftdata.json file in SPIFFS memory and also displayed on the lift graph.
+
+NOTE: Lift point values are determined by the 'Valve Lift Interval' setting on the GUI config tab.
+
+## Lift Graph
+Clicking on the 'Data Tab' displays the Lift Graph. This is a graphical representation of the lift data stored in liftdata.json
+
+Currently this data is very basic, but it gives you an opportunity to visualise the flow characteristics of the object you are measuring.
+
+Currently there is no way to natively export an image of the Lift Graph but you can take screen captures using 'screenshots' or whatever your device or operating system supports to manually compare to other traces.
+
+### Lift Data Export
+To save the Lift Data to your local computer, click the 'Export' button. This will open a save dialog that will allow you to save the liftdata.json file to your local device.
+
+The data is in JSON format which can easily be imported into Excel or other programs
+
+You can also access the liftdata.json file via the 'Configuration > Files' dialog.
 
 ## Configuration
 
