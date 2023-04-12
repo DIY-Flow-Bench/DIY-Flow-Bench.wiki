@@ -9,6 +9,11 @@ Below is a collection of reference material that you may find useful when design
 - http://www.mksautobusiness.fi/data/0280218089.pdf
 - http://www.useasydocs.com/details/maf.htm
 - http://www.efidynotuning.com/maf101.htm
+- https://www.ms4x.net/index.php?title=Aftermarket_Upgrade_Sensor_Data
+- https://www.ls1gto.com/threads/ls2-maf-calibration-spreadsheet.68272/
+- https://www.lingenfelter.com/PDFdownloads/C62005-2006MAF.pdf
+- https://www.ls1howto.com/index.php?article=25
+- http://www.microsquirt.info/mafmap.htm#tuning
 
 ### MAF Lookup Tables
 
