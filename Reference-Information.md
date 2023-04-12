@@ -15,7 +15,6 @@ Below is a collection of reference material that you may find useful when design
 - https://www.lingenfelter.com/PDFdownloads/C62005-2006MAF.pdf
 - https://www.ls1howto.com/index.php?article=25
 - http://www.microsquirt.info/mafmap.htm#tuning
-
 - http://www.efidynotuning.com/injdata.htm
 
 ### MAF Lookup Tables
