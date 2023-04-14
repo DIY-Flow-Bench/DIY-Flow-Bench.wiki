@@ -8,7 +8,7 @@ Once the system is running you can also interrogate the controller by sending ch
 
 ## Serial debug data verbose mode
 
-By default the serial monitor only reports basic data. To enable a more verbose output simply send an exclamation mark using the serial terminal, this will toggle verbose mode and display more information.
+By default the serial monitor only reports basic data. To enable a more verbose output simply send an exclamation mark using the serial terminal, this will toggle verbose (debug) mode and display more information.
 
 ## Large / erroneous numbers displayed
 
@@ -21,6 +21,14 @@ To check what I2C devices are being detected take a look at the serial monitor w
 If the WebUI appears but no data is displayed it is possible that the unit is experiencing a kernel panic. This is most easily viewed in the serial monitor where the device will report the start sequence but then reboot.
 
 The most common cause for this is incorrect configuration settings. Also check that you have the correct I2C devices enabled
+
+## WiFi issues
+
+The Wifi will by default try to connect to the SSID and password stored in the configuration settings. If for some reason this fails, the ESP will then create a WiFi access point for you to connect to it directly. By default the access point SSID is 'DIYFB' and the password is '123456789'. 
+
+If the system repeatedly fails to connect to your WiFi network and your WiFi credentials are good, then it is possible that your router may be preventing the system from connecting. This often arises when updating the firmware. To overcome this it is advised to clear the DNS cache in your router. You will need to check your routers help documentation to find out how to do this but often power cycling the router is all that is required.
+
+If your router detects the system as a spoof attack it may blacklist its MAC address. You can either clear this in the routers settings, or alternately you can assign a new MAC Address to the system. The settings for this can be found in configuration.h
 
 ## Support
 
