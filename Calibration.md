@@ -2,11 +2,20 @@
 
 Once your bench is up and running you will need to calibrate it. Calibration is the process by which the software can determine whether the results measured by the MAF are accurate. 
 
-There are two calibration tests that need to be undertaken.
+There are three calibration processes that need to be undertaken.
 
-1. Leak test calibration
-2. Flow offset calibration
+1. Sensor Calibration
+2. Leak test calibration
+3. Flow offset calibration
 
+
+## Sensor Calibration
+
+The sensor calibration is the initial setup that needs to be undertaken that ensure that all of your sensors are zeroed out correctly. The reason for doing this is that differences in manufacturing tolerances mean that not all components are made exactly the same and so there will be small differences between components that result in slightly different characteristics. When all put together, these differences in characteristics affect the measured values and so it is important to take the differences into account and adjust the system so that each sensor circuit reads zero when at rest.
+
+The method for doing this is fairly simple. Within configuration.h you will note that there are 'TRIM_POT' values for each of the sensors. These trim pots are just like physical trim potentiometers that allow you to trim the value of the sensor channel, except you trim these with your keyboard and not a screwdriver.
+
+Simply adjust the values of the relevant TRIM_POT until the value you see displayed in the API or on the GUI is zero.
 
 ## Leak test calibration
 
