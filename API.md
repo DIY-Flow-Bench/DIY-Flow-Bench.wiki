@@ -21,7 +21,7 @@ API functions are accessed using the following commands. NOTE: API commends are 
 
 
 ```
- DIYFB API Commands
+DIYFB API Commands
   ==============================
   API Response Format
   Command : Value : Checksum
@@ -39,19 +39,23 @@ API functions are accessed using the following commands. NOTE: API commends are 
   H : Humidity Value
   I : IP Address
   J : JSON Status Data
+  K : MAF Data Key Value
+  k : MAF Data Lookup Value
   L : Leak Test Calibration
   l : Leak Test
-  M : MAF RAW Value
+  M : MAF RAW ADC Value
   m : MAF Voltage
   N : Hostname
   O : Flow Offset Calibration
   R : Reference Pressure Value
   r : Reference Pressure Voltage
   S : WiFi SSID
+  s : SPIFFS File List
   T : Temperature in Celcius
   t : Temperature in Fahrenheit
   U : Uptime in hhhh.mm
   V : Version
+  v : Valve lift data in JSON format
   X : xTask memory usage   
   ? : Help
   ~ : Restart ESP
