@@ -10,8 +10,6 @@ Using the serial monitor when initially putting your project together makes proj
 
 The API can easily be interrogated by third party applications. 
 
-From V1 Beta Release #16 CRC checksum data is appended to the end of the API response to allow for data validation. 
-
 NOTE: CRC is disabled by default but can be enabled in the configuration file
 
 
