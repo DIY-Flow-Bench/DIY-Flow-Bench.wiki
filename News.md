@@ -1,3 +1,5 @@
+- 13/04/23 UPDATE!! Release Candidate #6 now released. Demo updated to Latest version. V2 Shield testing underway.
+
 - 11/04/23 UPDATE!! WIP Demo Published to main website
 
 - 16/02/23 UPDATE!! Release Candidate #5 now released
