@@ -12,13 +12,15 @@ The lookup tables are in the format
 
 This data is stored as an array in a mafData file within the mafData folder.
 
-You may note when looking at the mafData files that floating point values are not used, eg **{1.25v, 2.45cfm}**, this helps reduce memory usage and also simplifies data handling. Other points to note are...
+You may note when looking at the mafData files that floating point values are not used, eg **{1.25v, 2.45cfm}**, this helps reduce memory usage and also simplifies data handling. The values are scaled to remove the fractional part and the scale factor used is recorded in the MAF Data file.
+
+Other points to note are...
 
 - Keys represent millivolts or hertz.
 - Data table length is not fixed 
 - Keys do not need to be contiguous nor linear
 - Keys do not need to finish at a specific value
-- Keys do however need to start at zero and span the entire range
+- Keys do however need to start at zero and span the entire range (0-5v)
 
 The mafData tables are interrogated by software using the measured sensor value. This value may be voltage or frequency. Essentially whatever value is inputted into the software, will result in the relevant lookup table value being returned from the table. If an exact match is not found, the output value is interpolated from adjacent results.
 
@@ -39,11 +41,19 @@ Next make sure you set the appropriate values for the following variables
 
 ### Data Scaling
 
-If you are scaling your output from OEM datasheets you may need to rescale the output from volts to millivolts e.g.:
+If you are scaling your output from OEM datasheets you may need to translate the output from lbs/hr into kg/hr. To convert from lbs/h to kg/h you can use the following formula:
 
-```millivolts = volts x 1000```
+`1 kg/h = 2.20462 lb/h`
 
-It is important to scale the value to remove any fractional part (0.xx) and return an integer value. You can use any scale factor that you need, but you must ensure that the 'mafScaling' value is correct so that the MAFData can be converted back into its original kg/h or mg/s value.
+Other conversions that you may need to undertake are
+
+`1 mg/s = 0.0036 kg/h`
+
+You may also need to convert from volts to millivolts:
+
+`millivolts = volts x 1000 `
+
+It is important to scale the value to remove any fractional part (0.xx) and return an integer value. You can use any scale factor that you need, but you must ensure that the 'mafScaling' value is set correctly so that the MAFData can be converted back into its original kg/h or mg/s value.
 
 Once you have created your data file, all that is left to do is to tell the software to use it. You can do this by adding a file include call, to point at your MAF file. This is done in the configuration.h file. Just search for 'CONFIGURE MAF' to find the relevant section and look for a statement that looks like this...
 
