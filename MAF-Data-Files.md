@@ -17,12 +17,15 @@ You may note when looking at the mafData files that floating point values are no
 Other points to note are...
 
 - Keys represent millivolts or hertz.
+- For voltage based sensors the firmware will scale the key range to match 0-5v 
+- For frequency based sensors the firmware will scale the key range to match 0-12kHz
 - Data table length is not fixed 
 - Keys do not need to be contiguous nor linear
 - Keys do not need to finish at a specific value
-- Keys do however need to start at zero and span the entire range (0-5v)
+- Keys do however need to start at zero and span the entire sensor range (0-5v / 0-12kHz)
 
-The mafData tables are interrogated by software using the measured sensor value. This value may be voltage or frequency. Essentially whatever value is inputted into the software, will result in the relevant lookup table value being returned from the table. If an exact match is not found, the output value is interpolated from adjacent results.
+The mafData tables are interrogated by software using the measured sensor value. Essentially whatever value is inputted into the software will result in the relevant lookup table value being returned from the table. If an exact match is not found, the output value is interpolated from adjacent results.
+
 
 ### Adding a MAF sensor
 
