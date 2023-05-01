@@ -55,3 +55,7 @@ Below is a collection of reference material that you may find useful when design
 
 - https://blogs.brown.edu/engn1860rd/constructing-and-testing-a-low-cost-flow-bench-final/
 - http://dabblingjoe.blogspot.com/2018/08/arduino-flow-bench-2.html
+
+## Flow reference data
+
+- http://users.erols.com/srweiss/tablehdc.htm
