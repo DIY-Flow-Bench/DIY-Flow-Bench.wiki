@@ -15,7 +15,6 @@ Below is a collection of reference material that you may find useful when design
 - https://www.lingenfelter.com/PDFdownloads/C62005-2006MAF.pdf
 - https://www.ls1howto.com/index.php?article=25
 - http://www.microsquirt.info/mafmap.htm#tuning
-- http://www.efidynotuning.com/injdata.htm
 
 ### MAF Lookup Tables
 
@@ -56,6 +55,12 @@ Below is a collection of reference material that you may find useful when design
 - https://blogs.brown.edu/engn1860rd/constructing-and-testing-a-low-cost-flow-bench-final/
 - http://dabblingjoe.blogspot.com/2018/08/arduino-flow-bench-2.html
 
-## Flow reference data
+
+## Cylinder head flow reference data
 
 - http://users.erols.com/srweiss/tablehdc.htm
+
+
+## Injector flow data
+
+- http://www.efidynotuning.com/injdata.htm
