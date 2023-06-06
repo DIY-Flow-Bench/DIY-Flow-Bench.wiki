@@ -48,6 +48,7 @@ Below is a collection of reference material that you may find useful when design
 - [http://instructables.com/id/Building-a-Flow-Bench/](http://instructables.com/id/Building-a-Flow-Bench/)
 - [https://blogs.brown.edu/engn1860rd/spring-2019-projects/group-1/group-1-constructing-and-testing-a-low-cost-flow-bench/](https://blogs.brown.edu/engn1860rd/spring-2019-projects/group-1/group-1-constructing-and-testing-a-low-cost-flow-bench/)
 - [https://youtu.be/cg77Uz31EX8](https://youtu.be/cg77Uz31EX8)
+- [https://swarfman64.blogspot.com/2023/03/diy-flow-bench.html](https://swarfman64.blogspot.com/2023/03/diy-flow-bench.html)
 
 
 ## Other flow bench projects
