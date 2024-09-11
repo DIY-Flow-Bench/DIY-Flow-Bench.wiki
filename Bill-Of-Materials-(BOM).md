@@ -1,12 +1,17 @@
-**NOTE: THIS BOM REQUIRES UPDATING !!**
+Below is the bill of materials for the basic flow bench shield. These are the parts that you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
 
-Below is the bill of materials for the basic Version 1 flow bench shield. These are the parts that you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
+You can view the BOM by visiting the following link
+
+https://htmlpreview.github.io/?https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/docs/iBom-DIY-FLOW-BENCH-V2-3.html
+
+This will open up an interactive BOM and schematic layout which allows you to view component locations on the PCB
+
 
 ## MAF Sensor
 
-A note on MAF sensors. You will need a datasheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish datasheets for its sensors online, so they are a good choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. We do add sensor data from time-to-time as we come across it.
+A note on MAF sensors. You will need a data-sheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish data-sheets for its sensors online, so they are a good choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. We do add sensor data from time-to-time as we come across it.
 
-MAFs sensors are integrated into the code using lookup tables. Each sensor has its own unique data file which can be found in the /mafData/ folder of the distribution. You will find an example file there that you can use to create your own from as well as a few sensors that we have either found data for or have mapped ourselves. Check the comments at the top of the data file to see whether the data has been validated.
+MAFs sensors are integrated into the code using lookup tables. Each sensor has its own unique data file which can be found in the /mafData/ folder of the distribution. You will find an example file there that you can use to create your own from as well as a few sensors that we have either found data for or have mapped ourselves. This is the data you will need to populate from the sensors data sheet. Check the comments at the top of the data file to see whether the data has been validated.
 
 There's a number of online resources that list MAF sensor characteristics, some of these are listed in the reference information section.
 
@@ -15,17 +20,13 @@ A good choice of sensor based on maximum flow is the sensor used with LS2 engine
 
 ## ESP32
 
-The processor type has been upgraded to use the ESP32.
+The project uses the ESP32 processor.
 
-The officially recommended board is the Wemos D1 R32
+The officially recommended board is the Wemos D1 R32 as their shield is designed to take advantage of the additional I/O that it provides.
 
 You can easily port the code to work on other ESP32 boards by creating a pin-out map in the boards.h file. 
 
-~~NOTE: shield design has been pushed out until the V2.1 release.~~
-
-This V1 Shield design is now available to download from the [PCB folder](https://github.com/DeeEmm/DIY-Flow-Bench/tree/master/PCB). ~~At the time of this update it is untested.~~ The shield does have a few minor issues with missing nets, the shield design is under review and currently issues will be fixed in the next release.
-
-Once the shield design has been tested they will be available to purchase from the website.
+PCB Shields are available to purchase, or you can design your own using the schematics provided in the PCB folder
 
 
 ## Pressure sensors
@@ -38,9 +39,10 @@ https://www.nxp.com/docs/en/data-sheet/MPXV7007.pdf
 
 You can use other sensors but need to consider that using a sensor with a much larger range will reduce the resolution over the typical range you will use. You will also need to use a sensor that has a +/- range as the bench will change from vacuum to pressure when reversing direction for exhaust port testing or for use with a Pitot tube
 
-~~Unfortunately the 7007DP has increased in cost since the Covid outbreak began. This is because this particular type of sensor is widely used in respirators.~~ 7007DP costs have started to come down again with over manufacture contributing.
+The XGZP6899A007KPDPN is A cheaper alternative made by CF sensor. This also has the same range as the PXV7007.
 
-Please also see note below BOM
+https://cfsensor.com/wp-content/uploads/2022/11/XGZP6899A-Pressure-Sensor-V2.6.pdf
+
 
 ## Temperature / Humidity / Baro
 
@@ -52,47 +54,25 @@ It communicates via I2C and so does not use any GPIO pins.
 
 NOTE: The more readily available BM**P**280 does not measure humidity
 
-## Official DIYFB V1.0 Shield BOM
-
-The table below shows the components required to build the Official DIYFB V1 shield. You can download Gerber files from the [PCB Folder](https://github.com/DeeEmm/DIY-Flow-Bench/tree/master/PCB) of the Repository.
 
 __Notes:__
-- The BOM below was automatically generated by EasyEDA and has not been validated (yet). 
+
 - Only one type of pressure sensor is required for each channel - two types are listed (items 3 & 11) (MPXV7007DP is recommended)
 - Mini blade fuse holder is for standard automotive blade fuses
 - Wires can be soldered direct to board instead of using molex headers
 - Parts are readily available and should be able to be substituted with generic parts
 
-|	ID	|	Name	|	Designator	|	Manufacturers Part #	|	QTY	|
-|	---	|	---	|	---	|	---	|	---	|
-|	1	|	2x16 Pin Molex Header	|	CN1,CN2	| 39-30-0160	|	2	|
-|	2	|	330nF	|	C4,C1,C18	|	CT4-0805Y334M500	|	3	|
-|	3	|	MPX4250AP **(See note: 1)**	|	U5,U4,U3	|	MPX4250AP	|	3	|
-|	4	|	10nF	|	C5,C2,C19	|	CT4-0805B103K500F3	|	3	|
-|	5	|	1uF	|	C6,C3,C20	|	CT4-0805B105K500F3	|	3	|
-|	6	|	10KΩ(1002)	|	R4,R3,R1,R2,R8,R7,R6,R5	|	MF1/4W-10KΩ±1% T52	|	8	|
-|	7	|	DRV8825 Stepper Motor Driver Module	|	U99	|	DRV8825 Stepper Motor Driver Module	|	1	|
-|	8	|	ADS1015-ADAFRUIT	|	U7	|	ADS1015_12Bit	|	1	|
-|	9	|	ULN2003A-DIP16	|	Q14	|	ULN2003A-DIP16	|	1	|
-|	10	|	WEMOS D1 R32	|	U21	|	 WEMOS D1 R32	|	1	|
-|	11	|	MPXV7007DP **(See note: 1)**	|	U15,U14,U12	|	MPXV7007DP	|	3	|
-|	12	|	mini blade fuse holder	|	F2	|	?	|	1	|
-|	13	|	DC005-2.1MM Socket	|	P1	|	RS PRO Through Hole DC Power Socket 2.1mm Right Angle 2A	|	1	|
-|	14	|	LM2596S DC-DC	|	U8,U9	|	OZ0055	|	2	|
-|	15	|	BME280	|	U1	|	BME280	|	1	|
+**(Note: 1)** You only need to use one sensor type. The three different types listed in the BOM simply to allow three different footprints to be used. This allows the end user to select which type of sensor they want to use. 
 
-
-**(Note: 1)** You only need to use one sensor type. The two different types listed in the BOM simply to allow two different footprints to be added to the PCB design. This allows the end user to select which type of sensor they want to use. 
-
-You can choose either, but I recommend the MPX7007DP as it has the correct range (+/- 28"/aq) and will measure both vacuum and pressure - which means that you do not need to change the pipework when you swap the bench from measuring inlet, to exhaust.
+You can choose any sensor, but I recommend the MPX7007DP or the XGZP6899A007KPDPN as they both have the correct range (+/- 28"/aq) and will measure both vacuum and pressure - which means that you do not need to change the pipework when you swap the bench from measuring inlet, to exhaust.
 
 There are basically three different sensors on the board. They are as follows:
 
-- U3 / U12 : Reference pressure
+- U100 / U101 / U102 : Reference pressure sensor
 
-- U5 / U14 : Differential Pressure
+- U110 / U111 / U112 : Differential Pressure sensor
 
-- U4 / U15 : Pitot Probe
+- U120 / U121 / U122 : Pitot Probe sensor
 
 The reference pressure sensor (along with the baro pressure) is needed to be able to convert mass flow to volumetric flow - The MAF sensor measures in kg/h. So if you want to be able to display the flow in cfm then you will need the reference pressure sensor.
 
@@ -106,6 +86,7 @@ So if you plan to use a MAF and want to view the results in cfm, then you only n
 
 ## Changelog
 
-- 26/08.21 - Current PCB design is untested, prototype boards have been ordered. Will update once prototype has been reviewed
-- 19/09.21 - Prototype board currently undergoing unit testing. 
-- 23/09.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
+- 11.09.24 - New V2.3 PCB design and BOM finalised. PCBs ordered.
+- 26.08.21 - Current PCB design is untested, prototype boards have been ordered. Will update once prototype has been reviewed
+- 19.09.21 - Prototype board currently undergoing unit testing. 
+- 23.09.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
