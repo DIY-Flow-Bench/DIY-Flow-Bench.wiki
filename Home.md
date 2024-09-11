@@ -4,11 +4,13 @@
 
 The DIY Flow Bench is a basic system to measure and display volumetric air flow. The aim of the project is to provide an affordable and easy to build flow bench from readily available components that generates results comparable with a commercial unit. We also have some features planned that exceed the capabilities of current commercial benches.
 
-![DIY Flow Bench Web Interface](https://user-images.githubusercontent.com/3038710/126745200-fead302f-e0aa-48b6-8165-f72902b1edac.png)
+<img width="2305" alt="DIY Flow Bench GUI" src="https://github.com/user-attachments/assets/58044a51-a799-41ac-97a0-578bb775d9a5">
+
 
 The project is based around a standard automotive Mass Air Flow sensor and ESP32 programmable processor. Support for orifice and pitot style benches is also underway. Data is displayed via a web browser interface that can be accessed via WiFi using a computer or tablet. Data can also be accessed via third party systems and apps using a serial API.
 
 The project consists of three distinct parts. The DIYFB firmware, the DIYFB Shield and the Flow bench physical design
+
 
 ### DIYFB Firmware
 
@@ -25,7 +27,7 @@ The DIYFB Shield is a custom shield specifically designed for the DIYFB applicat
 
 Supplied either fully assembled or as a DIY kit, it can also provide a cheap and easy way for those more tech savvy users to build their own controller with PCB design files and BOMs made available for those who like to build things at a component level. 
 
-Currently the shield is still in beta with an initial release planned to coincide with the code launch.
+Currently the shield is still in beta with an final release planned to coincide with the code launch.
 
 The application can also be used with DIY shields or breadboarded solutions by remapping the pins and configuring different input methods.
 
