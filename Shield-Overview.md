@@ -2,7 +2,7 @@
 
 The DIYFB project is based on an ESP32 microcontroller and a custom interface PCB commonly referred to as a 'shield'. The shield is a PCB that the microcontroller plugs into and includes all of the electronic circuitry that makes the project work.
 
-<img width="2032" alt="Screenshot 2023-02-22 at 1 37 35 pm" src="https://user-images.githubusercontent.com/3038710/220843107-49243e58-2a3c-4537-b797-fc984d2c6159.png">
+<img width="2032" alt="PCB 3D view" src="https://github.com/DeeEmm/DIY-Flow-Bench/raw/master/PCB/PCB%203D.png?raw=true">
 
 
 The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocessor and is tailored to its unique pin layout. Whilst other ESP32 based microprocessors may share a similar UNO style footprint, they will most likely not work with the shield as the pin function locations are not common.
@@ -60,6 +60,7 @@ You can easily create your own custom pin configurations using the included maps
 
 The following listing shows the pin mapping for the official shield
 
+
 ```
 /***********************************************************
  * OFFICIAL DIYFB Shield With Wemos D1 R32
@@ -92,6 +93,10 @@ The following listing shows the pin mapping for the official shield
     // SENSORS
     #define SPEED_SENSOR_PIN            2                       // turbine / rotor speed for turbo / blower flow bench 
 
+    // SWIRL ENCODER
+    #define SWIRL_ENCODER_PIN_A         2
+    #define SWIRL_ENCODER_PIN_B         4
+
     // ORIFICE DETECTION                                                                                    
     #define ORIFICE_BCD_BIT1_PIN        34                                       
     #define ORIFICE_BCD_BIT2_PIN        36                                           
@@ -111,18 +116,21 @@ The following listing shows the pin mapping for the official shield
     // COMMS    
     #define SERIAL0_TX_PIN              1                       // API
     #define SERIAL0_RX_PIN              3                       // API
-    #define SERIAL2_TX_PIN              16                      // GAUGE PROTOCOL
-    #define SERIAL2_RX_PIN              17                      // GAUGE PROTOCOL
+    #define SERIAL2_TX_PIN              16                      // GAUGE PROTOCOL CLOCK
+    #define SERIAL2_RX_PIN              17                      // GAUGE PROTOCOL DATA
     #define SDA_PIN                     21                      // BME280 etc
     #define SCL_PIN                     22                      // BME280 etc
 
-    #define SD_CS                       5
-    #define SD_MOSI                     23                 
-    #define SD_MISO                     19             
-    #define SD_SCK                      18                   
+    #define SD_CS_PIN                   5
+    #define SD_MOSI_PIN                 23                 
+    #define SD_MISO_PIN                 19             
+    #define SD_SCK_PIN                  18                   
 
 
     #define WEMOS_SPARE_PIN_1           4                       // NOTE cannot be used for analog                 
+
+
+#endif              
 ```
 
 ## Terminal Schedule
