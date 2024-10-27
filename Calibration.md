@@ -21,7 +21,7 @@ Simply adjust the values of the relevant TRIM_POT until the value you see displa
 
 The leak test calibration is required so that you can undertake a leak test. Leaks tests are very important and help you to ensure that your bench accuracy is maintained.
 
-The leak test calibration records the vacuum value with the bench inlet completely sealed off. By recording this value, tests can then be conducted later to check if there are any leaks in the bench.
+The leak test calibration records the vacuum value with the bench inlet completely sealed off or by using a calibrated orifice. By recording this value, tests can then be conducted later and values compared to determine if there are any leaks in the bench.
 
 ### Set leak test value
 
@@ -30,8 +30,10 @@ To undertake a leak test calibration you will need to do the following
 
 - Seal off the end of the test well so that it is air-tight
 - Start the bench
-- Hit the 'Set Leak Test' button on the configuration page
-- The current vacuum value will be stored in memory and also displayed on the screen
+- Set depression value
+- Double click the status message to display the calibration dialog.
+- Hit the 'Leak Test Calibration' button on the calibration dialog
+- The current vacuum value will be stored in memory and also displayed on the configuration screen
 
 ### Check leak test value
 
@@ -39,6 +41,7 @@ To test the bench for leak test simply do the following
 
 - Seal off the end of the test well so that it is air-tight
 - Start the bench
+- Set depression value to the same value you originally leak tested at
 - The system will automatically detect that you are undertaking a leak test.
 - The Reference Pressure display will turn green if the test is within limits or red if a leak is detected.
 - The system compares the current Reference Pressure against the stored value using the _Leak Test Tolerance_ set in the configuration settings
@@ -51,7 +54,7 @@ _TIP: This test will also work with test piece on and the valve closed. So at st
 
 The Flow offset calibration records the difference between what your MAF thinks it is flowing, and what the bench is actually flowing
 
-Calibration involves using an orifice with a known flow rate and then comparing this to the measured value. If there is difference, the system will record an offset that is then used to adjust all future measured values.
+Calibration involves using an orifice with a known flow rate and then comparing this to the measured value. If there is a difference, the system will record an offset that is then used to adjust all future measured values.
 
 The calibration orifice needs to be very accurate and produce a known flow value. Whilst calibrated orifice plates are the most accurate way to do this and are certainly the best way to calibrate a bench with a high reference pressure, for the basic shop vac style bench we suggest the use of a regular compact disc as this has a standardised holes size and is readily available worldwide. Using a CD negates the need for either buying a calibration orifice plate or accurately making one.
 
@@ -61,7 +64,8 @@ To calibrate the bench use the following procedure
 
 - Turn on bench and perform leak-down test to make sure that there are no leaks
 - Place CD over bench inlet, making sure that there is an airtight seal between the CD and the bench
-- Turn on the vacuum source and once the bench has stabilised hit the Calibrate button on the config screen to record the results.
+- Turn on the vacuum source and once the bench has stabilised double click the status message to display the calibration dialog.
+- Hit the Calibrate Flow button to record the results.
 - The calibration offset will be displayed on the screen.
 
 You can change the orifice reference values on the configurations screen. Simply enter and save the values that are appropriate for your calibration orifice.
