@@ -10,6 +10,8 @@ You will need to change the sensor settings to suit the hardware setup that you 
 
 The remaining settings are set via the web user interface.
 
+NOTE: Not all features listed in the configuration file are implemented at this stage. For an accurate breakdown please check the roadmap
+
 ***
 
 
