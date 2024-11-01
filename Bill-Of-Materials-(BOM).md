@@ -1,10 +1,16 @@
+![PXL_20241030_101914380](https://github.com/user-attachments/assets/68f174f4-2a2b-4161-8024-b91d5f5d3d31)
+
 Below is the bill of materials for the basic flow bench shield. These are the parts that you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
 
-You can view the BOM by visiting the following link
+You can view an interactive BOM by visiting the following link
 
 https://htmlpreview.github.io/?https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/docs/iBom-DIY-FLOW-BENCH-V2-3.html
 
-This will open up an interactive BOM and schematic layout which allows you to view component locations on the PCB
+This will open up a BOM and schematic layout which allows you to view component locations on the PCB.
+
+Wherever possible components are chosen to be generic and easily sourced. Most components are breakout board mounted and so are easy to install. We recommend using pins and sockets for the BOB components so that they can simply be plugged into the shield. It also makes the PCB more serviceable should there be reason to replace the BOBs due to an issue.
+
+We've broken down the major items below with some notes on component selection
 
 
 ## MAF Sensor
@@ -54,6 +60,25 @@ It communicates via I2C and so does not use any GPIO pins.
 
 NOTE: The more readily available BM**P**280 does not measure humidity
 
+There are two common pin layouts for BME style BOBs (including BME680s), we have included both. But it is worth double checking the PCB layout to confirm that your BME is compatible. You can view the board [HERE](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/PCB/PCB%20Top.png)
+
+
+## ADS1115 Analog to digital converter. 
+
+Any generic style of ADS1115 should work, but it pays to check the pin configuration matches that on the PCB, otherwise you will need to connect it using jumper wires. 
+
+
+## PCA 9306 Logic Level Converter
+
+Again, as per the ADS and BME, any generic break out board based PCA 9306 should work provided that the pin out matches. The specific BOB used for the design was the Sparkfun version
+
+
+## SD Card
+
+A 3.3v style SD card BOB will be needed as the SSD VCC lines are 3.3v. 
+
+## Buck style PSUs
+We recommend using two adjustable Buck style PSUs so that you can dial in the voltage to suit. There are many generic PSUs available. Check the image at the top of the page to compare
 
 __Notes:__
 
@@ -86,7 +111,9 @@ So if you plan to use a MAF and want to view the results in cfm, then you only n
 
 ## Changelog
 
+- 01.11.24 - Added BOB component descriptions
 - 11.09.24 - New V2.3 PCB design and BOM finalised. PCBs ordered.
+- 23.09.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
 - 26.08.21 - Current PCB design is untested, prototype boards have been ordered. Will update once prototype has been reviewed
 - 19.09.21 - Prototype board currently undergoing unit testing. 
-- 23.09.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
+
