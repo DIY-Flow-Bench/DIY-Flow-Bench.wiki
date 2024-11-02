@@ -54,7 +54,7 @@ You can think of the baseline test as testing everything inside the bench up to 
 
 The second type of leak test is the calibration process you carry out each time you mount a job. The 'Leak Test Offset' relates to the test object itself. For example leaks relating to the spark plugs, valves, head seating surface etc, or maybe just by design. Whatever the reason, If you have a test object that has a small leak, but still want to go ahead with flow testing, you can store the leakage value. It will then be subtracted from all other flow tests carried out on the test object. Then when the job is finished, you can zero down the offset ready for the next job.
 
-It helps to think of the Offset test as testing everything outside of the bench up to the test surface.
+You can think of the Offset test as testing everything outside of the bench up to the test surface.
 
 
 ## Conducting the Leak Test Offset calibration
