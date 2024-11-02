@@ -18,6 +18,8 @@ To set the voltages you will need a suitable multimeter to measure the voltages 
 
 The DIYFB shield requires a 12v DC supply and can also be run from a car battery. Once plugged in  you can set the PSU voltages as follows
 
+- Unplug the ESP from the shield
+- Plug in and switch on a 12v dc supply to your shield
 - Measuring between the +out and -out terminals of U8 (bottom PSU)
 - Adjust the output by turning the screw on top of the 'trim-pot' until the multimeter reads 3.3v
 - (The 'trim-pot is the multi-turn potentiometer on the PSU Buck) 
