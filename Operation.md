@@ -18,6 +18,7 @@ You can also toggle between the following views by clicking the display tiles
 - Flow at actual depression / flow at conversion depression
 - Reference Pressure / Differential Pressure
 - Swirl / Pitot
+- Flow Differential
 
 The dashboard also contains controls to operate the bench
 
