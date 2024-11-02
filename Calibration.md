@@ -12,7 +12,7 @@ There are four calibration processes that need to be undertaken, in order, befor
 
 ## Voltage Calibration
 
-Before plugging in your ESP32, you need to set the voltage of the buck PSU's on the shield. You need to do this **BEFORE** you plug in your ESP, as the ESP is a 3.3v device, and if your PSU's were shipped set to a higher voltage, then you could fry your ESP before you have even had a chance to use your flow bench.
+__Before plugging in your ESP32__, you need to set the voltage of the buck PSU's on the shield. The reason you need to do this **BEFORE** you plug in your ESP, is that the ESP is a 3.3v device, and if your PSU's were shipped set to a higher voltage, then you could fry your ESP before you have even had a chance to use your flow bench.
 
 To set the voltages you will need a suitable multimeter to measure the voltages with.
 
