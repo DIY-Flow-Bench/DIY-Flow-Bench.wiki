@@ -35,7 +35,7 @@ The method for doing this is fairly simple. Within configuration.h you will note
 
 Simply adjust the values of the relevant TRIM_POT until the value you see displayed in the API or on the GUI is zero or matches the value of a calibrated test device. For example, if you are setting the value of a temperature sensor, adjust the TRIM_POT value until it matches a hand held temperature sensor. This should ideally be a calibrated device so that you know that the reading is accurate.
 
-There are trim pot settings for discrete physical sensors such as the pressure sensors, MAF sensor and if used temp, Baro and RH sensors. For sensors that do not use discrete components, such as the BME, you will find that you can adjust the final value with an offset if required.
+There are trim pot settings for discrete physical sensors such as the pressure sensors, MAF sensor and if used temp, Baro and RH sensors. For sensors that do not use discrete components, such as the BME, you will find that you can adjust the final value by modifying the 'FINE_ADJUST' offset if required.
 
 
 # Leak test calibration
