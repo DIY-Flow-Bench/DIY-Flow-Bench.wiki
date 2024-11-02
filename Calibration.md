@@ -114,20 +114,30 @@ Calibration involves using an orifice with a known flow rate and then comparing 
 
 The calibration orifice needs to be very accurate and produce a known flow value at a known reference depression. Whilst calibrated orifice plates are the most accurate way to do this and are certainly the best way to calibrate a bench with a high reference pressure, for the basic shop vac style bench we suggest the use of a regular compact disc as this has a standardised holes size and is readily available worldwide. Using a CD negates the need for either buying a calibration orifice plate or accurately making one. For more powerful benches that are capable of pulling much higher vacuum, we recommend using a circular saw blade. Just like the CD, these are also available globally and follow standardised sizes. The saw blade will not deform like the CD at higher depression values.
 
-The flow rate for a standard CD is: 14.4cfm @ 10"/wg
+The flow rate for a standard Compact Disc is: 14.4cfm @ 10"/wg
 The flow rate for a saw blade with 10mm bore is: 
 The flow rate for a saw blade with 20mm bore is: 
+The flow rate for a saw blade with 30mm bore is: 
+The flow rate for a saw blade with 1/4" bore is: 
+The flow rate for a saw blade with 1/2" bore is: 
+The flow rate for a saw blade with 5/8" bore is: 
+
  
 
 To calibrate the bench use the following procedure
 
-- Turn on bench and perform leak-down test to make sure that there are no leaks
-- Place CD over bench inlet, making sure that there is an airtight seal between the CD and the bench
-- Turn on the vacuum source and once the bench has stabilised set the reference depression to 10"/wg 
-- ~double click the status message to display the calibration dialog.~
-- Hit the Calibrate Flow button to record the results.
-- The calibration offset will be displayed on the screen.
+- Before calibrating you will need to save the 'Calibration Orifice Settings' into the configuration settings
+- Turn on bench and perform a leak-test to make sure that there are no leaks
+- Center the orifice on test surface, making sure that there is an airtight seal between the orifice and the bench
+- Turn on the vacuum source and allow the bench to stabilise 
+- Set the reference depression to the same used to measure the calibration orifice
+- Double click the status message to display the calibration dialog.
+- Hit the 'Calibrate Flow' button to record the results.
+- The calibration offset will be saved to the 'Calibration Offset' field.
 
-You can change the orifice reference values on the configurations screen. Simply enter and save the values that are appropriate for your calibration orifice.
 
-NOTE if you intend to operate your bench at higher test depressions then we recommend that you obtain an orifice that has been calibrated at the reference depression you most commonly use
+## A note on Calibration orifices
+
+If you intend to operate your bench at higher test depressions, then we recommend that you obtain an orifice that has been calibrated at the reference depression you most commonly use.
+
+If you find that when undertaking a leak test, your bench seems to pulse of fluctuate, especially if testing at higher depressions. You may find it useful to do the leak test using a small orifice instead. You can then manually subtract the orifice flow value from the resultant leak test.
