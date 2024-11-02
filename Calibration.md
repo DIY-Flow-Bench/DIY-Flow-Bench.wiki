@@ -75,7 +75,7 @@ You can think of the Offset test as testing everything outside of the bench up t
 
 The method used to conduct the baseline reference calibration is **exactly** the same as the leak test offset calibration with one caveat. You need to manually copy the value from the 'Leak Test Offset' Field, to the 'Leak Test Baseline' Field and hit the 'Update' button.
 
-The reason for adding this manual step in the process rather than using a button, is that a button is very easy to accidentally press. By making the initial calibration a manual process, it helps to prevent the Baseline Reference Calibration value from being accidentally or inadvertently overwritten.
+The reason for adding this manual step in the process rather than using a dedicated button is intentional. A button is very easy to accidentally press. By making the initial Baseline calibration a manual process, it helps to prevent the Baseline Reference Calibration value from being accidentally or inadvertently overwritten.
 
 To carry out the Baseline Reference Calibration, do the following
 
@@ -143,3 +143,7 @@ To calibrate the bench use the following procedure
 If you intend to operate your bench at higher test depressions, then we recommend that you obtain an orifice that has been calibrated at the reference depression you most commonly use.
 
 If you find that when undertaking a leak test, your bench seems to pulse of fluctuate, especially if testing at higher depressions. You may find it useful to do the leak test using a small orifice instead. You can then manually subtract the orifice flow value from the resultant leak test.
+
+# Exporting Calibration Data.
+
+The calibration data is stored in a file called 'cal.json'. You can download this file from the file management dialog by clicking on the title. We recommend that after you have undertaken the initial baseline and flow calibration, you save a copy of 'cal.json' to your local computer for safe keeping. This way should anything happen you will always have backup of the baseline calibration data. You can also write the baseline offset on the bench itself or in a log book or documentation that you keep with the bench.
