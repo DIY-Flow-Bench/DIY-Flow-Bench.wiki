@@ -1,6 +1,6 @@
 Operation of the bench is relatively simple. 
 
-The WebUi shows the current status of the flow bench and provides the interface to control its operation. The webUI is split up into two main sections, the Dashboard and the Configuration page.
+The WebUi shows the current status of the flow bench and provides the interface to control its operation. The webUI is split up into three main sections, the Dashboard, flow graph and the Configuration page.
 
 ## Dashboard
 
@@ -35,10 +35,10 @@ The data is saved to the liftdata.json file in SPIFFS memory and also displayed 
 
 NOTE: Lift point values are determined by the 'Valve Lift Interval' setting on the GUI config tab.
 
-## Lift Graph
-Clicking on the 'Data Tab' displays the Lift Graph. This is a graphical representation of the lift data stored in liftdata.json
+## Flow Graph
+Clicking on the 'Data Tab' displays the Flow Graph. This is a graphical representation of the Flow data stored in liftdata.json
 
-Currently this data is very basic, but it gives you an opportunity to visualise the flow characteristics of the object you are measuring.
+Currently this data is very basic, but it gives you an opportunity to visualise the flow characteristics of the object you are measuring across a range of lift values.
 
 Currently there is no way to natively export an image of the Lift Graph but you can take screen captures using 'screenshots' or whatever your device or operating system supports to manually compare to other traces.
 
