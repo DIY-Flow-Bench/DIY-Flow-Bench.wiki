@@ -2,9 +2,9 @@
 
 Once your bench is up and running you will need to calibrate it. Calibration is the process by which the software can determine whether the results measured by the MAF are accurate. 
 
-There are four calibration processes that need to be undertaken before you can use your flow bench.
+There are four calibration processes that need to be undertaken, in order, before you can use your flow bench.
 
-1. Voltate Calibration
+1. Voltace Calibration
 2. Sensor Calibration
 3. Baseline Reference Leak Test calibration
 4. Flow offset calibration
