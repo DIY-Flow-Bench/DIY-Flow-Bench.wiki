@@ -1,4 +1,4 @@
-# Calibrating your flow bench
+# Calibrating your PCB shield
 
 Once your bench is up and running you will need to calibrate it. Calibration is the process by which the software can determine whether the results measured by the MAF are accurate. 
 
