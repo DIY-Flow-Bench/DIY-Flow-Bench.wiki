@@ -46,9 +46,9 @@ There are actually two different types of leak test calibrations that you will n
 
 The first type of leak test is to ensure that the bench construction is sound, and that there are no leaks in the system. This is carried out by sealing off the test surface and then running the bench. With no air able to enter the flow bench, the system should ideally read a flow value of zero. If there is a small amount of leakage, which for some bench deigns is inevitable, for example rotating orifice plate benches, we need to store this flow value and subtract it from all future flow tests. This ensures that the leakage amount does not inflate flow test figures.
 
-It is also important to always retain this original test value, as we can also use it to help diagnose problems. For example periodically re checking the bench and comparing against this baseline value, will allow you to identify issues such as leaks or loose components. The baseline Reference Calibration value is essentially a snapshot of how the bench should perform, and provides you the ability to compare current performance against the baseline.
+It is also important to always retain this original test value, as we can also use it to help diagnose problems. For example periodically re checking the bench and comparing against this baseline value, will allow you to identify issues such as leaks or loose components. The baseline Reference Calibration value is essentially a snapshot of how the bench should perform in an ideal scenario, and provides you the ability to compare current and future performance against the baseline.
 
-It helps to think of the baseline test as testing everything inside the bench up to the test surface.
+You can think of the baseline test as testing everything inside the bench up to the test surface.
 
 ### Leak Test Offset
 
