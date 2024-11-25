@@ -12,7 +12,7 @@ The project is based around a standard automotive Mass Air Flow sensor and ESP32
 The project consists of three distinct parts. The DIYFB firmware, the DIYFB Shield and the Flow bench physical design
 
 
-### DIYFB Firmware
+## DIYFB Firmware
 
 The firmware runs on an ESP32 processor and runs out of the box with the DIYFB Shield. Initial setup and configuration is carried out using a direct WiFi connection using direct Access Point mode. Configuration is carried out within the web browser. WiFi access details can be set to connect the system to your local WiFi network if desired.
 
@@ -21,7 +21,7 @@ The firmware also includes the capability to record and store flow test data on 
 The firmware can also be configured to work with other hardware or DIY Shields by remapping the pins and configuring different input methods within a single configuration file. 
 
 
-### DIYFB Shield
+## DIYFB Shield
 
 The DIYFB Shield is a custom shield specifically designed for the DIYFB application. It supports a number of different sensors along with inputs and outputs to interface with peripheral equipment. The shield works out-of-the-box with the DIY-Flow-Bench firmware. This provides a very quick pathway for non-tech-savvy users to get up and running with a plug-and-play solution. 
 
@@ -34,7 +34,7 @@ The application can also be used with DIY shields or breadboarded solutions by r
 The shield design is open source and available under the CERN–OHL–W license which allows people to make their own derivative designs provided that attribution is provided and that any derivative design is also made publicly available. PCB schematics and gerbers can be found in the project repository.
 
 
-### Flow Bench Design
+## Flow Bench Design
 
 The flow bench design is very much user-oriented and will largely be driven by what you are measuring and how much effort you want to put in. There are some basic guidelines in the Wiki on how to put together a simple functional MAF bench using a shop-vac as a vac source. In its simplest form this is essentially a length of tube with the MAF sensor mounted in the middle, the vac source at one end and the test object at the other.
 
