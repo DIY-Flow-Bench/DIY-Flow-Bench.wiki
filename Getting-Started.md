@@ -1,5 +1,3 @@
-**NOTE: This page is new and a work in progress**
-
 The Following guide will walk you through what is required to get the DIYFB system up and running on your bench. Currently we support both MAF based benches and Differential (orifice) style benches.
 
 The system comprises of three distinct aspects:
