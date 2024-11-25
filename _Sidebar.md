@@ -1,7 +1,7 @@
 ## General
 
 - [Introduction](https://github.com/DeeEmm/DIY-Flow-Bench/wiki)
-- [Getting Started[(https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Getting-Started)
+- [Getting Started](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Getting-Started)
 - [Quick Start Guide](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Quick-Start-Guide)
 - [DEMO](https://diyflowbench.com/demo/)
 
