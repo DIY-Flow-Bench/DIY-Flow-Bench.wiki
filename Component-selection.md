@@ -39,7 +39,7 @@ The following table outlines the MAF data files included in the DIYFB project.
 | VDO      | AFM-043    | LS1          |          | 74mm     | Voltage | No        |
 
 
-
+Using an cartridge style MAF insert such as the Delphi AF10058 (the insert equivalent of the AC Delco 92281162) commonly found on LS2 based engines, the insert can be used in larger (or smaller) diameter ductwork and the new duct diameter entered into the DIYFB configuration. The firmware will then scale the flow data accordingly, allowing the MAF sensor to measure higher flow rates than the MAF could in the standard housing.
 
 ## Selecting pressure sensors.
 
