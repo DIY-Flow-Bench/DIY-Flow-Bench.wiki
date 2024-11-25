@@ -24,7 +24,7 @@ There are many ways to build the physical bench, but all flow benches consist of
 
 The most simple MAF based bench consists of a shop vac for a vacuum source, and a length of 80/90/100mm tube to mount the MAF in with a suitable test surface at the end. More complex DIY flow bench designs are available, for example the PTS differential style bench plans are widely recognised and comparable with other industry standard products.
 
-The design of bench is entirely as the users choice, but it should be considered that the performance of the vacuum source will have a direct impact on the ability of your bench. The DIYFB code will work as a 'floating depression' style bench for simple systems but the ability to test at a fixed depression at an industry standard level should not be overlooked.
+The design of bench is entirely at the users choice, but it should be considered that the performance of the vacuum source will have a direct impact on the ability of your bench. The DIYFB code will work as a 'floating depression' style bench for simple systems but the ability to test at a fixed depression at an industry standard level should not be overlooked.
 
 Currently the firmware supports both MAF based benches and Differential (orifice) style benches.
 
