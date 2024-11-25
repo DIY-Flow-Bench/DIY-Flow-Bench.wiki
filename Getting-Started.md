@@ -32,7 +32,7 @@ More detailed information on Bench design can be found in the 'Bench Design' sec
 
 ### The DIYFB Firmware.
 
-The DIYFB firmware is designed to be run on the ESP32 platform This means that it should run an any ESP32 device. The official default recommended device is the Wemos ESP32 D1. Clone versions of these are inexpensive and readily available. The Wemos D1 is an UNO sized ESP32 breakout board that is pin compatible with the official FIYFB shield. The software is preconfigured to run on the WEMOS ESP32 D1 without any configuration changes.
+The DIYFB firmware is designed to be run on the ESP32 platform This means that it should run an any ESP32 device. The official default recommended device is the Wemos ESP32 D1. Clone versions of these are inexpensive and readily available. The Wemos D1 is an UNO sized ESP32 breakout board that is pin compatible with the official FIYFB shield. The DIYFB Firware is preconfigured to run on the WEMOS ESP32 D1 without any configuration changes.
 
 For the initial installation, firmware can be uploaded to the ESP32 using a firmware loader. Once the initial firmware has been uploaded, further firmware updates can be made via the GUI. (Note currently on the Wemos D1 is supported for GUI firmware updates)
 
