@@ -12,7 +12,7 @@ If for some reason you cannot use the standard sensors, or just want to use some
 ![PXL_20230115_222738272 MP](https://user-images.githubusercontent.com/3038710/220845050-2156ae21-d9bc-49be-b8da-b4e2ebd7b4c5.jpg)
 
 
-The important information you need to consider when selecting a MAF sensor is what output type does it have and what does this output mean in real terms. Most MAF sensors provide a 0-5v output signal, which integrates nicely into an Arduino infrastructure as that also uses 5v, but we need to know what any given voltage actually represents in terms of flow.
+The important information you need to consider when selecting a MAF sensor is what output type does it have and what does this output mean in real terms. Most MAF sensors provide a 0-5v output signal, which integrates nicely into an MCU infrastructure as that also uses 5v, but we need to know what any given voltage actually represents in terms of flow.
 
 Fortunately some manufacturers publish datasheets that include technical information on the output characteristics of their sensors. Generally this is in the form of a graph that shows voltage on one axis and flow (usually in mg/sec, kg/min or kg/hour) on the other. From this you will be able to create a table that plots Voltage against CFM. This is an easy conversion to carry out, more information on how to do this can be found in the 'Customisation' section.
 
@@ -25,6 +25,10 @@ There are also some sensors that do not have a volts > data-value relationship i
 So it is a good idea to research your MAF sensor before procuring it, as just getting any random sensor from the local wreckers yard may not yield you with a usable sensor. Make sure you have access to the sensor data before buying it, or even better use the projects default recommendation.
 
 It should also be noted that calculating MAF mapping from OBD2 data is not accurate. The intake systems in cars are very restrictive and highly influence the results, such that unless you use the entire intake system in your bench, the MAF will read completely differently from the published / measured data.
+
+MAF selection should also be relative to what you plan to test. There is no point in choosing the Bosch 0280218067 MAF with a max flow of 884cfm, if the largest thing you will flow test only flows 15-20cfm. This would mean that you are only using 5% of the overall range of the MAF, which reduces accuracy as the resolution of the system is massively reduced.
+
+So when choosing your MAF, consider the max flow rate that you may need to measure and then size the system accordingly, 
 
 The following table outlines the MAF data files included in the DIYFB project.
 
