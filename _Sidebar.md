@@ -12,7 +12,7 @@
 ## Bench Design
 - [Hardware Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Hardware-Design.)
 
-## Code
+## Firmware
 - [Installation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Installation)
 - [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
 - [Customisation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Customisation)
