@@ -8,6 +8,7 @@
 ## Shield Design
 - [Overview](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/shield-overview)
 - [Component Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Component-selection)
+- [Shield Assembly](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Shield-Assembly)
 - [Bill of Materials](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Bill-Of-Materials-(BOM))
 
 ## Bench Design
