@@ -26,6 +26,8 @@ The most simple MAF based bench consists of a shop vac for a vacuum source, and 
 
 The design of bench is entirely as the users choice, but it should be considered that the performance of the vacuum source will have a direct impact on the ability of your bench. The DIYFB code will work as a 'floating depression' style bench for simple systems but the ability to test at a fixed depression at an industry standard level should not be overlooked.
 
+Currently the firmware supports both MAF based benches and Differential (orifice) style benches.
+
 More detailed information on Bench design can be found in the 'Bench Design' section
 
 ### The DIYFB Firmware.
