@@ -26,6 +26,20 @@ So it is a good idea to research your MAF sensor before procuring it, as just ge
 
 It should also be noted that calculating MAF mapping from OBD2 data is not accurate. The intake systems in cars are very restrictive and highly influence the results, such that unless you use the entire intake system in your bench, the MAF will read completely differently from the published / measured data.
 
+The following table outlines the MAF data files included in the DIYFB project.
+
+| MAF      | Part No.   | Application  | Max Flow | Diameter | Type    | Validated |
+|----------|------------|--------------|----------|----------|---------|-----------|
+| AC Delco | 92281162   | LS2          | 283cfm   | 94mm     | Voltage | Yes       |
+| AC Delco | 19330122   | Z06          |          | 85mm     | Voltage | No        |
+| Bosch    | 0280218067 | Audi RS4     | 884cfm   | 82mm     | Voltage | Yes       |
+| Delphi   | AF10058    | LS2          | 283cfm   | 94mm     | Voltage | Yes       |
+| Delphi   | AF10118    | 5.0 Explorer |          | 70mm     | Voltage | No        |
+| Siemens  | 5WK9605    | BMW M54B30   |          | 72mm     | Voltage | No        |
+| VDO      | AFM-043    | LS1          |          | 74mm     | Voltage | No        |
+
+
+
 
 ## Selecting pressure sensors.
 
