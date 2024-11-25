@@ -30,13 +30,13 @@ The following table outlines the MAF data files included in the DIYFB project.
 
 | MAF      | Part No.   | Application  | Max Flow | Diameter | Type    | Validated |
 |----------|------------|--------------|----------|----------|---------|-----------|
-| AC Delco | 92281162   | LS2          | 283cfm   | 94mm     | Voltage | Yes       |
-| AC Delco | 19330122   | Z06          |          | 85mm     | Voltage | No        |
-| Bosch    | 0280218067 | Audi RS4     | 884cfm   | 82mm     | Voltage | Yes       |
-| Delphi   | AF10058    | LS2          | 283cfm   | 94mm     | Voltage | Yes       |
-| Delphi   | AF10118    | 5.0 Explorer |          | 70mm     | Voltage | No        |
-| Siemens  | 5WK9605    | BMW M54B30   |          | 72mm     | Voltage | No        |
-| VDO      | AFM-043    | LS1          |          | 74mm     | Voltage | No        |
+| AC Delco | [92281162](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/ACDELCO_92281162.cpp)   | LS2          | 283cfm   | 94mm     | Voltage | Yes       |
+| AC Delco | [19330122](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/ACDELCO_19330122.cpp)   | Z06          |          | 85mm     | Voltage | No        |
+| Bosch    | [0280218067](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/BOSCH_0280218067.cpp) | Audi RS4     | 884cfm   | 82mm     | Voltage | Yes       |
+| Delphi   | [AF10058](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/DELPHI_AF10058.cpp)    | LS2          | 283cfm   | 94mm     | Voltage | Yes       |
+| Delphi   | [AF10118](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/DELPHI_AF10118.cpp)   | 5.0 Explorer |          | 70mm     | Voltage | No        |
+| Siemens  | [5WK9605](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/SIEMENS_5WK9605.cpp)    | BMW M54B30   |          | 72mm     | Voltage | No        |
+| VDO      | [AFM-043](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/VDO_AFM_043.cpp)    | LS1          |          | 74mm     | Voltage | No        |
 
 
 Using an cartridge style MAF insert such as the Delphi AF10058 commonly found on LS2 based engines (The Delphi AF10058 is the insert only equivalent of the AC Delco 92281162), the insert can be used in larger (or smaller) diameter ductwork and the new duct diameter entered into the DIYFB configuration. The firmware will then scale the flow data, allowing the MAF sensor to measure higher flow rates than the MAF could in its standard housing.
