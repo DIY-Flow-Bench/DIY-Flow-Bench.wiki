@@ -6,7 +6,7 @@ The system comprises of three distinct aspects:
 - The physical hardware 
 - The software
 
-### The MCU / shield
+## The MCU / shield
 
 The recommended MCU is the Wemos D1 R32. The DIYFB shield is designed to work with this specific MCU. 
 
@@ -18,7 +18,7 @@ If you are a novice we recommend sticking with the recommended Wemos D1 board an
 
 More detailed information on the shield can be found in the 'Shield Design' section
 
-### Physical Hardware
+## Physical Hardware
 
 There are many ways to build the physical bench, but all flow benches consist of the same basic configuration: A vacuum source, A measuring or metering section and the test surface.
 
@@ -30,7 +30,7 @@ Currently the firmware supports both MAF based benches and Differential (orifice
 
 More detailed information on Bench design can be found in the 'Bench Design' section
 
-### The DIYFB Firmware.
+## The DIYFB Firmware.
 
 The DIYFB firmware is designed to be run on the ESP32 platform This means that it should run an any ESP32 device. The official default recommended device is the Wemos ESP32 D1. Clone versions of these are inexpensive and readily available. The Wemos D1 is an UNO sized ESP32 breakout board that is pin compatible with the official FIYFB shield. The DIYFB Firware is preconfigured to run on the WEMOS ESP32 D1 without any configuration changes.
 
