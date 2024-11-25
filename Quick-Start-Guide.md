@@ -8,7 +8,7 @@ DIYFB runs on the ESP32 platform. We recommend using the Wemos D1 as this is com
 
 ### Bare bones setup
 
-Out of the box the DIYFB controller is set up to work with the BOSCH_0280218067 MAF sensor. No other sensors are required to be able to generate flow readings. Temperature, Humidity and Barometric sensor readings can be set to a fixed value that can be configured in the configuration.h file. 
+Out of the box the DIYFB controller is set up to work with the ACDELCO_92281162 (LS2) MAF sensor. No other sensors are required to be able to generate flow readings. Temperature, Humidity and Barometric sensor readings can be set to a fixed value that can be configured in the configuration.h file. 
 
 _NOTE: Temperature, Humidity and Barometric sensor values are required to convert from Mass flow to volumetric flow._
 
