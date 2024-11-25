@@ -14,7 +14,7 @@ Any ESP32 based MCU will run the DIYFB software, and any 'UNO' sized ESP32 board
 
 The shield itself is a DIY self-solder shield designed to be easy to build, and utilises readily available components. 
 
-If you are a novice we recommend sticking with the recommended Wemos D1 board and official DIYFB shield. It is however possible to substitute components and MCUs with the appropriate corresponding code changes.
+If you are a novice we recommend sticking with the recommended Wemos D1 board and official DIYFB shield. It is however possible to substitute components and MCUs with the appropriate corresponding code changes, as well as designing your own PCB or breadboard design.
 
 More detailed information on the shield can be found in the 'Shield Design' section
 
