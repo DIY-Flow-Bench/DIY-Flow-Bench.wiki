@@ -57,7 +57,7 @@ It is also possible to use discrete analog inputs instead of the I2C BME / ADS d
 
 All Sensor configurations are provided for within the standard code and can be configured within a single configuration file.
 
-You can easily create your own custom pin configurations using the included maps as a template.
+You can easily create your own custom pin configurations using the included pins.json file as a template. 
 
 The following listing shows the pin mapping for the official shield
 
@@ -101,6 +101,15 @@ The following listing shows the pin mapping for the official shield
 }
            
 ```
+
+The template acts as an override, so you only need to include the values that you want to override. For example:
+
+```
+{
+    "VAC_BANK_1_PIN" : 13
+}
+```
+
 
 ## Terminal Schedule
 
