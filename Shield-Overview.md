@@ -5,14 +5,15 @@ The DIYFB project is based on an ESP32 microcontroller and a custom interface PC
 <img width="2032" alt="PCB 3D view" src="https://github.com/DeeEmm/DIY-Flow-Bench/raw/master/PCB/PCB%203D.png?raw=true">
 
 
-The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocessor and is tailored to its unique pin layout. Whilst other ESP32 based microprocessors may share a similar UNO style footprint, they will most likely not work with the shield as the pin function locations are not common.
+The official DIYFB Shield is designed to work with the WEMOS D1 R32 microprocessor and is tailored to its unique pin layout. Other ESP32 based microprocessors also share a similar UNO style footprint. It may be possible to get them to work with the DIYFB shield by editing the pins.json file to suit their pin layout, however some pins have dedicated functions and may not be able to be reassigned to work with the shield.  
 
+For this reason the Wemos D1 shield is the recommended MCU. If you are considering using an alternate shield, we recommend comparing the Wemos D1 pin layout against your MCU to ensure that it is compatible.
 
 ## Build your own Shield
 
 The official shield is intended to be a DIY build-it-yourself design. It uses off-the-shelf 'break-out-boards' (BOBs) for most of the sub circuits and discrete components for the rest. The sub boards were chosen as they are easy to source and they make the shield simple to assemble, even for the novice. The remainder of the components are mostly through-hole mount resistors and capacitors.
 
-Of course, using the same principle of utilising off-the-shelf BOBs, it is also not too hard to build your own shield or even scratch build a breadboard solution. 
+Of course, using the same principle of utilising off-the-shelf BOBs, it is also not too hard to build your own shield or even scratch build a breadboard solution by following the existing schematics.
 
 You could even use a different ESP32 if you wanted. You can use the DIYFB PCB schematics and the pin designations below as a starting point and then tailor component and pin locations to suit the microprocessor that you wish to use. You can then use a PCB manufacturing service such as JLPCB to make the PCB for you.
 
