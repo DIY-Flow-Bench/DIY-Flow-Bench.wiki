@@ -63,75 +63,43 @@ The following listing shows the pin mapping for the official shield
 
 
 ```
-/***********************************************************
- * OFFICIAL DIYFB Shield With Wemos D1 R32
- *
- ***/
-#ifdef WEMOS_D1_R32
-
-    #define BOARD_TYPE              "WEMOS_D1_R32"
-
-    // Define Physical Pins
-    
-    // VAC CONTROL
-    #define VAC_SPEED_PIN               25                      // Built in DAC1 - used for speed reference for VFD (0-3v)
-    #define VAC_BLEED_VALVE_PIN         26                      // Built in DAC2 - used for bleed valve control
-    
-    #define VAC_BANK_1_PIN              13                      // vac motor(s) on/off
-    #define VAC_BANK_2_PIN              12                      // Provision for 2 stage Vac motor control
-    #define VAC_BANK_3_PIN              14                      // Provision for 3 stage Vac motor control
-    
-    //STEPPER MOTOR CONTROLLER                   
-    #define AVO_STEP_PIN                15                      // NOTE: Pin 15 cannot be used for ADC (Analog in)
-    #define AVO_DIR_PIN                 27                      
-                  
-    #define FLOW_VALVE_STEP_PIN         32
-    #define FLOW_VALVE_DIR_PIN          33
-
-    #define VCC_3V3_PIN                 99                      // Not required
-    #define VCC_5V_PIN                  35                      // 10k-10k divider across 5v supply
-    
-    // SENSORS
-    #define SPEED_SENSOR_PIN            2                       // turbine / rotor speed for turbo / blower flow bench 
-
-    // SWIRL ENCODER
-    #define SWIRL_ENCODER_PIN_A         2
-    #define SWIRL_ENCODER_PIN_B         4
-
-    // ORIFICE DETECTION                                                                                    
-    #define ORIFICE_BCD_BIT1_PIN        34                                       
-    #define ORIFICE_BCD_BIT2_PIN        36                                           
-    #define ORIFICE_BCD_BIT3_PIN        39                         
-
-    // NOTE: these inputs are handled by ADC
-    #define MAF_PIN                     99                     // NOTE: I2C ADC is used instead
-    #define REF_PRESSURE_PIN            99                     // NOTE: I2C ADC is used instead
-    #define DIFF_PRESSURE_PIN           99                     // NOTE: I2C ADC is used instead
-    #define PITOT_PIN                   99                     // NOTE: I2C ADC is used instead
-    
-    // NOTE: These inputs are handled by BME280
-    #define TEMPERATURE_PIN             99                     // NOTE: I2C BME280 used
-    #define REF_BARO_PIN                99                     // NOTE: I2C BME280 used
-    #define HUMIDITY_PIN                99                     // NOTE: I2C BME280 used                     
-    
-    // COMMS    
-    #define SERIAL0_TX_PIN              1                       // API
-    #define SERIAL0_RX_PIN              3                       // API
-    #define SERIAL2_TX_PIN              16                      // GAUGE PROTOCOL CLOCK
-    #define SERIAL2_RX_PIN              17                      // GAUGE PROTOCOL DATA
-    #define SDA_PIN                     21                      // BME280 etc
-    #define SCL_PIN                     22                      // BME280 etc
-
-    #define SD_CS_PIN                   5
-    #define SD_MOSI_PIN                 23                 
-    #define SD_MISO_PIN                 19             
-    #define SD_SCK_PIN                  18                   
-
-
-    #define WEMOS_SPARE_PIN_1           4                       // NOTE cannot be used for analog                 
-
-
-#endif              
+{
+    "BOARD_TYPE" : "WEMOS_D1_R32",
+    "VAC_SPEED_PIN" : 25, 
+    "VAC_BLEED_VALVE_PIN" : 26,
+    "VAC_BANK_1_PIN" : 13,
+    "VAC_BANK_2_PIN" :12, 
+    "VAC_BANK_3_PIN" :14,
+    "AVO_STEP_PIN" :  32,
+    "AVO_DIR_PIN" : 33,
+    "FLOW_VALVE_STEP_PIN" : 27,
+    "FLOW_VALVE_DIR_PIN" : 4,
+    "VCC_3V3_PIN" : 99,
+    "VCC_5V_PIN" : 2,
+    "SPEED_SENSOR_PIN" : 15,
+    "SWIRL_ENCODER_PIN_A" : 99,
+    "SWIRL_ENCODER_PIN_B" : 99,
+    "ORIFICE_BCD_BIT1_PIN" : 34,
+    "ORIFICE_BCD_BIT2_PIN" : 36,
+    "ORIFICE_BCD_BIT3_PIN" : 39,
+    "MAF_PIN" : 99,
+    "REF_PRESSURE_PIN" : 99,
+    "DIFF_PRESSURE_PIN" : 99,
+    "PITOT_PIN" : 99,
+    "TEMPERATURE_PIN" : 99,
+    "REF_BARO_PIN" : 99,
+    "HUMIDITY_PIN" : 99,
+    "SERIAL2_TX_PIN" :16,
+    "SERIAL2_RX_PIN" :17,
+    "SDA_PIN" : 21,
+    "SCL_PIN" : 22,
+    "SD_CS_PIN" : 5,
+    "SD_MOSI_PIN" : 23,
+    "SD_MISO_PIN" : 19,             
+    "SD_SCK_PIN" : 18,
+    "WEMOS_SPARE_PIN_1": 99
+}
+           
 ```
 
 ## Terminal Schedule
