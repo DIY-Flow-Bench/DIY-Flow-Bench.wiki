@@ -12,7 +12,7 @@
 - [Bill of Materials](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Bill-Of-Materials-(BOM))
 
 ## Bench Design
-- [Hardware Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Hardware-Design.)
+- [MAF Based Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Based-Design.)
 - [Vac Motor Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Vacuum-Motor-Selection)
 
 ## Firmware
