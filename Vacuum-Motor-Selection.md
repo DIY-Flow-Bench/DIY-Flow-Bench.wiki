@@ -55,19 +55,11 @@ So for the 119563 motor at a total static pressure of 44"/h2o we would get appro
 
 Using 5 motors gives a margin of approximately 20%. This means that the maximum duty cycle is 80%, which is good as you do not want to size your system for 100% duty cycle. i.e. motors running flat out to achieve the target performance.
 
-You can allow for this in your initial calculations by using 80% of the motors flow rate in your calculations. 
+You can also allow for this in your initial calculations by using 80% of the motors flow rate in your calculations. 
 
 i.e. 85cfm x 80% = 68cfm
 
 So 350cfm / 68 = 5.14 motors
 
-
-## A note on power requirements
-
-The 119563 vacuum motor at 230 volts has a current draw of 4.6 amps. So the total data sheet power requirements would be 5 x 4.6 = 23 amps at 100% duty cycle. 
-
-It is worth noting that the motor current quoted is drawn when the vacuum motor is pulling against a restriction. (The figure above is quoted with a 3/4" orifice).
-
-When the valve is approaching the closed position, fewer motors / motor vacuum is actually required to achieve the target 28" depression, which means in turn that less power is required. This is as a result of the change in differential pressure as the valve approaches the closed position.
 
 
