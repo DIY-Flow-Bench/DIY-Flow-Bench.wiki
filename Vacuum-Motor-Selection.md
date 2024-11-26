@@ -62,4 +62,9 @@ i.e. 85cfm x 80% = 68cfm
 So 350cfm / 68 = 5.14 motors
 
 
+## Using pre-loved unknown motors.
+
+If new motors do not fit within your budget, you might want to consider sourcing motors from vacuum cleaners. The issue there is that the motors are of unknown provenance and performance. 
+
+In this case is might be wise to consider using additional motors, or at the very minimum, making allowance within your design for the provision of fitting additional motors but blanking off those mounting locations until they are needed. This philosophy is good for all benches as you never know when you might need more flow.
 
