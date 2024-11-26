@@ -26,23 +26,23 @@ So how do you determine what vacuum motor you will need, and how many?
 
 Given that we know what depression that we want to target and have a flow figure in mind, we can utilise vacuum motor datasheets to determine what motor and how many we will need. 
 
-Vacuum motor datasheets are available on some manufacturers websites. [Lighthouse vacuum motors](https://centralvacuummotor.com/lighthouse.htm) is a great source. They even have a dedicated flow bench motor page (they are the recommended motors for the PTS flow bench) [https://centralvacuummotor.com/flowbench.htm](https://centralvacuummotor.com/flowbench.htm#gsc.tab=0)
+Vacuum motor data sheets are available on some manufacturers websites. [Lighthouse vacuum motors](https://centralvacuummotor.com/lighthouse.htm) is a great source. They even have a dedicated flow bench motor page (they are the recommended motors for the PTS flow bench) [https://centralvacuummotor.com/flowbench.htm](https://centralvacuummotor.com/flowbench.htm#gsc.tab=0)
 
 The page lists two basic types of motor, each are available in a variety of voltages. 
 
 - LLH9563
 - LH2093
 
-You will note that each motor has a link to what is described as a 'Product Bulletin', this is essentially an excel spreadsheet that includes the flow characteristics of each motor. We will use these datasheets to determine our motor selection. A technical drawing of each motor is also provided which will aid in your design.
+You will note that each motor has a link to what is described as a 'Product Bulletin', this is essentially an excel spreadsheet that includes the flow characteristics of each motor. We will use these data sheets to determine our motor selection. A technical drawing of each motor is also provided which will aid in your design.
 
 
 ## Determining Static pressure requirements
 
-To be able to use the datasheet, we need to determine the static pressure requirements. The static pressure is the Test Depression + Differential Pressure. So for example if you are testing at 28"/h2o and have a differential pressure of 16"/h2o, you will have a static pressure of 28 + 16 = 44"/h2o.
+To be able to use the data sheet, we need to determine the static pressure requirements. The static pressure is the Test Depression + Differential Pressure. So for example if you are testing at 28"/h2o and have a differential pressure of 16"/h2o, you will have a static pressure of 28 + 16 = 44"/h2o.
 
 You can then look at the 44" line on the airflow chart to determine what airflow the motor can produce. 
 
-On motor selection you want to look at the total static pressure your flowbench will see and compare that to the flowchart for the motor at that pressure, this will give you a good idea of what your motors will actually flow.
+On motor selection you want to look at the total static pressure your flow bench will see and compare that to the flowchart for the motor at that pressure, this will give you a good idea of what your motors will actually flow.
 
 <img width="1317" alt="Screenshot 2024-11-26 at 11 03 20 am" src="https://github.com/user-attachments/assets/dc23be94-08f6-408b-a585-7997b2c4370a">
 
@@ -64,7 +64,10 @@ So 350cfm / 68 = 5.14 motors
 
 ## A note on power requirements
 
-The 119563 vacuum motor at 230 volts has a current draw of 4.6 amps. So the total power requirements would be 5 x 4.6 = 23 amps. 
+The 119563 vacuum motor at 230 volts has a current draw of 4.6 amps. So the total data sheet power requirements would be 5 x 4.6 = 23 amps at 100% duty cycle. 
 
-NOTE the maximum power is drawn when the vacuum motor is pulling against a smaller orifice. The figure above 
+It is worth noting that the motor current quoted is drawn when the vacuum motor is pulling against a restriction. (The figure above is quoted with a 3/4" orifice).
+
+When the valve is approaching the closed position, fewer motors / motor vacuum is actually required to achieve the target 28" depression, which means in turn that less power is required. This is as a result of the change in differential pressure as the valve approaches the closed position.
+
 
