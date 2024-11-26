@@ -13,6 +13,7 @@
 
 ## Bench Design
 - [Hardware Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Hardware-Design.)
+- [Vac Motor Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Vacuum-Motor-Selection)
 
 ## Firmware
 - [Installation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Installation)
