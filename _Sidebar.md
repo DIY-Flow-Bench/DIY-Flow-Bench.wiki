@@ -13,6 +13,7 @@
 
 ## Bench Design
 - [MAF Based Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Based-Design.)
+- [Differential Bench Design](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Differential-Bench-Design)
 - [Vac Motor Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Vacuum-Motor-Selection)
 
 ## Firmware
