@@ -2,9 +2,7 @@
 
 Below is the bill of materials for the basic flow bench shield. These are the parts that you will need to procure to replicate the project as shown here in the wiki. Some of these components may be substituted for equivalent parts and the code modified to suit. If you do use alternative components and change the code to work with them, please share your code updates so that others may benefit from your work.
 
-You can view an interactive BOM by visiting the following link
-
-https://htmlpreview.github.io/?https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/docs/iBom-DIY-FLOW-BENCH-V2-3.html
+You can view an interactive BOM [HERE](https://htmlpreview.github.io/?https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/docs/iBom-DIY-FLOW-BENCH-V2-3.html)
 
 This will open up a BOM and schematic layout which allows you to view component locations on the PCB.
 
