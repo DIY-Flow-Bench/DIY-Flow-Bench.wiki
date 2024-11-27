@@ -49,7 +49,7 @@ WiFi SSID: DIYFB
 WiFi PASS: 123456789
 ```
 
-One connected you can then access the device via browser at the following address
+Once connected you can then access the device via browser at the following address
 
 http://diyfb.local
  
