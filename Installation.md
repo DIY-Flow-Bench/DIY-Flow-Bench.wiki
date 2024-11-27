@@ -88,6 +88,6 @@ Once you are connected to the GUI in the browser, you will be prompted to upload
 
 The pins.json files can be found in the /pins/ directory of the repository. This file contains the pin mappings for your device. Make sure that you select the correct file for your device. Then in the GUI browse to the file and upload it. The Pins files are named according to the MCU that they relate to.
 
-Next download the index.html file from the /releases/ directory in the repository or the [releases section](https://github.com/DeeEmm/DIY-Flow-Bench/releases). Each indec file is named according to the version and build. Once you upload this file to the GUI you will need to restart the device. 
+Next download the index.html file from the /releases/ directory in the repository or the [releases section](https://github.com/DeeEmm/DIY-Flow-Bench/releases). Each index.html file is named according to the version and build. Once you upload this file to the GUI you will need to restart the device. 
 
 You should then see the main overview page of the GUI and can continue on with configuration.
