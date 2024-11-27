@@ -12,7 +12,7 @@ If you are happy using an IDE, VSCode with platformIO is the recommended flavour
 
 If setting up an IDE to compile the files seems a bit outside of your comfort zone, there are precompiled binaries available in the 'releases' folder. These 'Precompiled Binaries' mean that you do not needs to run an IDE to compile the source code as we have done that for you. All you need to do is upload the file to your device.
 
-These Binaries can be uploaded to the ESP32 directly using a firmware flashing tool. There are several generic tools available, including our own [DIYFB firmware flashing app](https://github.com/DeeEmm/DIYFB-firmware-flasher), which is available for both Mac and Windows.
+Binaries can be uploaded to the ESP32 directly using a firmware flashing tool. There are several generic tools available, including our own [DIYFB firmware flashing app](https://github.com/DeeEmm/DIYFB-firmware-flasher), which is available for both Mac and Windows.
 
 
 
