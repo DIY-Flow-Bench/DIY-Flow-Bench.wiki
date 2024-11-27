@@ -34,7 +34,7 @@ Once you've downloaded the correct firmware file, simply follow the instructions
 - Browse to the firmware file you just downloaded
 - Hit the 'Upload Firmware' button
 
-You will then see the progress in the console. You can drag and resize the window to see more.
+You will then see the upload progress in the console. (You can drag and resize the window to see more)
 
 Once the process is finished, the console should look something like this...
 
