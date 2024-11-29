@@ -57,11 +57,11 @@ http://diyfb.local
 
 ## Online Firmware Flasher
 
-If you do not want to use the firmware flashing app, you can also use an online firmware flashing tool like the one provided by Expressif.
+If you do not want to use the firmware flashing app, you can also use a browser based online firmware flashing tool like the one provided by Expressif.
 
 <img width="1231" alt="Screenshot 2024-11-28 at 9 44 59 am" src="https://github.com/user-attachments/assets/1f135094-1750-40c9-b31e-e9525ed1cc4b">
 
-This works in a similar fashion to the DIYFB Firmware Flashing app, but has a few extra steps.
+This works in a similar fashion to the DIYFB Firmware Flashing app, but has a few extra steps and does require that you use an up to date browser. A list of compatible browsers is at the end of this section ‡
 
 - First download the firmware as outlined in the previous step
 - Connect your device via USB
@@ -81,6 +81,8 @@ You will see the upload progress printed to the console. When it is finished it 
 Next restart your device by either pressing the 'reset' button or cycling the power. 
 
 Now you can access the device by connecting to the WiFi access point as outlined above.
+
+‡ Compatible Browsers: Google Chrome and Microsoft Edge [version 89 or later](https://developer.mozilla.org/en-US/docs/Web/API/Serial#browser_compatibility) and Opera version 75 or later.
 
 ## Next Steps
 
