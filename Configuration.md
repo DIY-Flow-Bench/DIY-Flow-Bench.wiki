@@ -1,10 +1,12 @@
 ## Configuring your flow bench
 
-The flow bench configuration is contained within the **configuration.json** file which is uploaded via GUI. The standard configuration file is set up for use with the DIY-Flow-Bench shield and recommended default MAF sensor and should work without any modifications.
+The flow bench configuration is contained within the **configuration.json** file which is uploaded via GUI. The standard configuration file is set up for use with the DIY-Flow-Bench shield along with the recommended default MAF sensor, and should work without any modifications.
 
 To configure your flow bench for other sensor configurations you will need to change the settings in the configuration file. This sets up the system hardware and determines what kind of sensors and hardware you are using.
 
-The configuration.json file is shown below. The settings should be fairly explanatory. It should be noted that json files cannot contain comments.
+The configuration.json file is shown below. The settings should be fairly explanatory. 
+
+NOTE: It should be noted that json files cannot contain comments. Adding comments will break the system.
 
 ## Configuring sensors
 
