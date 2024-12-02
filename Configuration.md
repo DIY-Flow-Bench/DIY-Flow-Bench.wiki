@@ -10,7 +10,7 @@ NOTE: It should be noted that json files cannot contain comments. Adding comment
 
 ## Configuring sensors
 
-You will need to change the sensor settings to suit the hardware setup that you are using. The sensor selection is by number, The decode for these numbers is shown in the lists below. (NOTE not all values are applicable to all sensors)
+You will need to change the sensor settings to suit the hardware setup that you are using. The sensor selection is by number, The decode for these numbers is shown in the relevant sections below.
 
 ## MAF Sensor
 
