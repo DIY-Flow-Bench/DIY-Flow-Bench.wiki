@@ -12,7 +12,7 @@ You will need to change the sensor settings to suit the hardware setup that you 
 
 ## MAF Sensor
 
-The MAF sensor settings are contained within the maf.json file which is covered within the MAF section, however there are still some settings that can be configured within the configuration.json file.
+The MAF sensor settings are contained within the maf.json file which is covered within the MAF section, however there are still some hardware related MAF settings that can be configured within the configuration.json file.
 
 ```
 "MAF_SRC_TYPE" : 11,
