@@ -44,7 +44,7 @@ Valid values for sensor type are:
 - 1 (SENSOR_DISABLED)
 - 3 (FIXED_VALUE)
 - **7 (BME_280)**
-- 17 (BMA_680)
+- 17 (BME_680)
 - 12 (LINEAR_ANALOG)
 
 The recommended (default) value is 7 (BME_280)
