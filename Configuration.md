@@ -26,7 +26,7 @@ Valid settings for the MAF_SRC_TYPE are:
 - **11 (ADS1115)**
 - 12 (LINEAR_ANALOG)
 
-The recommended (default) setup is 11 (ADS1115)
+The recommended (default) value is 11 (ADS1115)
 
 ## Environmental Sensors
 
