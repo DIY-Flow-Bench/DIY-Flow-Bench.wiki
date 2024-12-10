@@ -26,47 +26,54 @@ DIYFB API Commands
   ==============================
   3 : 3.3V Voltage Value
   5 : 5V Voltage Value
+  A : ADC Voltage Values Maf:pRef:pDiff:Pitot
+  a : ADC Raw Values Maf:pRef:pDiff:Pitot
   B : Barometric Pressure
-  C : JSON Configuration Data
-  D : MAF data max value
-  d : MAF data key max value
-  E : Enum1
-  e : Enum2
+  C : configuration.json
+  D : Differential Pressure value inH2O
+  E : Enum1 Flow:Ref:Temp:Humidity:Baro
+  e : Enum2 Pitot:Swirl
   F : Flow Value in CFM
   f : Flow Value in KG/H
-  H : Humidity Value
+  H : Humidity Value (%)
   I : IP Address
   J : JSON Status Data
+  j : JSON Configuration Data
   K : MAF Data Key Value
   k : MAF Data Lookup Value
   L : Leak Test Calibration
   l : Leak Test
-  M : MAF RAW ADC Value
-  m : MAF Voltage
+  M : MAF.json
   N : Hostname
-  O : Flow Offset Calibration
-  R : Reference Pressure Value
-  r : Reference Pressure Voltage
-  S : WiFi SSID
-  s : SPIFFS File List
+  o : Active Orifice
+  P : Pitot Value inH2O
+  Q : MAF Data Max Value
+  q : MAF Data Key Max Value
+  R : Reference Pressure Value inH2O
+  S : Status
   T : Temperature in Celcius
   t : Temperature in Fahrenheit
   U : Uptime in hhhh.mm
   V : Version
   v : Valve lift data in JSON format
+  W : WiFi SSID
   X : xTask memory usage   
   ? : Help
+  / : SPIFFS File List
   ~ : Restart ESP
   $ : Reset WiFi
   @ : Stream Status
   ! : Debug Mode
+  + : Verbose Mode
+  = : Status Mode
   < : Last Error
-  ==============================
+  ============================== 
 ```
 
 
 NOTE: The above key can be viewed in the serial monitor by sending a '?' character
 
+MNOTE: A reduced command set is available whilst in boot loop mode.
 
 
 ## API Response Format
