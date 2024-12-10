@@ -73,7 +73,7 @@ DIYFB API Commands
 
 NOTE: The above key can be viewed in the serial monitor by sending a '?' character
 
-MNOTE: A reduced command set is available whilst in boot loop mode.
+NOTE: A reduced command set is available whilst in boot loop mode.
 
 
 ## API Response Format
