@@ -67,27 +67,25 @@ Once done you have the application running you can edit the 'WiFi SSID' and 'WiF
 
 As the committed code has not been configured for release the environment may not be set up for the correct board. To check / alter which board is set up you will need to check both platformIO and configuration.h
 
-In platformIO you need to make sure that the board is not set to ESP-WROVER-KIT and the upload speed is reduced to 460800. This is the fastest tested speed that the WemosD1 was able to achieve in tests.
+In platformIO you need to make sure that the board is NOT set to ESP-WROVER-KIT and the upload speed is reduced to 460800. This is the fastest tested speed that the WemosD1 was able to achieve in tests.
 
 platformIO
 ```
-[env:release]
+[env:esp32dev]
 board = esp32
 upload_speed = 460800
 
 ...
 
-[env:debug]
+[env:esp-rover-kit]
 board = esp32
 upload_speed = 460800
 ```
 
-Similarly in configuration.h you need to ensure that the correct board is selected
+Similarly in pins.json you need to ensure that the correct board is selected
 
 ```
-#define DIYFB_SHIELD                    
-//#define ESP32DUINO
-//#define ESP32_WROVER_KIT // DEBUG BUILD
+    "BOARD_TYPE" : "WEMOS_D1_R32",
 ```
 
 Additionally other configuration settings may be disabled or altered.
