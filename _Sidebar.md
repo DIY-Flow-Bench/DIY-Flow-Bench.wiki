@@ -23,7 +23,7 @@
 - [MAF Data Files](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data-Files)
 
 ## Operation
-- [System Settings](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/System-Settings#bench-settings)
+- [System Settings](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/System-Settings)
 - [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibration)
 - [Operation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Operation)
 
