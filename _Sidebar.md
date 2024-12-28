@@ -21,6 +21,7 @@
 - [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
 - [Customisation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Customisation)
 - [MAF Data Files](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data-Files)
+- [Settings Reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/System-Settings#bench-settings)
 
 ## Operation
 - [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibration)
