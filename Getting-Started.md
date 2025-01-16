@@ -14,7 +14,7 @@ Any ESP32 based MCU will run the DIYFB software, and any 'UNO' sized ESP32 board
 
 The shield itself is a DIY self-solder shield designed to be easy to build, and utilises readily available components. 
 
-If you are a novice we recommend sticking with the recommended Wemos D1 board and official DIYFB shield. It is however possible to substitute components and MCUs with the appropriate corresponding code changes, as well as designing your own PCB or breadboard design.
+If you are a novice we recommend sticking with the recommended Wemos D1 board and official DIYFB shield and recommended component selection. It is however possible to substitute components and MCUs with the appropriate corresponding code changes, as well as designing your own PCB or breadboard design.
 
 More detailed information on the shield can be found in the 'Shield Design' section
 
@@ -24,7 +24,7 @@ There are many ways to build the physical bench, but all flow benches consist of
 
 The most simple MAF based bench consists of a shop vac for a vacuum source, and a length of 80/90/100mm tube to mount the MAF in with a suitable test surface at the end. More complex DIY flow bench designs are available, for example the PTS differential style bench plans are widely recognised and comparable with other industry standard products.
 
-The design of bench is entirely at the users choice, but it should be considered that the performance of the vacuum source will have a direct impact on the ability of your bench. The DIYFB code will work as a 'floating depression' style bench for simple systems but the ability to test at a fixed depression at an industry standard level should not be overlooked.
+The design of the bench is entirely at the users choice, but it should be considered that the performance of the vacuum source will have a direct impact on the ability of your bench. The DIYFB code will work as a 'floating depression' style bench for simple systems but the ability to test at a fixed depression at an industry standard level should not be overlooked.
 
 Currently the firmware supports both MAF based benches and Differential (orifice) style benches.
 
@@ -32,9 +32,9 @@ More detailed information on Bench design can be found in the 'Bench Design' sec
 
 ## The DIYFB Firmware.
 
-The DIYFB firmware is designed to be run on the ESP32 platform This means that it should run an any ESP32 device. The official default recommended device is the Wemos ESP32 D1. Clone versions of these are inexpensive and readily available. The Wemos D1 is an UNO sized ESP32 breakout board that is pin compatible with the official FIYFB shield. The DIYFB Firware is preconfigured to run on the WEMOS ESP32 D1 without any configuration changes.
+The DIYFB firmware is designed to be run on the ESP32 platform This means that it should run an any ESP32 device. The official default recommended device is the Wemos ESP32 D1. Clone versions of these are inexpensive and readily available. The Wemos D1 is an UNO sized ESP32 breakout board that is pin compatible with the official FIYFB shield. The DIYFB Firmware is preconfigured to run on the WEMOS ESP32 D1 without any configuration changes.
 
-For the initial installation, firmware can be uploaded to the ESP32 using a firmware loader. Once the initial firmware has been uploaded, further firmware updates can be made via the GUI. (Note currently on the Wemos D1 is supported for GUI firmware updates)
+For the initial installation, firmware can be uploaded to the ESP32 using a firmware loader. Once the initial firmware has been uploaded, further firmware updates can be made via the GUI. 
 
 Additional configuration is then carried out via the configuration page in the GUI.
 
