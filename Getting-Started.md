@@ -39,3 +39,9 @@ For the initial installation, firmware can be uploaded to the ESP32 using a firm
 Additional configuration is then carried out via the configuration page in the GUI.
 
 More detailed information on configuration and setup can be found in the Firmware section.
+
+Official firmware releases are available via the [Releases](https://github.com/DeeEmm/DIY-Flow-Bench/releases) page and via the [Master](https://github.com/DeeEmm/DIY-Flow-Bench/tree/master) branch
+
+The current development code is available in the [DEV](https://github.com/DeeEmm/DIY-Flow-Bench/tree/DEV) branch. Please note that whilst the DEV branch may contain additional functionality and features that are not yet published into the Master branch. The DEV branch code is not validated and may contain issues / errors. 
+
+For a production system we always recommend using the current official release. 
