@@ -15,7 +15,7 @@ So the two basic driving factors are...
 
 ### Other considerations
 
-As well as the physical ability of the vacuum motors, you also need to consider cost and power. To achieve the magic figure of 28"/h2o will will most likely need to run several vacuum motors simultaneously. This means that there will be an electrical power requirement that needs to be considered. For example, in the US and Australia, the general power outlets have a current carrying limit of 10 amps (in the UK this is 13 amps). So if you need 5 motors so achieve 300cfm @ 28"/h2o, then they will need to draw 2 amps or less. Or you ill need to consider running a dedicated power feed to your bench. 
+As well as the physical ability of the vacuum motors, you also need to consider cost and power. To achieve the magic figure of 28"/h2o will will most likely need to run several vacuum motors simultaneously. This means that there will be an electrical power requirement that needs to be considered. For example, in the US and Australia, the general power outlets have a current carrying limit of 10 amps (in the UK this is 13 amps). So if you need 5 motors to achieve 300cfm @ 28"/h2o, then they will need to draw 2 amps or less. Or you will need to consider running a dedicated power feed to your bench. 
 
 Cost is always a factor, especially when you need to run multiple vacuum motors. The cost can vary massively, from guaranteed specification brand new motors down at the top end of the scale down to unknown provenance and performance recycled vacuum motors at the other end of the scale. Then of course there is the potential additional cost of a dedicated electrical feed.
 
