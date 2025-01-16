@@ -33,9 +33,9 @@ Of course you can get much more fancy than this, but it is a quick and easy benc
 
 In its simplest form you can use a regular shop vac as your vacuum source. This does have some limitations as it will only flow a finite amount of air. 
 
-There is a warning function within the code that warns you if you are approaching the limits of your vacuum source. If your heads outflow your vac, then flow readings from higher valve lifts will all appear to be the the same. This is because the flow reading will basically showing the maximum flow of the vac unit and not the flow of the head itself. Ideally your vac source needs to be able to provide a minimum of 120% of your expected flow.
+~~There is a warning function within the code that warns you if you are approaching the limits of your vacuum source.~~ If your heads outflow your vac, then flow readings from higher valve lifts will all appear to be the the same. This is because the flow reading will basically showing the maximum flow of the vac unit and not the flow of the head itself. Ideally your vac source needs to be able to provide a minimum of 120% of your expected flow.
 
-You might also want to consider adding some form of vacuum bleed off so that you can bleed off excessive vacuum in the case of testing small or restrictive items.
+You might also want to consider adding some form of vacuum bleed off so that you can bleed off excessive vacuum in the case of testing small or restrictive items. Using a bleed valve will also allow you to dial in specific test depressions. Provided of course that your vacuum source generates enough vacuum to support this.
 
 If you want to flow higher numbers than a shop vac can produce, then you are probably looking at building your own vac source. This generally involves integrating multiple vacuum cleaner motors within a plenum box that can then be connected to the flow bench.
 
@@ -65,7 +65,7 @@ If you can find some, clear tube is the ultimate material. You can view the insi
 
 To ensure that the reference pressure used is constant between readings you can fit an air bleed to the vacuum pickup pipe. This allows you to  control a small opening to meter the amount of air bled into the system. Allowing air into the system will lower the reference pressure allowing you to dial it in to the desired value. You can create a simple air bleed by installing a tee piece with a capped-off end that has holes drilled around the edge. Rotating the cap exposes the holes.
 
-You can also use the fan speed output to control the fan speed using a VFD or other type of speed controller. There is also an automated air bleed output that you can use to operate a control valve to automatically meter the reference pressure. The air bleed can be used in conjunction with set fan speeds or several fans operated in sequence.
+You can also use the fan speed output to control the fan speed using a VFD or other type of speed controller. ~~There is also an automated air bleed output that you can use to operate a control valve to automatically meter the reference pressure.~~ <(V3) The air bleed can be used in conjunction with set fan speeds or several fans operated in sequence.
 
 ## Controls
 
