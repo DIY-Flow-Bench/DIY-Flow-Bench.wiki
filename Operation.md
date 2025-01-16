@@ -1,14 +1,14 @@
 Operation of the bench is relatively simple. 
 
-The WebUi shows the current status of the flow bench and provides the interface to control its operation. The webUI is split up into three main sections, the Dashboard, flow graph and the Configuration page.
+The WebUi shows the current status of the flow bench and provides the interface to control its operation. The webUI is split up into six main sections, the Dashboard, Flow graph, System Settings, Configuration, Pins and Mimic pages.
 
 ## Dashboard
 
-The dashboard shows the current sensor value readings
+The dashboard shows the current sensor value readings which are displayed in 'tiles'. 
 
 - Flow in cfm
-- Reference pressure in inches of water (in/aq)
-- Pitot pressure differential (in/aq)
+- Reference pressure in inches of water (in/h2o)
+- Pitot pressure differential (in/h2o)
 - Ambient temperature
 - Barometric pressure
 - Relative humidity
@@ -40,8 +40,6 @@ Clicking on the 'Data Tab' displays the Flow Graph. This is a graphical represen
 
 Currently this data is very basic, but it gives you an opportunity to visualise the flow characteristics of the object you are measuring across a range of lift values.
 
-Currently there is no way to natively export an image of the Lift Graph but you can take screen captures using 'screenshots' or whatever your device or operating system supports to manually compare to other traces.
-
 ### Lift Data Export
 To save the Lift Data to your local computer, click the 'Export' button. This will open a save dialog that will allow you to save the liftdata.json file to your local device.
 
@@ -49,14 +47,23 @@ The data is in JSON format which can easily be imported into Excel or other prog
 
 You can also access the liftdata.json file via the 'Configuration > Files' dialog.
 
+### Image
+To save an image of the lift data display clik on the 'Image' button. This will open a save dialog that will allow you to save the image file to your local device.
+
+## System Settings
+
+The system settings govern system operation and determine how your flow bench operates. The Systems settings page also contains calibration data and can be access via the 'Settings' link in the navigation bar of the GUI. MOre details can be viewed on the [Systems Settings](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/System-Settings) page
+
+
 ## Configuration
 
-The configuration page contains the configuration settings for the flow bench. Settings can be modified by typing directly into the relevant field. The updated values can then be saved using the save button.
+The hardware configuration page contains the hardware configuration settings for the flow bench. The flow bench configuration can be viewed and modified by visiting the hardware configuration page which can be accessed from the 'Hardware' link in the navigation bar of the GUI. More information on the [Configuration Page](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
 
-### File Manager
 
-The file manager dialog allows the user to view and edit the contents of the local file server, including downloading, deleting and uploading files
+### Pins
 
-### Status
+The pins page allows the user to view and edit the I/O configuration. More info can be found on the [Pins page](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
 
-The status dialog shows the current system status to the user. This is especially useful if you want to view what settings are set in the configuration file.
+### Mimic
+
+The mimic page shows the current system status to the user. This is especially useful if you want to view the settings whilst fault finding or performing tasks such as voltage or sensor calibration.
