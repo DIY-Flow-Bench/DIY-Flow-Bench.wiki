@@ -12,7 +12,7 @@ This section includes various settings related to the system configuration
 
 - **SD Card** : Enable or disable the SD card functionality
 - **Minimum Pressure Percent** : Not Currently Used
-- **Pipe Radius (ft)**: Value used for velocity calculations
+- **Pipe Radius (ft)**: Pipe diameter value used for velocity calculations
 
 ### Power Settings
 
