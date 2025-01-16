@@ -7,9 +7,29 @@ The flow bench configuration can be viewed and modified by visiting the hardware
 The Configuration is split up into a number of 'tiles', each of which contains data relating to a specific functional aspect of the hardware. Each one of these tiles is described below
 
 ### System Settings
+
+This section includes various settings related to the system configuration 
+
 - SD Card : Enable or disable
 - Minimum Pressure Percent : TBD
 - Pipe Radius (ft)
+
+### Power Settings
+
+This section contains settings related to the 3.3v and 5v power supply busses
+
+- Fixed 3.3V Value : Enabling this means that the code uses a fixed 3.3v reference value. Note that this value may differ from the actual supply reference obtained via the 3.3V Reference Pin. 
+- 3.3V Trim : This value is used to trim the reference value obtained from the 3.3v reference pin. This value should be set based on the actual 3.3v reference value measured on the PCB. For example if the 3.3v Reference value shown on the mimic page is 3.4v. The 3.3V Trim value should be set to -1.
+- Fixed 5V Value : Enabling this means that the code uses a fixed 5v reference value. Note that this value may differ from the actual supply reference obtained via the 3.3V Reference Pin. 
+- 5V Trim : This value is used to trim the reference value obtained from the 3.3v reference pin. This value should be set based on the actual 5v reference value measured on the PCB. For example if the 3.3v Reference value shown on the mimic page is 5.1v. The 5V Trim value should be set to -1.
+
+### BME Settings
+
+This section contains settings related to the BME sensor.
+
+- BME Type:
+- BME Address:
+
 
 
 
