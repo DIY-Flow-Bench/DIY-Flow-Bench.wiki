@@ -42,6 +42,6 @@ More detailed information on configuration and setup can be found in the Firmwar
 
 Official firmware releases are available via the [Releases](https://github.com/DeeEmm/DIY-Flow-Bench/releases) page and via the [Master](https://github.com/DeeEmm/DIY-Flow-Bench/tree/master) branch
 
-The current development code is available in the [DEV](https://github.com/DeeEmm/DIY-Flow-Bench/tree/DEV) branch. Please note that whilst the DEV branch may contain additional functionality and features that are not yet published into the Master branch. The DEV branch code is not validated and may contain issues / errors. 
+The current development code is available in the [DEV](https://github.com/DeeEmm/DIY-Flow-Bench/tree/DEV) branch. Please note that whilst the DEV branch may contain additional functionality and features that are not yet published into the Master branch. DEV code is not yet validated and may contain errors and / or performance issues. 
 
 For a production system we always recommend using the current official release. 
