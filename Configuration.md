@@ -1,6 +1,6 @@
 ## Configuring your flow bench
 
-The flow bench configuration can be viewed and modified by visiting the hardware configuration page which can be accessed by following the 'Hardware' link in the navigation bar of the GUI
+The flow bench configuration can be viewed and modified by visiting the hardware configuration page which can be accessed from the 'Hardware' link in the navigation bar of the GUI
 
 <img width="1225" alt="Screenshot 2025-01-16 at 5 01 14 pm" src="https://github.com/user-attachments/assets/ea429467-eee2-4ec1-9961-b285a11b6f39" />
 
