@@ -13,13 +13,13 @@ We've broken down the major items below with some notes on component selection
 
 ## MAF Sensor
 
-A note on MAF sensors. You will need a data-sheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish data-sheets for its sensors online, so they are a good choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. We do add sensor data from time-to-time as we come across it.
+A note on MAF sensors. If you are using a different MAF sensor from the recommended unit. You will need a data-sheet to be able to correctly set up your MAF sensor, or have access to a flow bench where you can map its characteristics. Bosch appear to publish data-sheets for its sensors online, so they are a good choice. Siemens however doesn't, so you will need to map the sensor using another flow bench or select a sensor that we already have data for. We do add sensor data from time-to-time as we come across it.
 
-MAFs sensors are integrated into the code using lookup tables. Each sensor has its own unique data file which can be found in the /mafData/ folder of the distribution. You will find an example file there that you can use to create your own from as well as a few sensors that we have either found data for or have mapped ourselves. This is the data you will need to populate from the sensors data sheet. Check the comments at the top of the data file to see whether the data has been validated.
+MAFs sensors are integrated into the code using a 6th order polynomial calculation and is calculated using a transfer function. Each sensor has its own unique set of coefficients which can be found in the mafData.h file of the distribution. The MAF coefficients are created using various python files included within the /tools folder. If you need help converting your MAF data, please create a post in the discussion forum.
 
 There's a number of online resources that list MAF sensor characteristics, some of these are listed in the reference information section.
 
-A good choice of sensor based on maximum flow is the sensor used with LS2 engines (AC Delco Part No. 92281162). This has a maximum flow of approximately 277cfm, which should be sufficient for most benches. This is also a sensor that we have OEM Data for. The datafile can be found in the mafData folder.
+A good choice of sensor based on maximum flow is the sensor used by the AUDI RD4 (Bosch Part No. 0280218067). This has a maximum flow of approximately 860cfm, which should be sufficient for most benches. This is also a sensor that we have OEM Data for. 
 
 
 ## ESP32
@@ -83,7 +83,7 @@ __Notes:__
 - Only one type of pressure sensor is required for each channel - two types are listed (items 3 & 11) (MPXV7007DP is recommended)
 - Mini blade fuse holder is for standard automotive blade fuses
 - Wires can be soldered direct to board instead of using molex headers
-- Parts are readily available and should be able to be substituted with generic parts
+- Parts are readily available and should be able to be substituted with equivalent generic parts
 
 **(Note: 1)** You only need to use one sensor type. The three different types listed in the BOM simply to allow three different footprints to be used. This allows the end user to select which type of sensor they want to use. 
 
@@ -103,12 +103,13 @@ The differential pressure sensor is used if you have an orifice, pitot or ventur
 
 The pitot sensor is simply a tool that allows you to connect a pitot probe and measure the pressure within the port to detect high and low flow areas. It is completely separate to the operation of the bench and is included just for convenience. It is not needed for the bench to be able to measure overall flow.
 
-So if you plan to use a MAF and want to view the results in cfm, then you only need the reference pressure sensor. The reference pressure sensor also allows you to set your reference pressure for each test, which ensures that you are using repeatable conditions. It also allows you to be able to carry out a leak down test, which should be an essential part of the job setup.
+So if you plan to use a MAF and want to view the results in cfm, then you only need the reference pressure sensor and BME sensor. The reference pressure sensor also allows you to set your reference pressure for each test, which ensures that you are using repeatable conditions. It also allows you to be able to carry out a leak down test, which should be an essential part of the job setup.
 
 
 
 ## Changelog
 
+- 16.01.25 - Updated to include changes to RC9 codebase
 - 01.11.24 - Added BOB component descriptions
 - 11.09.24 - New V2.3 PCB design and BOM finalised. PCBs ordered.
 - 23.09.22 - PCB V1 tested. Some missing nets. Final RC version will be released with the V2.1 codebase release
