@@ -60,10 +60,10 @@ The system settings govern system operation and determine how your flow bench op
 The hardware configuration page contains the hardware configuration settings for the flow bench. The flow bench configuration can be viewed and modified by visiting the hardware configuration page which can be accessed from the 'Hardware' link in the navigation bar of the GUI. More information on the [Configuration Page](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
 
 
-### Pins
+## Pins
 
 The pins page allows the user to view and edit the I/O configuration. More info can be found on the [Pins page](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
 
-### Mimic
+## Mimic
 
 The mimic page shows the current system status to the user. This is especially useful if you want to view the settings whilst fault finding or performing tasks such as voltage or sensor calibration.
