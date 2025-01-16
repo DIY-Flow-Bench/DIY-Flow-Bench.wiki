@@ -1,6 +1,6 @@
 ## Overview
 
-This page outlines each of the settings on the system settings page and provides an explanation on usage
+The system settings govern system operation and determine how your flow bench operates. The Systems settings page also contains calibration data and can be access via the 'Settings' link in the navbar
 
 
 ## Wifi Info
