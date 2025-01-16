@@ -20,7 +20,7 @@
 - [Installation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Installation)
 - [System Settings](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/System-Settings)
 - [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
-= [Pins](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
+- [Pins](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
 - [Customisation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Customisation)
 - [MAF Data Files](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data-Files)
 
