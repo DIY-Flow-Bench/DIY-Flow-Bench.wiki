@@ -1,6 +1,17 @@
 ## Configuring your flow bench
 
-The flow bench configuration is contained within the **configuration.json** file which is uploaded via GUI. The standard configuration file is set up for use with the DIY-Flow-Bench shield along with the recommended default MAF sensor, and should work without any modifications.
+The flow bench configuration can be viewed and modified by visiting the hardware configuration page which can be accessed by following the 'Hardware' link in the navigation bar of the GUI
+
+<img width="1225" alt="Screenshot 2025-01-16 at 5 01 14 pm" src="https://github.com/user-attachments/assets/ea429467-eee2-4ec1-9961-b285a11b6f39" />
+
+The Configuration is split up into a number of 'tiles', each of which contains data relating to a specific functional aspect of the hardware. Each one of these tiles is described below
+
+### System Settings
+- SD Card : Enable or disable
+- Minimum Pressure Percent : TBD
+- Pipe Radius (ft)
+
+
 
 To configure your flow bench for other sensor configurations you will need to change the settings in the configuration file. This sets up the system hardware and determines what kind of sensors and hardware you are using.
 
