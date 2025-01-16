@@ -42,7 +42,7 @@ The following table outlines the MAF data files included in the DIYFB project.
 | Siemens  | [5WK9605](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/SIEMENS_5WK9605.cpp)    | BMW M54B30   |          | 72mm     | Voltage | No        |
 | VDO      | [AFM-043](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/VDO_AFM_043.cpp)    | LS1          |          | 74mm     | Voltage | No        |
 
-NOTE: Sensors previously validated under pre RC9 versions of the codebase need to be converted and revalidated for use with firmware from version RC9 onwards. We will update the table above as each sensor is validated.
+_NOTE: Sensors previously validated under pre RC9 versions of the codebase need to be converted and revalidated for use with firmware from version RC9 onwards. We will update the table above as each sensor is validated._
 
 It is also possible to increase or decrease the effective range of a published sensor by changing the diameter of the MAF housing. This works with cartridge style MAF sensor inserts. The insert can be used in larger (or smaller) diameter ductwork and the new duct diameter entered into the DIYFB configuration. The firmware will then scale the flow data, allowing the MAF sensor to measure higher flow rates than the MAF could in its standard housing.
 
