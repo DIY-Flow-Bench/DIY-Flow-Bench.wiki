@@ -28,7 +28,7 @@ Shields will be available fully assembled or in kit form which includes the PCB 
 
 The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
 
-The following sensors are supported by I2C and are included on the shield:
+The following sensors are supported by I2C and provision is included on the shield:
 
 - BME280 Barometric pressure sensor
 - BME280 Temperature sensor
@@ -51,13 +51,17 @@ In addition to this the following circuits are provided
 - Serial input for API control (Serial0)
 - Serial input for external gauge (Serial1)
 
-It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap some of the existing the GPIO. You may therefore need to forfeit some other functionality to free up pins.
+It is also possible to use discrete analog inputs instead of the I2C BME / ADS devices. This allows for support of a variety of third party sensors. Using discrete inputs will require that you remap some of the existing GPIO. You may therefore need to forfeit some functionality to free up pins.
+
+It is however worth considering that the ESP32 only has a 12 bit analog to digital converter and so accuracy and resolution will be reduced if using discrete inputs instead of the recommended ADS1115 ADC (16 bit).
+
 
 ## Pin Mapping
 
-All Sensor configurations are provided for within the standard code and can be configured within a single configuration file.
+All Sensor configurations are provided for within the standard configuration. Custom pin mappings can easily be created by reassigning pins on the pin configuration page in the GUI...
 
-You can easily create your own custom pin configurations using the included pins.json file as a template. 
+<img width="1249" alt="Screenshot 2025-01-16 at 3 40 36 pm" src="https://github.com/user-attachments/assets/92a586f5-6f65-4e13-8bb9-d3c21994802d" />
+
 
 The following listing shows the pin mapping for the official shield
 
@@ -100,15 +104,6 @@ The following listing shows the pin mapping for the official shield
     "WEMOS_SPARE_PIN_1": 99
 }
            
-```
-
-The template acts as an override, so you only need to include the values that you want to override. For example:
-
-```
-{
-    "VAC_BANK_1_PIN" : 13
-}
-```
 
 
 ## Terminal Schedule
