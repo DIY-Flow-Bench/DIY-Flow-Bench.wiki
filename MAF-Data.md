@@ -85,3 +85,9 @@ OEM housing area : Installed housing area
 This will work for both larger and smaller than original MAF housings
 
 If either value is set to zero or the two values are the same the calculation is not performed and the original MAF flow data is used. This means that the scaling is only applied if the original diameter is listed in the MAF Data file AND a positive non-standard diameter is entered into the GUI. 
+
+## Further help
+
+For help and assistance converting or including MAF data, please post in the official discussion thread.
+
+https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51
