@@ -10,9 +10,7 @@ or simplified...
 flow (kg/h) = a + bx + cx^2 + dx^3 + ex^4 + fx^5 + gx^6
 ```
 
-Where: 
-a-g are the coefficients
-x is the sensor voltage
+Where: a-g are the coefficients and x is the sensor voltage
 
 
 The coefficients used in the calculation above can be derived from a MAF lookup table. The MAF lookup table comprises of a table of values in the following format:
