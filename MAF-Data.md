@@ -88,6 +88,4 @@ If either value is set to zero or the two values are the same the calculation is
 
 ## Further help
 
-For help and assistance converting or including MAF data, please post in the official discussion thread.
-
-https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51
+For help and assistance converting or including MAF data, please post in the [official discussion thread](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51)
