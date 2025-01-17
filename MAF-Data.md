@@ -1,23 +1,42 @@
-MAF sensor data is handled by a 6th order polynomial calculation. This is implemented within the code using a transfer function. In order for the transfer function to work it must be provided with the 6th order coefficients. These coefficients can be derived from the MAF lookup table.
+When using thee MAF sensor to measure flow the mass flow data is calculated by using a 6th order polynomial calculation. This is implemented within the code using a transfer function. In order for the transfer function to work it must be provided with the 6 polynomial coefficients. 
 
-The MAF lookup table comprises of a table of values in **millivolt : mass flow (KG/h)** format. This table can then be used to calculate the coefficients.
+```
+flowRateKGH = config.mafCoeff0 + (config.mafCoeff1 * mafMilliVolts) + (config.mafCoeff2 * pow(mafMilliVolts, 2)) + (config.mafCoeff3 * pow(mafMilliVolts, 3)) + (config.mafCoeff4 * pow(mafMilliVolts, 4)) + (config.mafCoeff5 * pow(mafMilliVolts, 5)) + (config.mafCoeff6 * pow(mafMilliVolts, 6));
+```
+
+or simplified...
+
+```
+flow (kg/h) = a + bx + cx^2 + dx^3 + ex^4 + fx^5 + gx^6
+```
+
+Where: 
+a-g are the coefficients
+x is the sensor voltage
+
+
+The coefficients used in the calculation above can be derived from a MAF lookup table. The MAF lookup table comprises of a table of values in the following format:
+
+```
+millivolt : mass flow (KG/h)
+``` 
 
 
 ### Adding a MAF sensor
 
-To add support for an additional MAF sensor the sensor data needs to be added to the MafData class. The following data is required.
+All MAF data is stored within the MafData class within MafData.h To add support for an additional MAF sensor the following data is required.
 
 - MAF Manufacturer and part number
 - MAF Output type (voltage / frequency) NOTE only voltage currently supported.
 - MAF coefficients or a valid MAF data table that can be used to generate the coefficients
 - Original MAF diameter
 - Maximum flow value in kg/h
-- Discussion thread URL
+- Discussion thread URL (https://github.com/DeeEmm/DIY-Flow-Bench/discussions)
 
 
 ### Data Scaling
 
-If you are scaling your output from OEM datasheets you may need to translate the output from lbs/hr into kg/hr. To convert from lbs/h to kg/h you can use the following formula:
+If you are scaling your output from OEM data sheets you may need to translate the output from lbs/hr into kg/hr. To convert from lbs/h to kg/h you can use the following formula:
 
 `1 kg/h = 2.20462 lb/h`
 
