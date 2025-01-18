@@ -50,13 +50,19 @@ You may also need to convert from volts to millivolts:
 
 Once you have created your data file, the mafTransferFunctionGenerator.py file, which can be found in the tools folder can be used to generate the coefficients. The MAF Data must be placed in a file called mafData.json within the tools folder and it must be in JSON format. 
 
+<img width="776" alt="Screenshot BOSCH_0280218067" src="https://github.com/user-attachments/assets/3cc60a81-cf54-47f0-8b2c-988ccb09b4f8" />
+
 When you run the mafTransferFunctionGenerator.py file, the generated coefficients will be displayed in the terminal and a transfer function graph will be generated that plots the transfer function data against the generated values in the mafData.json file. 
+
+![BOSCH_0280218067](https://github.com/user-attachments/assets/8146f16d-999d-43ab-8cb3-9c962d722d05)
+
+Not the R value - this is an indication of the match to the source data. 1 = perfect match.
 
 Once you have the required data you can ad dit to the MafData class in mafdata.h
 
-Please also create a discussion thread in the forums for the MAF file and post your data.
+Please also create a discussion thread in the forums for the MAF file and post your data. You can then use this URL when you add the data to the MafData class. The 'Info' icon in the GUI next to the MAF name links directly to this url.
 
-Further discussions on MAF data file creation can be found in the forums - https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51
+Further help / discussions on MAF data file creation can be found in the forums - https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51
 
 ## Frequency Based MAF sensors
 
