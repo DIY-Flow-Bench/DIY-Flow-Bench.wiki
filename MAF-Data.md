@@ -56,11 +56,13 @@ When you run the mafTransferFunctionGenerator.py file, the generated coefficient
 
 ![BOSCH_0280218067](https://github.com/user-attachments/assets/8146f16d-999d-43ab-8cb3-9c962d722d05)
 
+
 Note the R value - this is an indication of the match to the source data. 1 = perfect match.
 
 Once you have the required data you can add it to the MafData class in mafdata.h
 
 Please also create a discussion thread in the forums for the MAF file and post your data. You can then use this URL when you add the data to the MafData class. The 'Info' icon in the GUI next to the MAF name links directly to this url, so that anyone using your MAF in the future can get help / submit discussions by following this link.
+
 
 <img width="450" alt="Screenshot 2025-01-18 at 1 18 22 pm" src="https://github.com/user-attachments/assets/baefafd0-672c-4b14-b8b7-d1c1215195fa" />
 
