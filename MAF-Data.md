@@ -58,9 +58,9 @@ When you run the mafTransferFunctionGenerator.py file, the generated coefficient
 
 Note the R value - this is an indication of the match to the source data. 1 = perfect match.
 
-Once you have the required data you can ad dit to the MafData class in mafdata.h
+Once you have the required data you can add it to the MafData class in mafdata.h
 
-Please also create a discussion thread in the forums for the MAF file and post your data. You can then use this URL when you add the data to the MafData class. The 'Info' icon in the GUI next to the MAF name links directly to this url.
+Please also create a discussion thread in the forums for the MAF file and post your data. You can then use this URL when you add the data to the MafData class. The 'Info' icon in the GUI next to the MAF name links directly to this url, so that anyone using your MAF in the future can get help / submit discussions by following this link.
 
 Further help / discussions on MAF data file creation can be found in the forums - https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51
 
