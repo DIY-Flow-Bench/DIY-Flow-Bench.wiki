@@ -61,10 +61,9 @@ Note the R value - this is an indication of the match to the source data. 1 = pe
 
 Once you have the required data you can add it to the MafData class in mafdata.h
 
-Please also create a discussion thread in the forums for the MAF file and post your data. You can then use this URL when you add the data to the MafData class. The 'Info' icon in the GUI next to the MAF name links directly to this url, so that anyone using your MAF in the future can get help / submit discussions by following this link.
-
-
 <img width="450" alt="Screenshot 2025-01-18 at 1 18 22 pm" src="https://github.com/user-attachments/assets/baefafd0-672c-4b14-b8b7-d1c1215195fa" />
+
+Please also create a discussion thread in the forums for the MAF file and post your data. You can then use this URL when you add the data to the MafData class. The 'Info' icon in the GUI next to the MAF name links directly to this url, so that anyone using your MAF in the future can get help / submit discussions by following this link.
 
 Further help / discussions on MAF data file creation can be found in the forums - https://github.com/DeeEmm/DIY-Flow-Bench/discussions/51
 
