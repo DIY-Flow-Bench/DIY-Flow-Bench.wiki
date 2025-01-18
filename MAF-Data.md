@@ -41,6 +41,7 @@ If you are scaling your output from OEM data sheets you may need to translate th
 Other conversions that you may need to undertake are
 
 `1 mg/s = 0.0036 kg/h`
+`1 g/m = 0.06 kg/h`
 
 You may also need to convert from volts to millivolts:
 
