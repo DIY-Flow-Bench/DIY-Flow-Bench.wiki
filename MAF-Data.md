@@ -56,7 +56,7 @@ When you run the mafTransferFunctionGenerator.py file, the generated coefficient
 
 ![BOSCH_0280218067](https://github.com/user-attachments/assets/8146f16d-999d-43ab-8cb3-9c962d722d05)
 
-Not the R value - this is an indication of the match to the source data. 1 = perfect match.
+Note the R value - this is an indication of the match to the source data. 1 = perfect match.
 
 Once you have the required data you can ad dit to the MafData class in mafdata.h
 
