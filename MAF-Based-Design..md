@@ -2,7 +2,7 @@
 
 <img width="1645" alt="Screen Shot 2021-09-22 at 6 00 54 pm" src="https://user-images.githubusercontent.com/3038710/134311851-f4882079-6473-4f63-aec1-3a762708afdc.png">
 
-You may think that simply wiring up a MAF to an arduino and installing it in a length of pipe is all that you need to do, in a way it is, but there are some caveats to doing this. To get the best results, i.e. the most accurate and repeatable results, you need to consider how the air flows inside your flow bench and design your bench so that the MAF sensor is not influenced by disruptions to the airflow. 
+You may think that simply wiring up a MAF to an arduino and installing it in a length of pipe is all that you need to do. In a way it is, but there are some caveats to doing this. To get the best results, i.e. the most accurate and repeatable results, you need to consider how the air flows inside your flow bench and design your bench so that the MAF sensor is not influenced by disruptions to the airflow. 
 
 Depending on what type of MAF sensor you are using you may need to increase the length of straight tube before and after the MAF. This is to prevent turbulence affecting the measurement. This is not an issue with slot style MAF sensors due to the way that they work, but can be an issue with regular MAF sensors. Generally most sensors integrate some form of honeycomb air straightener to reduce this turbulence prior to measurement. Some newer sensors are designed in a way that minimises the affect of turbulence on the reading.
 
