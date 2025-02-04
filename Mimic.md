@@ -18,7 +18,7 @@ In addition to the sensor values there is additional system data that is helpful
 - **Ref Press(pRef):** Reference pressure sensor voltage
 - **Diff Press (pDiff):** Differential pressure sensor voltage
 - **Pitot Sensor:** Pitot sensor voltage
--** 3.3v Reference:** 3.3v system bus voltage
+- **3.3v Reference:** 3.3v system bus voltage
 - **5v Reference:** 5v system bus voltage
 
 ### Flow Values
