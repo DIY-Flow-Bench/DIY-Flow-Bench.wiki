@@ -2,8 +2,6 @@ The DIYFB project has been developed to provide a fully featured flow bench that
 
 The list below outlines the specifications and current feature set 
 
-## General Accuracy
-
 ## Measurement Units
 
 ## Supported Measurement Standards
@@ -15,3 +13,5 @@ The list below outlines the specifications and current feature set
 ## Calibration Schema
 
 ## Integrated Tools
+
+## General Accuracy
