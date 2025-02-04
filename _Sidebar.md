@@ -21,6 +21,7 @@
 - [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
 - [Pins](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
 - [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibration)
+- [Mimic](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Mimic)
 - [MAF Data](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data)
 
 ## Operation
