@@ -20,10 +20,11 @@
 - [System Settings](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/System-Settings)
 - [Configuration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Configuration)
 - [Pins](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
+- [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibration)
 - [MAF Data](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data)
 
 ## Operation
-- [Calibration](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibration)
+- [Calibrating](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibrating)
 - [Operation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Operation)
 
 
