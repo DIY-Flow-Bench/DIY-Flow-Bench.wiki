@@ -4,7 +4,7 @@
 
 The DIY Flow Bench is a basic system to measure and display volumetric air flow. The aim of the project is to provide an affordable and easy to build flow bench from readily available components that generates results comparable with a commercial unit. We also have some features planned that exceed the capabilities of current commercial benches.
 
-<img width="2305" alt="DIY Flow Bench GUI" src="https://github.com/user-attachments/assets/58044a51-a799-41ac-97a0-578bb775d9a5">
+<img width="1685" alt="Screenshot 2025-02-05 at 9 25 02 am" src="https://github.com/user-attachments/assets/292fc2ce-8127-414c-bd53-92f48974e900" />
 
 
 The project is based around a standard automotive Mass Air Flow sensor and ESP32 programmable processor. Support for orifice style benches is also included, with support for and pitot and venturi benches underway. Data is displayed via a web browser interface that can be accessed via WiFi using a computer or tablet. Data can also be accessed via third party systems and apps using a serial API.
