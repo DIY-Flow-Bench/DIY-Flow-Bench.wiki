@@ -31,6 +31,6 @@ The Calibrate buttons allow you to undertake a flow offset calibration and leak 
 NOTE: Before using these, please read the [Calibrating you bench](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibrating) section for detailed step-by-step instructions on calibrating your flow bench. Once you are familiar with the correct procedures you can use the abbreviated sequence below.
 
 - Manually zero all offsets in the red box
-- Baseline Leak Test - Seal the test surface. This measures the amount of leakage in the system. You will need to manually enter this value.
-- Flow offset calibration - Place the test orifice on the test surface. This measures the difference between the calibration plate value and the measured value. The differnece is stored as an offset.
-- Leak test offset - Mount the test piece - This measures the amount of leakage in the test object. 
+- Baseline Leak Test - (Seal the test surface) This measures the amount of leakage in the system. You will need to manually enter this value.
+- Flow offset calibration - (Place the test orifice on the test surface) This measures the difference between the calibration plate value and the measured value. The difference is stored as an offset.
+- Leak test offset - (Mount the test piece) This measures the amount of leakage in the test object. 
