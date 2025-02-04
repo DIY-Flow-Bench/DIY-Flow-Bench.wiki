@@ -16,16 +16,16 @@ Here is a good general design which will fit in a 900mm tall bench (as shown in 
 
 From top to bottom
 
-- Use the same diameter pipe as your MAF. This is 100mm in / 90mm out for the LS1 MAF
+- Use the same diameter pipe as your MAF. 
 - 400mm long 100mm section between MAF sensor and the test piece
 - Rubber connector
-- LS2 MAF sensor
+- MAF sensor
 - Rubber connector
 - 300mm long 90mm section between MAF sensor and Vac source
 - Adding a 90 degree fitting before the vac source will help remove turbulence / vortices 
 - Eccentric reducer into long 50mm section connected to a high powered Shop-Vac unit
 
-NOTE: Using a slot style MAF requires a single length of any diameter tube. The published MAF flow data can be transposed for other pipe diameters.
+NOTE: Using a slot style MAF requires a single length of any diameter tube. The published MAF flow data can be transposed for other pipe diameters automatically within the software.  
 
 Of course you can get much more fancy than this, but it is a quick and easy bench to build and will give you reasonable results. The main limiting factor is the vacuum source
 
@@ -33,11 +33,11 @@ Of course you can get much more fancy than this, but it is a quick and easy benc
 
 In its simplest form you can use a regular shop vac as your vacuum source. This does have some limitations as it will only flow a finite amount of air. 
 
-~~There is a warning function within the code that warns you if you are approaching the limits of your vacuum source.~~ If your heads outflow your vac, then flow readings from higher valve lifts will all appear to be the the same. This is because the flow reading will basically showing the maximum flow of the vac unit and not the flow of the head itself. Ideally your vac source needs to be able to provide a minimum of 120% of your expected flow.
+If your heads outflow your vac, then flow readings from higher valve lifts will all appear to be the the same. This is because the flow reading will basically showing the maximum flow of the vac unit and not the flow of the head itself. Ideally your vac source needs to be able to provide a minimum of 120% of your expected flow.
 
 You might also want to consider adding some form of vacuum bleed off so that you can bleed off excessive vacuum in the case of testing small or restrictive items. Using a bleed valve will also allow you to dial in specific test depressions. Provided of course that your vacuum source generates enough vacuum to support this.
 
-If you want to flow higher numbers than a shop vac can produce, then you are probably looking at building your own vac source. This generally involves integrating multiple vacuum cleaner motors within a plenum box that can then be connected to the flow bench.
+If you want to flow higher numbers than a shop vac can produce, then you are probably looking at building your own vac source. This generally involves integrating multiple vacuum cleaner motors within a plenum box that can then be connected to the flow bench. The [Vac Motor Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Vacuum-Motor-Selection) section helps you to determine what motors you will need and how many.
 
 ## Exhaust port testing
 
@@ -71,4 +71,4 @@ You can also use the fan speed output to control the fan speed using a VFD or ot
 
 The WebUI currently provides basic on/off controls for the bench. The ESP32 GPIO's can be used with a relay module to control the power to your vac motors.
 
-Future updates will include batch fan control as well as VFD fan speed control
+Future updates will include batch fan control as well as VFD fan speed and PWM bleed valve control
