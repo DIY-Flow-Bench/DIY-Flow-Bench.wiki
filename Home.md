@@ -40,7 +40,7 @@ The physical flow bench design is very much user-oriented and will largely be dr
 
 However, if you want something a little better you can easily improve on this design by using a larger or multiple vac sources and more complicated bench design employing plenum chambers and reference orifices. There are many such designs available in printed publications and online. 
 
-A good place to start is our [Technical reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Reference-Information) section where we have captured some web based info including basic bench designs that should help you get started.
+A good place to start researching improved bench designs is our [Technical reference](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Reference-Information) section where we have captured some web based info including basic bench designs that should help you get started.
 
 We also have a [discussion forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions) where you can ask questions or read through previous discussion threads.
 
