@@ -24,8 +24,8 @@
 - [MAF Data](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Data)
 
 ## Operation
-- [Calibrating](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibrating)
-- [Operation](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Operation)
+- [Calibrating your Bench](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Calibrating)
+- [Operating your Bench](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Operation)
 
 
 ## Technical
