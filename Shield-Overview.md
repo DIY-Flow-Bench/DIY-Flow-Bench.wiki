@@ -63,7 +63,7 @@ All Sensor configurations are provided for within the standard configuration. Cu
 <img width="1249" alt="Screenshot 2025-01-16 at 3 40 36 pm" src="https://github.com/user-attachments/assets/92a586f5-6f65-4e13-8bb9-d3c21994802d" />
 
 
-The following listing shows the pin mapping for the official shield
+The following listing shows the pin mapping for the official DIYFB shield.
 
 
 ```
@@ -77,21 +77,21 @@ The following listing shows the pin mapping for the official shield
  "AVO_DIR_PIN" : 33
  "FLOW_VALVE_STEP_PIN" : 27
  "FLOW_VALVE_DIR_PIN" : 4
- "VCC_3V3_PIN" : 99
+ "VCC_3V3_PIN" : -1
  "VCC_5V_PIN" : 2
  "SPEED_SENSOR_PIN" : 15
- "SWIRL_ENCODER_PIN_A" : 99
- "SWIRL_ENCODER_PIN_B" : 99
+ "SWIRL_ENCODER_PIN_A" : -1
+ "SWIRL_ENCODER_PIN_B" : -1
  "ORIFICE_BCD_BIT1_PIN" : 34
  "ORIFICE_BCD_BIT2_PIN" : 36
  "ORIFICE_BCD_BIT3_PIN" : 39
  "MAF_PIN" : 99
- "REF_PRESSURE_PIN" : 99
- "DIFF_PRESSURE_PIN" : 99
- "PITOT_PIN" : 99
- "TEMPERATURE_PIN" : 99
- "REF_BARO_PIN" : 99
- "HUMIDITY_PIN" : 99
+ "REF_PRESSURE_PIN" : -1
+ "DIFF_PRESSURE_PIN" : -1
+ "PITOT_PIN" : -1
+ "TEMPERATURE_PIN" : -1
+ "REF_BARO_PIN" : -1
+ "HUMIDITY_PIN" : -1
  "SERIAL2_TX_PIN" :16
  "SERIAL2_RX_PIN" :17
  "SDA_PIN" : 21
@@ -100,9 +100,11 @@ The following listing shows the pin mapping for the official shield
  "SD_MOSI_PIN" : 23
  "SD_MISO_PIN" : 19             
  "SD_SCK_PIN" : 18
- "WEMOS_SPARE_PIN_1": 99
+ "WEMOS_SPARE_PIN_1": -1
  
 ```          
+
+Note values set to '-1' indicate that the pin is disabled.
 
 
 ## Terminal Schedule
