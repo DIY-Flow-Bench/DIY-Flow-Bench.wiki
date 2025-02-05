@@ -1,8 +1,10 @@
 I/O configuration can be set on the pins page of the GUI. This allows custom I/O configuration and non-standard ESP32 boards to be used. Pins can be set by manually typing the value into the input box or by using the +/- buttons.
 
-Setting the value to '-1' will disable the function.
+By default all of the pins are set to a value of '-1'. Setting the value to '-1' will disable the function.
 
 <img width="1221" alt="Screenshot 2025-01-16 at 11 11 58 pm" src="https://github.com/user-attachments/assets/fa53bf64-e9d1-4ab0-b92f-47ba94d8a602" />
+
+The image above shows the default settings for the DIYFB shield
 
 A description of each pin function is given below
 
