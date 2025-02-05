@@ -104,7 +104,9 @@ The following listing shows the pin mapping for the official DIYFB shield.
  
 ```          
 
-Note values set to '-1' indicate that the pin is disabled.
+Note values set to '-1' indicate that the pin is disabled. 
+
+A more in depth explanation of the purpose of each pin can be found on the [Pins Page](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pins)
 
 
 ## Terminal Schedule
