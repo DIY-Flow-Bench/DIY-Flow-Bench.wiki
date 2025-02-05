@@ -63,17 +63,7 @@ Pin designation for Sensor inputs. Note, if using the ADC and BME devices, there
 - **SD CS Pin**: Disabled
 - **SD MOSI Pin**: Disabled
 - **SD MISO Pin**: Disabled
-- **SD SCK Pin**:
-
-
-
-
-
-
-
-
-
-
+- **SD SCK Pin**: Disabled
 
 
 It should be noted that the ESP32 has some I/O pins that have reserved functions and setting these reserved pins to some I/O types can result in system errors. If you suspect that you have incorrectly set a pin and your ESP32 is unresponsive or slow. You can check the serial monitor to see whether this has caused a kernel panic or other fault.
