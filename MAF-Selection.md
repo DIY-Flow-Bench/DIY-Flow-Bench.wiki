@@ -18,7 +18,7 @@ So it is a good idea to research your MAF sensor before procuring it, as just ge
 
 It should also be noted that calculating MAF mapping from OBD2 data is not accurate. The intake systems in cars are very restrictive and highly influence the results, such that unless you use the entire intake system in your bench, the MAF will read completely differently from the published / measured data.
 
-MAF selection should also be relative to what you plan to test. There is no point in choosing the Bosch 0280218067 MAF with a max flow of 884cfm, if the largest thing you will flow test only flows 15-20cfm. This would mean that you are only using 5% of the overall range of the MAF, which reduces accuracy as the resolution of the system is massively reduced.
+MAF selection should also be relative to what you plan to test. There is no point in choosing the Bosch 0280218067 MAF with a max flow of 884cfm, if the largest thing you will flow test only flows 15-20cfm. This would mean that you are only using 5% of the overall range of the MAF, which impacts accuracy as the resolution of the system is massively reduced.
 
 So when choosing your MAF, consider the max flow rate that you may need to measure and then size the system accordingly, 
 
