@@ -1,15 +1,3 @@
-## Getting the right components
-
-If you want to build your own shield, selection of the components you use to build your bench is the most important aspect of ensuring that your build goes smoothly, or in some cases even works at all. Not all MAF sensors are made equal and not all MAF sensors have published flow characteristic data that you can use to set up your MAF sensor within the code.
-
-For ease of creation we recommend using one of the default sensors as the data for these are already included in the code. The AUSI RS4 sensor (BOSCH_0280218067) is a good choice as it has a maximum flow value of over 800cfm and validated flow data.
-
-If for some reason you cannot use the standard sensors, or just want to use something different, then you will find the following information useful.
-
-
-
-
-
 ## Selecting a Swirl Encoder
 
 The Swirl Encoder is a two channel quadrature encoder. Any voltage compatible (3.3v) encoder should be suitable. It should also be possible to use 5v encoders if the signals are level shifted down to 3.3v. 
