@@ -25,18 +25,20 @@ So when choosing your MAF, consider the max flow rate that you may need to measu
 The following table outlines the MAF data files included in the DIYFB project.
 
 
-MAF | Part Number | Application | Max Flow | Diameter | Type | Tested | Validated
--- | -- | -- | -- | -- | -- | -- | --
-AC Delco | 92281162 | LS2 | 1607 | 94 | Voltage | No | No
-Bosch | 280218067 | Audi RS4 | 1805 | 82 | Voltage | Yes | No
-Delphi | AF10118 | 5.0 Explorer | 491 | 70 | Voltage | Yes | No
-Bosch | 280002421 | Kia Sportage | 1000 | 82 | Voltage | Yes | No
-Bosch | 280218008 | Volvo S80 | 850 | 78 | Voltage | Yes | No
-Bosch | 280217531 | Alfa 156 | 640 | 71 | Voltage | Yes | No
-Bosch | 280218019 | Fiat Bravo | 480 | 62 | Voltage | Yes | No
-Bosch | 280217123 | OPEL Corsa | 370 | 50 | Voltage | Yes | No
-Bosch | 280218038 | Audi S4 B5 | 658 | 73 | Voltage | No | No
-VDO | 5WK96132Z | BMW   M54B30 | 1024 | 72 | Voltage | No | No
+
+
+MAF | Part Number | Application | Flow KG/h | Flow CFM | Diameter | Type | Tested | Validated
+-- | -- | -- | -- | -- | -- | -- | -- | --
+AC Delco | 92281162 | LS2 | 1607 | 788 | 94 | Voltage | No | No
+Bosch | 280218067 | Ausi RS4 | 1805 | 885 | 82 | Voltage | Yes | No
+Delphi | AF10118 | 5.0 Explorer | 491 | 241 | 70 | Voltage | Yes | No
+Bosch | 280002421 | Kia Sportage | 1000 | 490 | 82 | Voltage | Yes | No
+Bosch | 280218008 | Volvo S80 | 850 | 417 | 78 | Voltage | Yes | No
+Bosch | 280217531 | Alfa 156 | 640 | 314 | 71 | Voltage | Yes | No
+Bosch | 280218019 | Fiat Bravo | 480 | 235 | 62 | Voltage | Yes | No
+Bosch | 280217123 | OPEL Corsa | 370 | 181 | 50 | Voltage | Yes | No
+Bosch | 280218038 | Audi S4 B5 | 658 | 322 | 73 | Voltage | No | No
+VDO | 5WK96132Z | BMW   M54B30 | 1024 | 502 | 72 | Voltage | No | No
 
 
 
