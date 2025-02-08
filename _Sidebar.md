@@ -8,6 +8,7 @@
 
 ## Sensor Selection
 - [Component Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Component-selection)
+- [MAF Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Selection)
 
 ## Shield Design
 - [Overview](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/shield-overview)
