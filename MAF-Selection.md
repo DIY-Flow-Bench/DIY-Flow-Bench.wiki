@@ -24,15 +24,21 @@ So when choosing your MAF, consider the max flow rate that you may need to measu
 
 The following table outlines the MAF data files included in the DIYFB project.
 
-| MAF      | Part No.   | Application  | Max Flow | Diameter | Type    | Validated |
-|----------|------------|--------------|----------|----------|---------|-----------|
-| AC Delco | [92281162](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/ACDELCO_92281162.cpp)   | LS2          | 283cfm   | 94mm     | Voltage | No       |
-| AC Delco | [19330122](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/ACDELCO_19330122.cpp)   | Z06          |          | 85mm     | Voltage | No        |
-| Bosch    | [0280218067](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/BOSCH_0280218067.cpp) | Audi RS4     | 884cfm   | 82mm     | Voltage | Yes       |
-| Delphi   | [AF10058](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/DELPHI_AF10058.cpp)    | LS2          | 283cfm   | 94mm     | Voltage | No       |
-| Delphi   | [AF10118](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/DELPHI_AF10118.cpp)   | 5.0 Explorer |          | 70mm     | Voltage | No        |
-| Siemens  | [5WK9605](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/SIEMENS_5WK9605.cpp)    | BMW M54B30   |          | 72mm     | Voltage | No        |
-| VDO      | [AFM-043](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/ESP32/DIY-Flow-Bench/mafData/VDO_AFM_043.cpp)    | LS1          |          | 74mm     | Voltage | No        |
+
+MAF | Part Number | Application | Max Flow | Diameter | Type | Tested | Validated
+-- | -- | -- | -- | -- | -- | -- | --
+AC Delco | 92281162 | LS2 | 1607 | 94 | Voltage | No | No
+Bosch | 280218067 | Audi RS4 | 1805 | 82 | Voltage | Yes | No
+Delphi | AF10118 | 5.0 Explorer | 491 | 70 | Voltage | Yes | No
+Bosch | 280002421 | Kia Sportage | 1000 | 82 | Voltage | Yes | No
+Bosch | 280218008 | Volvo S80 | 850 | 78 | Voltage | Yes | No
+Bosch | 280217531 | Alfa 156 | 640 | 71 | Voltage | Yes | No
+Bosch | 280218019 | Fiat Bravo | 480 | 62 | Voltage | Yes | No
+Bosch | 280217123 | OPEL Corsa | 370 | 50 | Voltage | Yes | No
+Bosch | 280218038 | Audi S4 B5 | 658 | 73 | Voltage | No | No
+VDO | 5WK96132Z | BMW   M54B30 | 1024 | 72 | Voltage | No | No
+
+
 
 _NOTE: Sensors previously validated under pre RC9 versions of the codebase need to be converted and revalidated for use with firmware from version RC9 onwards. We will update the table above as each sensor is validated._
 
