@@ -18,30 +18,32 @@ So it is a good idea to research your MAF sensor before procuring it, as just ge
 
 It should also be noted that calculating MAF mapping from OBD2 data is not accurate. The intake systems in cars are very restrictive and highly influence the results, such that unless you use the entire intake system in your bench, the MAF will read completely differently from the published / measured data.
 
-MAF selection should also be relative to what you plan to test. There is no point in choosing the Bosch 0280218067 MAF with a max flow of 884cfm, if the largest thing you will flow test only flows 15-20cfm. This would mean that you are only using 5% of the overall range of the MAF, which impacts accuracy as the resolution of the system is massively reduced.
+MAF selection should also be relative to what you plan to test. There is no point in choosing the Bosch 0280218067 MAF with a max flow of 885cfm, if the largest thing you will flow test only flows 15-20cfm. This would mean that you are only using 5% of the overall range of the MAF, which impacts accuracy as the resolution of the system is massively reduced.
 
 So when choosing your MAF, consider the max flow rate that you may need to measure and then size the system accordingly, 
 
-The following table outlines the MAF data files included in the DIYFB project.
+The following table outlines the MAF sensors currently supported by the DIYFB project.
 
 
 
 
-MAF | Part Number | Application | Flow KG/h | Flow CFM | Diameter | Type | Tested | Validated
--- | -- | -- | -- | -- | -- | -- | -- | --
-AC Delco | 92281162 | LS2 | 1607 | 788 | 94 | Voltage | No | No
-Bosch | 280218067 | Ausi RS4 | 1805 | 885 | 82 | Voltage | Yes | No
-Delphi | AF10118 | 5.0 Explorer | 491 | 241 | 70 | Voltage | Yes | No
-Bosch | 280002421 | Kia Sportage | 1000 | 490 | 82 | Voltage | Yes | No
-Bosch | 280218008 | Volvo S80 | 850 | 417 | 78 | Voltage | Yes | No
-Bosch | 280217531 | Alfa 156 | 640 | 314 | 71 | Voltage | Yes | No
-Bosch | 280218019 | Fiat Bravo | 480 | 235 | 62 | Voltage | Yes | No
-Bosch | 280217123 | OPEL Corsa | 370 | 181 | 50 | Voltage | Yes | No
-Bosch | 280218038 | Audi S4 B5 | 658 | 322 | 73 | Voltage | No | No
-VDO | 5WK96132Z | BMW   M54B30 | 1024 | 502 | 72 | Voltage | No | No
+MAF | Part Number | Application | Flow KG/h | Flow CFM | Diameter | Type | Tested | Validated | Link
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+AC Delco | 92281162 | LS2 | 1607 | 788 | 94 | Voltage | No | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/142)
+Bosch | 280218067 | Ausi RS4 | 1805 | 885 | 82 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/138)
+Delphi | AF10118 | 5.0 Explorer | 491 | 241 | 70 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/319)
+Bosch | 280002421 | Kia Sportage | 1000 | 490 | 82 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/339)
+Bosch | 280218008 | Volvo S80 | 850 | 417 | 78 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/346)
+Bosch | 280217531 | Alfa 156 | 640 | 314 | 71 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/347)
+Bosch | 280218019 | Fiat Bravo | 480 | 235 | 62 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/348)
+Bosch | 280217123 | OPEL Corsa | 370 | 181 | 50 | Voltage | Yes | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/349)
+Bosch | 280218038 | Audi S4 B5 | 658 | 322 | 73 | Voltage | No | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/357)
+VDO | 5WK96132Z | BMW   M54B30 | 1024 | 502 | 72 | Voltage | No | No | [Forum](https://github.com/DeeEmm/DIY-Flow-Bench/discussions/141)
 
 
 
 _NOTE: Sensors previously validated under pre RC9 versions of the codebase need to be converted and revalidated for use with firmware from version RC9 onwards. We will update the table above as each sensor is validated._
+
+Additional sensors can easily be added if flow data is available. Check out the individual sensor discussions to see what data is required.
 
 It is also possible to increase or decrease the effective range of a published sensor by changing the diameter of the MAF housing. This works with cartridge style MAF sensor inserts. The insert can be used in larger (or smaller) diameter ductwork and the new duct diameter entered into the DIYFB configuration. The firmware will then scale the flow data, allowing the MAF sensor to measure higher flow rates than the MAF could in its standard housing.
