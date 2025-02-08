@@ -9,7 +9,7 @@
 ## Sensor Selection
 - [MAF Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/MAF-Selection)
 - [Pressure Sensor Choice](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Pressure-Sensor-Choice)
-- [Environmental Sensor Selection)](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Environmental-Sensor-Selection)
+- [Environmental Sensor Selection](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Environmental-Sensor-Selection)
 - [Swirl Encoder](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Swirl-Encoder)
 
 ## Shield Design
