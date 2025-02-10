@@ -18,6 +18,8 @@ Binaries can be uploaded to the ESP32 directly using a firmware flashing tool. T
 
 [DIYFB-Firmware-Flasher.exe](https://github.com/DeeEmm/DIYFB-firmware-flasher/releases/download/V1.0.1/DIYFB-Firmware-Flasher.exe)
 
+This has been tested on Mac OS 15.0.1 Sequoia / Windows 10.
+
 
 ## DIYFB Firmware Flasher
 
