@@ -18,7 +18,7 @@ Whilst there is a request for BME680 support to be added, this work is not curre
 
 ## Support for other sensors.
 
-There is provision within the the code to support analog sensors connected directly to the ESP32. This will allow you to use a variety of environmental sensors.
+There is provision within the the code to support analog sensors connected directly to the ESP32. This will allow you to use a variety of environmental sensors. You can tune the scaling of the sensor in the source.
 
 However it should be considered that the ESP32 only has a 12 bit ADC, this greatly reduces the resolution and accuracy of sensors that are connected directly to analog inputs. This in turn directly impacts the accuracy of your flow bench as the environmental sensor values are used in the calculation to convert from mass flow to volumetric flow.
 
