@@ -6,4 +6,12 @@ To calculate accurate flow figures the current temperature, humidity and baromet
 ![PXL_20230222_044857392](https://user-images.githubusercontent.com/3038710/220861276-1027833c-b44f-402c-b9ea-84b8991629e8.jpg)
 
 
-It is important to note that whilst the BM**P**280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor (NOTE the E not P). Many BM**P** sensors are incorrectly labelled as BM**E** sensors on ebay. 
+It is important to note that whilst the BM**P**280 is from the same family of sensors, it only measures temperature and barometric pressure so be sure that you are actually buying a BME280 sensor (NOTE the E not P). Many BM**P** sensors are incorrectly labelled as BM**E** sensors on ebay / aliexpress. 
+
+We advise to purchase your BME280 from a reputable outlet. 
+
+## Support for BME680
+
+At present the software does not support BME680
+
+Whilst there is a request for BME680 support to be added, this work is not currently scheduled.
