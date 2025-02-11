@@ -1,4 +1,4 @@
-- 11/02/25 UPDATE!! Release Candidate #9 Now released. 
+- 11/02/25 UPDATE!! Release Candidate #9 Now released. Demo updated to Latest version.
 
 - 02/11/24 UPDATE!! Release Candidate #8 Now released. 
 
