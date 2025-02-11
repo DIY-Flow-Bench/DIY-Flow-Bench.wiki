@@ -24,4 +24,4 @@ However it should be considered that the ESP32 only has a 12 bit ADC, this great
 
 Our advice therefore is to stick with the recommended BME280 sensor.
 
-Please also understand that support will not be provided for non-recommended sensors / hardware.
+Support will NOT be provided for non-recommended sensors / hardware. BME280 sensors are cheap and our time is worth far more than the few dollars you save by not using the correct hardware. So if you want to use something other than the BME280, you are on your own. 😄 
