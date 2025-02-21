@@ -20,6 +20,8 @@ Binaries can be uploaded to the ESP32 directly using a firmware flashing tool. T
 
 _Tested on Mac OS 15.0.1 Sequoia / Windows 10._
 
+NOTE: If you cannot upload to the ESP32, make sure that you have the correct serial drivers installed for the board that you are using. Most ESP32 boards require additional serial drivers to be able to communicate.
+
 
 ## DIYFB Firmware Flasher
 
