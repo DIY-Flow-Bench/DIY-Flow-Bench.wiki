@@ -2,6 +2,8 @@
 
 Before you can use your DIYFB controller, you will need to upload the firmware to it. The firmware comprises of the source code, which is compiled into binary files which are then transferred to the ESP32, a process known as 'flashing'. There are a number of different ways of compiling and uploading the firmware.
 
+It should be noted that the ESP requires the hardware connected to function correctly. Specifically the I2C devices, as without these the code will error. If you want to test the software out, we have a demo version that you can try - https://diyflowbench.com/demo
+
 ## Using an IDE
 
 You can compile and upload the firmware using an Integrated Development Environment (IDE) such as VSCode or Arduino. This does however mean that you need to know how to configure and use the IDE, which for the novice user might be a bit daunting.
