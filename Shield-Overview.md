@@ -22,9 +22,7 @@ You could even use a different ESP32 if you wanted. You can use the DIYFB PCB sc
 
 ![IMG_20210903_143919](https://user-images.githubusercontent.com/3038710/133922482-57e8bf98-d6d8-48c3-bd36-64670b8195fd.jpg)
 
-Shields are currently undergoing beta testing and will be available soon.
-
-Shields will be available fully assembled or in kit form which includes the PCB along with the relevant components.
+Bare PCBs are available to purchase via the main website.
 
 The shield houses the necessary sensors and signal conditioning circuitry to allow the sensors to be read by the processor. 
 
