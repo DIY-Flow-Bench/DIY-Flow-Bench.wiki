@@ -27,7 +27,7 @@ The DIYFB Shield is a custom shield specifically designed for the DIYFB applicat
 
 Supplied as a bare PCB, it provides a cheap and easy way for those more tech savvy users to build their own controller with Schematics and BOMs made available for those who like to build things at a component level. 
 
-Shield PCBs are available to purchase via the website
+Shield PCBs are available to purchase via the website - https://diyflowbench.com/
 
 The application can also be used with DIY shields or breadboarded solutions by remapping the pins and configuring different input methods.
 
