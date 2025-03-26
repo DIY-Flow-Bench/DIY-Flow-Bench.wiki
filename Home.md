@@ -25,9 +25,9 @@ The firmware can be configured to work with other hardware or DIY Shields by rem
 
 The DIYFB Shield is a custom shield specifically designed for the DIYFB application. It supports a number of different sensors along with inputs and outputs to interface with peripheral equipment. The shield works out-of-the-box with the DIY-Flow-Bench firmware. This provides a very quick pathway for non-tech-savvy users to get up and running with a plug-and-play solution. 
 
-Supplied either fully assembled or as a DIY kit, it can also provide a cheap and easy way for those more tech savvy users to build their own controller with PCB design files and BOMs made available for those who like to build things at a component level. 
+Supplied as a bare PCB, it provides a cheap and easy way for those more tech savvy users to build their own controller with Schematics and BOMs made available for those who like to build things at a component level. 
 
-Currently the shield is still in beta with an final release planned to coincide with the official V2 code launch.
+Shield PCBs are available to purchase via the website
 
 The application can also be used with DIY shields or breadboarded solutions by remapping the pins and configuring different input methods.
 
