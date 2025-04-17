@@ -3,7 +3,7 @@
 - [Introduction](https://github.com/DeeEmm/DIY-Flow-Bench/wiki)
 - [Getting Started](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Getting-Started)
 - [Quick Start Guide](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/Quick-Start-Guide)
-- [Specifications](https://github.com/DeeEmm/DIY-Flow-Bench/specifications)
+- [Specifications](https://github.com/DeeEmm/DIY-Flow-Bench/wiki/specifications)
 - [DEMO](https://diyflowbench.com/demo/)
 
 ## Sensor Selection
