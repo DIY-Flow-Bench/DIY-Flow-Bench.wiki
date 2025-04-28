@@ -70,10 +70,11 @@ The list below outlines the specifications and current feature set
 ## Performance Specifications
 
 * Max Flow - Defined by type of MAF sensor (1805 kg/h for BOSCH 0280218067 - approx 822 cfm under standard ref conditions)
+* Max Reference Depression - Defined by type of Reference sensor (pRef) - Recommended +/- 7kPa ref sensor to give 28 inH2O range
 * Reference Depression Resolution -  0.000061v/bit = 0.000854kpa resolution for +/- 7kPa ref sensor
 * MAF flow Resolution - Defined by type of MAF sensor - 0.000061v/bit = 0.013 cfm resolution for BOSCH 0280218067 MAF sensor
 * General Accuracy - 0.1 cfm (calculated for BOSCH 0280218067 MAF)
 
 Note: Performance specifications are influenced by the choice of components used. Using a reference pressure sensor that has a larger range than required will lower the resolution and accuracy of the system. Similarly, selecting a MAF sensor that has a maximum flow many times larger than you will typically measure will also lower the resolution and accuracy of the system.
 
-The accuracy and resolution of the system can be improved by selecting a MAF sensor closer to the range that you would generally measure.
+The accuracy and resolution of the system can be improved by selecting MAF and pRef sensor closer to the range that you would generally measure.
