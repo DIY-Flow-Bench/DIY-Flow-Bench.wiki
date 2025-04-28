@@ -6,7 +6,7 @@ You can view an interactive BOM [HERE](https://htmlpreview.github.io/?https://gi
 
 This will open up a BOM and schematic layout which allows you to view component locations on the PCB.
 
-Wherever possible components are chosen to be generic and easily sourced. Most components are breakout board mounted and so are easy to install. We recommend using pins and sockets for the BOB components so that they can simply be plugged into the shield. It also makes the PCB more serviceable should there be reason to replace the BOBs due to an issue.
+Wherever possible components are chosen to be generic and easily sourced. Most components are breakout board mounted and so are easy to install. We recommend using pins and sockets for the Break Out Board (BOB) mounted components so that they can simply be plugged into the shield. It also makes the PCB more serviceable should there be reason to replace the BOBs due to an issue.
 
 We've broken down the major items below with some notes on component selection
 
@@ -60,10 +60,14 @@ NOTE: The more readily available BM**P**280 does not measure humidity
 
 There are two common pin layouts for BME style BOBs (including BME680s), we have included both. But it is worth double checking the PCB layout to confirm that your BME is compatible. You can view the board [HERE](https://github.com/DeeEmm/DIY-Flow-Bench/blob/master/PCB/PCB%20Top.png)
 
+It is also worth noting that the default I2C address in the precompiled firmware is 118 (0x76). Some BME BOB manufacturers such as Sparkfun include a way to set the address. So it is worth checking that the BOB you use can be addressed to 0x76
+
 
 ## ADS1115 Analog to digital converter. 
 
-Any generic style of ADS1115 should work, but it pays to check the pin configuration matches that on the PCB, otherwise you will need to connect it using jumper wires. 
+Any generic style of ADS1115 should work. Again it pays to check the pin configuration matches that on the PCB, otherwise you will need to connect it using jumper wires. 
+
+Standard I2C address for the ADS1115 is 72 (0x48)
 
 
 ## PCA 9306 Logic Level Converter
