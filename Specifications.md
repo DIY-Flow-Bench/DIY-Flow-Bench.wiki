@@ -4,6 +4,24 @@ The list below outlines the specifications and current feature set
 
 ## Measurement Units
 
+#### Mass Flow
+* KGH - Derived from MAF sensor transfer function.
+#### Volumetric Flow 
+* ACFM - [Actual CFM] Calculated from Mass flow (KGH) at current Baro, Temp and Humidity (from BME280)
+* ACFM @ pRef - ACFM transposed for specified pRef (Depression in CFM). NOTE: Can be used for variable depression measurement
+* SCFM - [Standard CFM] - ACFM transposed for specified standard reference conditions
+
+#### Available Reference Standards
+
+* ISO 1585 (25°C(68°F) 100kPa  0%RH)
+* ISO 5011 (20°C(68°F) 1atm(101.3kPa) 50%RH)
+* ISA (15°C(59°F) 1atm(101.325kPa)  0%RH)
+* ISO 13443 (15°C(59°F) 1atm(101.325kPa)  0%RH)
+* ISO 2533 (15°C(59°F) 1atm(101.325kPa)  0% RH)
+
+
+
+
 ## Supported Measurement Standards
 
 ## Control Schemas
