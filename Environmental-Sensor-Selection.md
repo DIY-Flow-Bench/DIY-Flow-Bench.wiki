@@ -25,3 +25,11 @@ However it should be considered that the ESP32 only has a 12 bit ADC, this great
 Our advice therefore is to stick with the recommended BME280 sensor.
 
 Support will NOT be provided for non-recommended sensors / hardware. BME280 sensors are cheap and our time is worth far more than the few dollars you save by not using the correct hardware. So if you want to use something other than the BME280, you are on your own. 😄 
+
+## A note on I2C addresses
+
+By default the I2C address is set to 0x76 as this is the address used by the Pico board. If you are using a different manufacturer's BME280, you need to make sure that either the address set is 0x76, or you will need to recompile the code to use whatever address your specific device requires. 
+
+For example Sparkfun boards offer the option to jumper terminals to change the I2C address.
+
+When the project initially boots, it will report the I2C addresses found on the bus via the serial monitor (in hex). It will then report the I2C addresses that are set in the configuration (in decimal). Comparing these two values will tell you if your BME address needs to be changed.
