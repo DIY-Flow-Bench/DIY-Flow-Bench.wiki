@@ -32,4 +32,4 @@ By default the I2C address for the BME280 is set to 0x76 in the precompiled bina
 
 It should be noted that you can physically change the I2C address on some breakout boards. For example Sparkfun boards offer the option to jumper terminals to change the I2C address.
 
-To find out what I2C address your I2c devices are suing, hen the project initially boots, it will report the I2C addresses found on the bus via the serial monitor (in hex). It will then report the I2C addresses that are set in the configuration (in decimal) as it attepts to initialise them. Comparing these two values will tell you if your BME address needs to be changed.
+To find out what I2C address your I2c devices are using, when the project initially boots, it will report the I2C addresses found on the bus via the serial monitor (in hex). It will then report the I2C addresses that are set in the configuration (in decimal) as it attempts to initialise them. Comparing these two values will tell you if your BME address needs to be changed.
