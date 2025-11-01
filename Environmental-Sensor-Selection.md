@@ -28,8 +28,8 @@ Support will NOT be provided for non-recommended sensors / hardware. BME280 sens
 
 ## A note on I2C addresses
 
-By default the I2C address is set to 0x76 as this is the address used by the Pico board. If you are using a different manufacturer's BME280, you need to make sure that either the address set is 0x76, or you will need to recompile the code to use whatever address your specific device requires. 
+By default the I2C address for the BME280 is set to 0x76 in the precompiled binary as this is the address used by the Pico board. If you are using a different manufacturer's BME280 it may possibly have a different I2C address. In this case you need to make sure that either the address set is 0x76, or you will need to recompile the code to use whatever address your specific device requires. 
 
-For example Sparkfun boards offer the option to jumper terminals to change the I2C address.
+It should be noted that you can physically change the I2C address on some breakout boards. For example Sparkfun boards offer the option to jumper terminals to change the I2C address.
 
-When the project initially boots, it will report the I2C addresses found on the bus via the serial monitor (in hex). It will then report the I2C addresses that are set in the configuration (in decimal). Comparing these two values will tell you if your BME address needs to be changed.
+To find out what I2C address your I2c devices are suing, hen the project initially boots, it will report the I2C addresses found on the bus via the serial monitor (in hex). It will then report the I2C addresses that are set in the configuration (in decimal) as it attepts to initialise them. Comparing these two values will tell you if your BME address needs to be changed.
